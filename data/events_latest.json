@@ -1,6 +1,8 @@
 {
- "collected_at": "2026-10-20T01:15:07.040262+00:00",
- "firms_failed": [],
+ "collected_at": "2026-11-30T02:38:46.076540+00:00",
+ "firms_failed": [
+  "삼성증권"
+ ],
  "events": [
   {
    "firm_name": "미래에셋증권",
@@ -8,23 +10,23 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.miraeasset.com/mw/mki/mki7000/v01.do?cs_ecis_id=202609012&pub_sect=O&mod=S&returnURL=/mw/mki/mki7000/r01.do",
-   "raw_text": "「투자하는 연금」 2026년 개인연금 입금 이벤트 null",
+   "raw_text": "「투자하는 연금」 2026년 개인연금 입금 이벤트",
    "acct_pension": true,
    "acct_irp": false,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: 개인연금 계좌 보유고객\n신청: 이벤트 신청 필수 (분기별 1회 가능)\n유지조건: 사은품 지급시까지 이벤트 조건 유지\n타사 연금 가져오기 or ISA 연금 전환 (둘 중 하나만 해당해도 인정, 당사 ISA 만기전환 포함, 신규 입금 제외, 타사 이전 금액에 포함된 퇴직금 재원 제외). 퇴직금 입금 (타사 이전 금액에 포함된 퇴직금 재원도 포함). 순입금 금액 = 타사이전금액 + ISA만기전환금액 - 출금액. 타사이전 또는 ISA 전환 후 신규입금액 제외. 2025~2026년 타사 이전 후 재수관 건 제외. 이벤트 신청한 분기와 동일한 분기에 입금이 완료되어야 함.",
-   "benefits": "순입금액 (1.5배 인정) 6백만원 이상 ~ 1천만원 미만 → 롯데 모바일 상품권 2만원 (전원)\n순입금액 (1.5배 인정) 1천만원 이상 ~ 3천만원 미만 → 롯데 모바일 상품권 4만원 (전원)\n순입금액 (1.5배 인정) 3천만원 이상 ~ 5천만원 미만 → 롯데 모바일 상품권 6만원 (전원)\n순입금액 (1.5배 인정) 5천만원 이상 ~ 1억원 미만 → 롯데 모바일 상품권 15만원 (전원)\n순입금액 (1.5배 인정) 1억원 이상 ~ 2억원 미만 → 롯데 모바일 상품권 30만원 (전원)\n순입금액 (1.5배 인정) 2억원 이상 ~ 3억원 미만 → 롯데 모바일 상품권 60만원 (전원)\n순입금액 (1.5배 인정) 3억원 이상 → 롯데 모바일 상품권 100만원 (전원)\n퇴직금 입금액 1천만원 이상 ~ 3천만원 미만 → 롯데 모바일 상품권 1만원 (전원)\n퇴직금 입금액 3천만원 이상 → 롯데 모바일 상품권 3만원 (전원)",
+   "conditions": "대상: 개인연금 계좌 보유고객\n신청: 이벤트 신청 필수 (분기별 1회 가능)\n유지조건: 사은품 지급시까지 이벤트 조건 유지고객에 한함\n한도: 퇴직금은 퇴직연금 감독규정에 의해 최대 3만원 지급\n순입금액 = 타사이전금액 + ISA만기전환금액 - 출금액\n타사이전 또는 ISA전환 후 신규입금금액 제외\n타사이전 금액에 포함된 퇴직금 재원 제외 (순입금액 계산 시)\n타사이전 금액에 포함된 퇴직금 재원도 포함 (퇴직금 입금 계산 시)\n2025~2026년 타사 이전 후 재수관 건은 제외\n당사내 이전은 인정되지 않음",
+   "benefits": "순입금 금액 x 1.5 6백만원 이상~1천만원 미만 → 롯데 모바일 상품권 2만원 (전원)\n순입금 금액 x 1.5 1천만원 이상~3천만원 미만 → 롯데 모바일 상품권 4만원 (전원)\n순입금 금액 x 1.5 3천만원 이상~5천만원 미만 → 롯데 모바일 상품권 6만원 (전원)\n순입금 금액 x 1.5 5천만원 이상~1억원 미만 → 롯데 모바일 상품권 15만원 (전원)\n순입금 금액 x 1.5 1억원 이상~2억원 미만 → 롯데 모바일 상품권 30만원 (전원)\n순입금 금액 x 1.5 2억원 이상~3억원 미만 → 롯데 모바일 상품권 60만원 (전원)\n순입금 금액 x 1.5 3억원 이상 → 롯데 모바일 상품권 100만원 (전원)\n퇴직금 입금액 1천만원 이상~3천만원 미만 → 롯데 모바일 상품권 1만원 (전원)\n퇴직금 입금액 3천만원 이상~ → 롯데 모바일 상품권 3만원 (전원)",
    "remarks": null,
    "source_event_id": "202609012",
-   "source_content_hash": "4d721790877cedc2",
+   "source_content_hash": "cb8ba1138e17b5a7",
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.597211+00:00",
+   "last_verified_at": "2026-11-30T02:37:58.508914+00:00",
    "date_source": "list",
    "needs_review": false,
-   "image_url": "https://securities.miraeasset.com/public/mw/event/202609012/1790672130640.jpg",
+   "image_url": "https://securities.miraeasset.com/public/mw/event/202609012/1795573006204.jpg",
    "content_hash": "22ae01f95827a222"
   },
   {
@@ -33,7 +35,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.miraeasset.com/mw/mki/mki7000/v01.do?cs_ecis_id=202609014&pub_sect=O&mod=S&returnURL=/mw/mki/mki7000/r01.do",
-   "raw_text": "「투자하는 연금」2026년 IRP 입금 이벤트 null",
+   "raw_text": "「투자하는 연금」2026년 IRP 입금 이벤트",
    "acct_pension": false,
    "acct_irp": true,
    "acct_dc": false,
@@ -42,14 +44,14 @@
    "benefits": "IRP 순입금 금액 1천만원 이상~3천만원 미만 → 롯데 모바일 상품권 1만원 (추첨)\nIRP 순입금 금액 3천만원 이상~ → 롯데 모바일 상품권 3만원 (추첨)",
    "remarks": null,
    "source_event_id": "202609014",
-   "source_content_hash": "25bace3c2d769ec6",
+   "source_content_hash": "4e580458e41c7c50",
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.597090+00:00",
+   "last_verified_at": "2026-11-30T02:37:58.508716+00:00",
    "date_source": "list",
    "needs_review": false,
-   "image_url": "https://securities.miraeasset.com/public/mw/event/202609014/1790665202251.jpg",
+   "image_url": "https://securities.miraeasset.com/public/mw/event/202609014/1794819519155.jpg",
    "content_hash": "f0c10bd21d253105"
   },
   {
@@ -58,7 +60,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.miraeasset.com/mw/mki/mki7000/v01.do?cs_ecis_id=202609013&pub_sect=O&mod=S&returnURL=/mw/mki/mki7000/r01.do",
-   "raw_text": "「투자하는 연금」2026년 퇴직연금 DC 이벤트 null",
+   "raw_text": "「투자하는 연금」2026년 퇴직연금 DC 이벤트",
    "acct_pension": false,
    "acct_irp": false,
    "acct_dc": true,
@@ -67,65 +69,15 @@
    "benefits": "미래에셋증권DC 순입금 1원 이상 최초 입금 완료시 → 롯데모바일 교환권 3만원 (전원)\n미래에셋증권DC 순입금 1원 이상 최초 입금 완료시 → 네이버페이 포인트 3만원 (전원)\n미래에셋증권DC 순입금 1원 이상 최초 입금 완료시 → BBQ 치킨 세트 3만원 상당 (전원)",
    "remarks": null,
    "source_event_id": "202609013",
-   "source_content_hash": "892662b6fb5ba001",
+   "source_content_hash": "232537e0661e2e85",
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.597127+00:00",
+   "last_verified_at": "2026-11-30T02:37:58.508801+00:00",
    "date_source": "list",
    "needs_review": false,
-   "image_url": "https://securities.miraeasset.com/public/mw/event/202609013/1790666689521.jpg",
+   "image_url": "https://securities.miraeasset.com/public/mw/event/202609013/1794819888600.jpg",
    "content_hash": "a65e2b0877781f9e"
-  },
-  {
-   "firm_name": "미래에셋증권",
-   "event_name": "절세계좌 X ROBO 이벤트 '복잡한 자산관리는 로보어드바이저로'",
-   "start_date": "2026-09-01",
-   "end_date": "2026-10-31",
-   "event_url": "https://securities.miraeasset.com/mw/mki/mki7000/v01.do?cs_ecis_id=202608013&pub_sect=O&mod=S&returnURL=/mw/mki/mki7000/r01.do",
-   "raw_text": "절세계좌 X ROBO 이벤트 '복잡한 자산관리는 로보어드바이저로' 개인연금/중개형ISA 대상 로보어드바이저 서비스 이벤트",
-   "acct_pension": true,
-   "acct_irp": false,
-   "acct_dc": false,
-   "acct_etc": "ISA",
-   "conditions": "대상: 연금저축계좌 또는 중개형ISA 보유 고객\n대상: 다이렉트/영업점 고객 모두\n신청: 이벤트 신청 필수\n유지조건: 경품 지급 시까지 계좌상태 정상 및 이벤트 조건 유지",
-   "benefits": "서비스 가입 및 맞춤설계 운용금액 1백만원 이상 → 롯데모바일상품권 5천원 (전원)\n서비스 가입 및 맞춤설계 운용금액 5백만원 이상 → 롯데모바일상품권 1만원 (전원)\n맞춤설계 시 현금성자산 1천만원 이상 설정 → LG 스탠바이미2 MAX (추첨 1명)\n맞춤설계 시 현금성자산 1천만원 이상 설정 → ROMO P(워터탱크) 로봇청소기 (추첨 2명)\n맞춤설계 시 현금성자산 1천만원 이상 설정 → Osmo Pocket3 크리에이터 콤보 액션캠 (추첨 3명)",
-   "remarks": null,
-   "source_event_id": "202608013",
-   "source_content_hash": "1ccc043777d016cd",
-   "extract_schema_version": 3,
-   "extract_method": "text",
-   "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.596821+00:00",
-   "date_source": "list",
-   "needs_review": false,
-   "image_url": "https://securities.miraeasset.com/public/mw/event/202608013/1-1_Mobile_detail_720[4].jpg",
-   "content_hash": "e93a64c8742969bb"
-  },
-  {
-   "firm_name": "미래에셋증권",
-   "event_name": "「투자하는 연금」IRP는 로보랩으로!",
-   "start_date": "2026-08-05",
-   "end_date": "2026-10-31",
-   "event_url": "https://securities.miraeasset.com/mw/mki/mki7000/v01.do?cs_ecis_id=202607003&pub_sect=O&mod=S&returnURL=/mw/mki/mki7000/r01.do",
-   "raw_text": "「투자하는 연금」IRP는 로보랩으로! null",
-   "acct_pension": false,
-   "acct_irp": true,
-   "acct_dc": false,
-   "acct_etc": null,
-   "conditions": "대상: IRP 계좌 보유 고객\n신청: 이벤트 참여 신청 필수\n유지조건: 사은품 지급시까지 이벤트 조건 유지\n한도: 총 지급액 3만원 초과 불가\n미래에셋증권 로보Wrap 가입 (미래에셋자산운용 M-ROBO 제외)",
-   "benefits": "최소가입금액 1만원 및 미래에셋증권 로보Wrap 가입 → 투썸플레이스 아메리카노 1잔 (전원)\n로보랩 가입 금액 100만원 이상~200만원 미만 → 롯데 모바일 상품권 1만원 (전원)\n로보랩 가입 금액 200만원 이상~300만원 미만 → 롯데 모바일 상품권 2만원 (전원)\n로보랩 가입 금액 300만원 이상 → 롯데 모바일 상품권 3만원 (전원)",
-   "remarks": null,
-   "source_event_id": "202607003",
-   "source_content_hash": "017a3920ec5d485a",
-   "extract_schema_version": 3,
-   "extract_method": "ocr",
-   "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.596587+00:00",
-   "date_source": "list",
-   "needs_review": false,
-   "image_url": "https://securities.miraeasset.com/public/mw/event/202607003/1788502808176.jpg",
-   "content_hash": "c5bd8af6004033a7"
   },
   {
    "firm_name": "미래에셋증권",
@@ -146,7 +98,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.597164+00:00",
+   "last_verified_at": "2026-11-30T02:37:58.508852+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202601004/1790751246284.jpg",
@@ -172,7 +124,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:40.220996+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075038+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "16d061075bdea206"
@@ -189,15 +141,15 @@
    "acct_irp": true,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: IRP계좌 신규 개설 및 기존 보유 고객\n신청: 이벤트 참여 신청 및 마케팅 동의 필수\n유지조건: 경품 지급 시점까지 잔고 및 마케팅 동의 유지\n한도: 퇴직연금 감독규정상 인당 연합산 최대 3만원 지급\n영업점, BanKIS 계좌 신청 가능\n당사 DC -> 당사 IRP 입금 실적은 제외 (이벤트 3)",
-   "benefits": "IRP 신규계좌 개설 및 10만원 이상 입금 → 투썸플레이스 아메리카노 R 1매 (전원)\nIRP 순입금 10만원 이상 ~ 3백만원 미만 → 네이버페이/신세계/배달의민족 상품권 1만원 (3종 중 택1) (전원)\nIRP 순입금 3백만원 이상 → 네이버페이/신세계/배달의민족 상품권 3만원 (3종 중 택1) (전원)\n타사 이전/퇴직금/ISA 만기전환 순입금 10만원 이상 ~ 1천만원 미만 → 네이버페이/신세계/배달의민족 상품권 1만원 (3종 중 택1) (전원)\n타사 이전/퇴직금/ISA 만기전환 순입금 1천만원 이상 → 네이버페이/신세계/배달의민족 상품권 3만원 (3종 중 택1) (전원)",
+   "conditions": "대상: IRP 계좌 신규 개설 및 기존 보유 고객\n신청: 이벤트 참여 신청 및 마케팅 동의 필수\n유지조건: 경품 지급일까지 잔고 및 마케팅 동의 유지 필수\n한도: 퇴직연금 프로모션 상품권 연간 누적 인당 최대 3만원\n입금액은 이벤트 기간 내 총 입금액에서 총 출금액을 차감하여 산정\n이벤트 1은 당사 IRP 최초 신규 고객 대상\n이벤트 1은 고객 ID당 1회 지급\n이벤트 2는 세액공제 목적 가입자부담금 입금 금액 한정\n이벤트 2는 10월, 12월 입금 시 입금액 배수 인정 없음\n이벤트 3은 당사 DC -> 당사 IRP 입금 실적 제외",
+   "benefits": "IRP 계좌 신규 개설 및 10만원 이상 입금 시 → 투썸플레이스 아메리카노 R 1매 (전원)\n11월 입금액(11배 인정) 10만원 이상 ~ 3백만원 미만 → 네이버페이, 신세계, 배달의 민족 상품권 3종 중 택 1 1만원 (전원)\n11월 입금액(11배 인정) 3백만원 이상 → 네이버페이, 신세계, 배달의 민족 상품권 3종 중 택 1 3만원 (전원)\n타사 이전·퇴직금·ISA 만기전환 순입금액 10만원 이상 ~ 1천만원 미만 → 네이버페이, 신세계, 배달의 민족 상품권 3종 중 택 1 1만원 (전원)\n타사 이전·퇴직금·ISA 만기전환 순입금액 1천만원 이상 → 네이버페이, 신세계, 배달의 민족 상품권 3종 중 택 1 3만원 (전원)",
    "remarks": null,
    "source_event_id": "6791",
-   "source_content_hash": "02c95fe93cc385a6",
+   "source_content_hash": "91219686d70b79c0",
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:40.221153+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075234+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "62fbc840205b6882"
@@ -208,7 +160,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-11-30",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6790",
-   "raw_text": "퇴직연금 개인투자용 국채 매수 이벤트 진행중 10만원 이상 선택형 상품권 1만원 혜택!! 기간 : 2026.10.01 ~ 2026.11.30",
+   "raw_text": "퇴직연금 개인투자용 국채 매수 이벤트 진행중 10만원 이상 선택형 상품권 1만원 혜택!! 기간 : 2026.10.01 ~ 2026.11.30 종료 0일전",
    "_detail_id": "6790",
    "acct_pension": false,
    "acct_irp": true,
@@ -222,7 +174,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:40.220540+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.074593+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "3ea4735a88fd5e5d"
@@ -247,7 +199,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:40.221307+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075419+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "541d0b04e6aebcc2"
@@ -264,18 +216,17 @@
    "acct_irp": true,
    "acct_dc": true,
    "acct_etc": null,
-   "conditions": null,
-   "benefits": "모바일 문화상품권 최대 3만원 혜택!!",
-   "remarks": "목록 요약 폴백(상세 추출 실패) — 원문 확인 필요",
+   "conditions": "대상: 퇴직연금 DC·IRP 계좌 보유 고객\n신청: 선택마케팅동의 필수\n한도: 고객 1인당 연간 누적 최대 3만원까지 경품 수령 가능 (IRP 및 DC 계좌 합산, 운용사별 중복 참여 가능)\nEVENT 1,2,3 중복참여 가능\nETF 모으기 이벤트: 이벤트 기간 내 매월 ETF 모으기(자동매수) 체결 필수, 구간별 기준 금액 이상 신청 및 해당 구간 최저 조건 금액의 70% 이상 체결 시 혜택 제공",
+   "benefits": "순매수 5천만원 이상 1억원 미만 → 모바일 문화상품권 1만원 (선착순 500명)\n순매수 1억원 이상 2억원 미만 → 모바일 문화상품권 2만원 (선착순 500명)\n순매수 2억원 이상 → 모바일 문화상품권 3만원 (선착순 500명)\n매월 순매수 50만원 이상 100만원 미만 → 모바일 문화상품권 1만원 (선착순 500명)\n매월 순매수 100만원 이상 300만원 미만 → 모바일 문화상품권 2만원 (선착순 500명)\n매월 순매수 300만원 이상 → 모바일 문화상품권 3만원 (선착순 500명)",
+   "remarks": null,
    "source_event_id": "6788",
    "source_content_hash": "3502efffc7398162",
    "extract_schema_version": 3,
-   "extract_method": "hint",
-   "review_reason": "목록 요약 폴백(상세 추출 실패) — 원문 확인 필요",
-   "needs_review": true,
+   "extract_method": "ocr",
+   "review_reason": null,
+   "last_verified_at": "2026-11-30T02:38:46.074391+00:00",
    "date_source": "list",
-   "review_retry_count": 1,
-   "review_retry_key": "3502efffc7398162:3:105701",
+   "needs_review": false,
    "content_hash": "b81780b78bb04811"
   },
   {
@@ -290,18 +241,17 @@
    "acct_irp": false,
    "acct_dc": true,
    "acct_etc": null,
-   "conditions": null,
-   "benefits": "DC 신규 입금하면 3만원 100% 증정혜택!!",
-   "remarks": "목록 요약 폴백(상세 추출 실패) — 원문 확인 필요",
+   "conditions": "대상: DC 신규 입금 후 디폴트옵션 지정 고객\n신청: 선택 마케팅 동의 필수\n유지조건: 경품 지급 시까지 조건 유지 고객 대상\n유지조건: 경품 지급 시까지 계좌 상태가 정상인 고객\n한도: 연간 누적 인당 3만원 한도\n입금액이란 이벤트 기간 내 입금금액에서 출금 금액을 차감한 금액을 의미합니다.",
+   "benefits": "DC 신규 입금 후 디폴트옵션 지정 시 → 네이버페이 상품권 3만원 (전원)\nDC 신규 입금 후 디폴트옵션 지정 시 → 신세계 상품권 3만원 (전원)\nDC 신규 입금 후 디폴트옵션 지정 시 → 배달의민족 상품권 3만원 (전원)",
+   "remarks": null,
    "source_event_id": "6787",
    "source_content_hash": "53ac7ca73a751bd9",
    "extract_schema_version": 3,
-   "extract_method": "hint",
-   "review_reason": "목록 요약 폴백(상세 추출 실패) — 원문 확인 필요",
-   "needs_review": true,
+   "extract_method": "ocr",
+   "review_reason": null,
+   "last_verified_at": "2026-11-30T02:38:15.821439+00:00",
    "date_source": "list",
-   "review_retry_count": 1,
-   "review_retry_key": "53ac7ca73a751bd9:3:105701",
+   "needs_review": false,
    "content_hash": "e3c4e36dc313d1e0"
   },
   {
@@ -324,473 +274,10 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:40.220711+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.074776+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "8d19274c89e168dd"
-  },
-  {
-   "firm_name": "삼성증권",
-   "event_name": "[연금]삼성증권이 연금고객에게 치킨쏜닭!",
-   "start_date": "2026-10-01",
-   "end_date": "2026-10-31",
-   "event_url": "https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3917",
-   "raw_text": "연금 [연금]삼성증권이 연금고객에게 치킨쏜닭! 2026-10-01 ~ 2026-10-31 [카테고리:연금]",
-   "acct_pension": true,
-   "acct_irp": true,
-   "acct_dc": false,
-   "acct_etc": null,
-   "conditions": "대상 : 삼성증권 연금계좌를 보유한 모든 고객 / 혜택 : 연금에 황금빛을! 황금올리브치킨+콜라1.25L 모바일 쿠폰 1매 (추첨 500명)",
-   "benefits": "혜택 : 연금에 황금빛을! 황금올리브치킨+콜라1.25L 모바일 쿠폰 1매 (추첨 500명) | ※ IRP계좌 개설시 혜택은 특별이익 제공 한도(연간 누적 3만원)가 적용되어 26년 중 퇴직연금관련 이벤트 등으로 삼성증권에서 수령가능한 최대 경품은 3만원입니다. 초과 시 경품 제공이 제한되거나 경품이 변경되어 지급될 수 있습니다. | ※ 지급된 경품가액은 고객님의 연간 기타소득으로 합산되어 연 300만원을 초과할 경우 종합과세 될 수 있습니다.",
-   "remarks": null,
-   "source_event_id": "3917",
-   "source_content_hash": "4bc9e9be44251334",
-   "extract_schema_version": 3,
-   "extract_method": "text",
-   "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.597302+00:00",
-   "date_source": "list",
-   "needs_review": false,
-   "image_url": "https://www.samsungpop.com/common.do?cmd=down&saveKey=upload.file&fileName=260930_1692_event.jpg",
-   "content_hash": "0954f7b239d22f06"
-  },
-  {
-   "firm_name": "삼성증권",
-   "event_name": "2026 특별한 연금페스타",
-   "start_date": "2026-09-16",
-   "end_date": "2026-12-31",
-   "event_url": "https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3904",
-   "raw_text": "연금 2026 특별한 연금페스타 2026-09-16 ~ 2026-12-31 [카테고리:연금]",
-   "acct_pension": true,
-   "acct_irp": true,
-   "acct_dc": true,
-   "acct_etc": null,
-   "conditions": "대상: 삼성증권 연금고객\n신청: 이벤트 신청 필수",
-   "benefits": "삼성증권 연금고객 → 황금올리브치킨+콜라 모바일쿠폰 (추첨 500명)\n삼성증권 연금고객 → 황금올리브치킨+콜라 모바일쿠폰 (추첨 500명)",
-   "remarks": null,
-   "source_event_id": "3904",
-   "source_content_hash": "fc144aed8bf1c201",
-   "extract_schema_version": 3,
-   "extract_method": "text",
-   "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:40.220895+00:00",
-   "date_source": "list",
-   "needs_review": false,
-   "image_url": "https://www.samsungpop.com/common.do?cmd=down&saveKey=upload.file&fileName=260930_1684_event.jpg",
-   "content_hash": "832efdc261340fe9"
-  },
-  {
-   "firm_name": "삼성증권",
-   "event_name": "[연금] 퇴직연금(IRP/DC) 개인투자용 국채 이벤트(26.9~12월)",
-   "start_date": "2026-09-09",
-   "end_date": "2026-12-31",
-   "event_url": "https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3897",
-   "raw_text": "연금 [연금] 퇴직연금(IRP/DC) 개인투자용 국채 이벤트(26.9~12월) 2026-09-09 ~ 2026-12-31 [카테고리:연금]",
-   "acct_pension": false,
-   "acct_irp": true,
-   "acct_dc": true,
-   "acct_etc": null,
-   "conditions": "대상: 퇴직연금(IRP/DC)계좌 보유 고객\n신청: 이벤트 신청 및 마케팅 동의 필수\n유지조건: 경품 지급 시까지 정상계좌 유지 필수\n한도: 퇴직연금특별이익 제공 한도(연간 누적 3만원)로 인해 경품 지급 예정 시기인 2027년 중 퇴직연금관련 이벤트 등으로 삼성증권에서 수령가능한 최대 경품은 3만원입니다. 초과 시 경품 제공이 제한되거나 경품이 변경되어 지급될 수 있습니다.\n개인투자용 국채 청약 신청 후 배정 완료된 금액만 인정됩니다.",
-   "benefits": "퇴직연금(IRP/DC)계좌에서 이벤트 기간 내 개인투자용 국채 청약&배정완료 → 네이버페이 포인트 쿠폰 1만원 (추첨 500명)",
-   "remarks": null,
-   "source_event_id": "3897",
-   "source_content_hash": "9c56e89732dc21fd",
-   "extract_schema_version": 3,
-   "extract_method": "text",
-   "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.596984+00:00",
-   "date_source": "list",
-   "needs_review": false,
-   "image_url": "https://www.samsungpop.com/common.do?cmd=down&saveKey=upload.file&fileName=260907_1681_event.jpg",
-   "content_hash": "a7c3be7f4ecf0122"
-  },
-  {
-   "firm_name": "삼성증권",
-   "event_name": "[연금] 연금저축 점프-업! 이벤트(26.8~10월)",
-   "start_date": "2026-08-01",
-   "end_date": "2026-10-31",
-   "event_url": "https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3871",
-   "raw_text": "연금 [연금] 연금저축 점프-업! 이벤트(26.8~10월) 2026-08-01 ~ 2026-10-31 [카테고리:연금]",
-   "acct_pension": true,
-   "acct_irp": false,
-   "acct_dc": false,
-   "acct_etc": null,
-   "conditions": "대상: 개인연금저축 신규 & 기존 고객\n대상: Welcome 이벤트: 인정 기간(2026.8.1.~10.31) 내 삼성증권 연금저축 최초 신규 개설 고객(연금계좌 폐쇄 후 개설하는 경우는 미인정) 또는 26년 7월 31일 기준 연금저축 잔고가 10만원 미만인 고객\n대상: Re-start 이벤트: 25.1.1 ~ 26.7.31 동안 연금저축 순입금액이 10만원 미만인 고객\n대상: 타사이전 이벤트: 모든 고객\n신청: 이벤트 신청 및 SMS 마케팅 동의 필수\n유지조건: 경품 지급 시점까지 이벤트 신청 및 SMS 마케팅 동의 유지 필수\n유지조건: 경품 지급 시까지 잔고 유지 필수\n유지조건: 이벤트 종료일까지 각 이벤트별 조건을 충족하고, 혜택 지급 시까지 계좌 상태가 정상인 계좌에 한하여 지급\n한도: 이벤트 1,2,3 중복 지급 불가(고객별 최대 혜택 기준으로 한 번만 제공)\n한도: 당사가 진행하는 26년 연금저축 순입금 이벤트로 지급받을 수 있는 횟수는 연간 총 1회로 제한\n순입금액 산정 시 퇴직금(법정 퇴직금과 명예퇴직금, 퇴직위로금, 특별희망퇴직금 등과 같은 법정외 퇴직금 등을 모두 포함)은 입금액에서 제외됩니다. (타사에서 과거 퇴직금을 입금하여 이전하는 경우에도 제외)\n삼성증권 연금저축과 IRP의 상호 이체는 적용되지 않습니다.\n(구)개인연금, (구)연금저축펀드는 본 이벤트에서 제외됩니다.(단, 회사지원 연금저축B2B 이전금액의 경우 인정)\n법인 및 당사 임직원은 혜택이 제공되지 않습니다.\n순입금액의 기준은 입금 인정 기간 내 납입 및 이전된 입금액 - 출금액(세금 및 수수료 포함)으로 산정됩니다.\n이벤트 신청과 입금 순서는 무관합니다.",
-   "benefits": "Welcome 이벤트: 입금 인정 기간 내 연금저축에 1백만원 이상 순입금 → 신세계모바일상품권 1만원 (전원)\nRe-start 이벤트: 입금 인정 기간 내 연금저축에 3백만원 이상 순입금 → 신세계모바일상품권 1만원 (전원)\n타사이전 이벤트: 이전 입금액 5백만원 이상 ~ 1천만원 미만 → 신세계모바일상품권 2만원 (전원)\n타사이전 이벤트: 이전 입금액 1천만원 이상 ~ 3천만원 미만 → 신세계모바일상품권 4만원 (전원)\n타사이전 이벤트: 이전 입금액 3천만원 이상 ~ 5천만원 미만 → 신세계모바일상품권 6만원 (전원)\n타사이전 이벤트: 이전 입금액 5천만원 이상~ 1억원 미만 → 신세계모바일상품권 15만원 (전원)\n타사이전 이벤트: 이전 입금액 1억원 이상 ~ 2억원 미만 → 신세계모바일상품권 30만원 (전원)\n타사이전 이벤트: 이전 입금액 2억원 이상 ~ 3억원 미만 → 신세계모바일상품권 60만원 (전원)\n타사이전 이벤트: 이전 입금액 3억원 이상 → 신세계모바일상품권 100만원 (전원)",
-   "remarks": null,
-   "source_event_id": "3871",
-   "source_content_hash": "7d49f9dd87eaaffe",
-   "extract_schema_version": 3,
-   "benefit_rows": [
-    {
-     "tier_no": 1,
-     "condition_text": "Welcome 이벤트: 입금 인정 기간 내 연금저축에 1백만원 이상 순입금",
-     "benefit_text": "신세계모바일상품권 1만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 2,
-     "condition_text": "Re-start 이벤트: 입금 인정 기간 내 연금저축에 3백만원 이상 순입금",
-     "benefit_text": "신세계모바일상품권 1만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 3,
-     "condition_text": "타사이전 이벤트: 이전 입금액 5백만원 이상 ~ 1천만원 미만",
-     "benefit_text": "신세계모바일상품권 2만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 4,
-     "condition_text": "타사이전 이벤트: 이전 입금액 1천만원 이상 ~ 3천만원 미만",
-     "benefit_text": "신세계모바일상품권 4만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 5,
-     "condition_text": "타사이전 이벤트: 이전 입금액 3천만원 이상 ~ 5천만원 미만",
-     "benefit_text": "신세계모바일상품권 6만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 6,
-     "condition_text": "타사이전 이벤트: 이전 입금액 5천만원 이상~ 1억원 미만",
-     "benefit_text": "신세계모바일상품권 15만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 7,
-     "condition_text": "타사이전 이벤트: 이전 입금액 1억원 이상 ~ 2억원 미만",
-     "benefit_text": "신세계모바일상품권 30만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 8,
-     "condition_text": "타사이전 이벤트: 이전 입금액 2억원 이상 ~ 3억원 미만",
-     "benefit_text": "신세계모바일상품권 60만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 9,
-     "condition_text": "타사이전 이벤트: 이전 입금액 3억원 이상",
-     "benefit_text": "신세계모바일상품권 100만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    }
-   ],
-   "multiplier_rows": [
-    {
-     "source_type": "타사이전",
-     "multiplier": 1.5,
-     "scope": "인정금액",
-     "min_threshold_krw": 10000000,
-     "extra_condition": "",
-     "source": "llm-text"
-    }
-   ],
-   "stackable": false,
-   "annual_claim_limit": 1,
-   "rows_fresh": true,
-   "eligibility": "개인연금저축 신규 & 기존 고객; Welcome 이벤트: 인정 기간(2026.8.1.~10.31) 내 삼성증권 연금저축 최초 신규 개설 고객(연금계좌 폐쇄 후 개설하는 경우는 미인정) 또는 26년 7월 31일 기준 연금저축 잔고가 10만원 미만인 고객; Re-start 이벤트: 25.1.1 ~ 26.7.31 동안 연금저축 순입금액이 10만원 미만인 고객; 타사이전 이벤트: 모든 고객",
-   "exclusions": null,
-   "apply_required": true,
-   "marketing_consent_required": true,
-   "annual_cap_krw": 15000000,
-   "hold_condition": "경품 지급 시점까지 이벤트 신청 및 SMS 마케팅 동의 유지 필수; 경품 지급 시까지 잔고 유지 필수; 이벤트 종료일까지 각 이벤트별 조건을 충족하고, 혜택 지급 시까지 계좌 상태가 정상인 계좌에 한하여 지급",
-   "cond_notes": "한도: 이벤트 1,2,3 중복 지급 불가(고객별 최대 혜택 기준으로 한 번만 제공)\n한도: 당사가 진행하는 26년 연금저축 순입금 이벤트로 지급받을 수 있는 횟수는 연간 총 1회로 제한\n순입금액 산정 시 퇴직금(법정 퇴직금과 명예퇴직금, 퇴직위로금, 특별희망퇴직금 등과 같은 법정외 퇴직금 등을 모두 포함)은 입금액에서 제외됩니다. (타사에서 과거 퇴직금을 입금하여 이전하는 경우에도 제외)\n삼성증권 연금저축과 IRP의 상호 이체는 적용되지 않습니다.\n(구)개인연금, (구)연금저축펀드는 본 이벤트에서 제외됩니다.(단, 회사지원 연금저축B2B 이전금액의 경우 인정)\n법인 및 당사 임직원은 혜택이 제공되지 않습니다.\n순입금액의 기준은 입금 인정 기간 내 납입 및 이전된 입금액 - 출금액(세금 및 수수료 포함)으로 산정됩니다.\n이벤트 신청과 입금 순서는 무관합니다.",
-   "condition_rows": [
-    {
-     "ord": 1,
-     "label": "대상",
-     "value_text": "개인연금저축 신규 & 기존 고객",
-     "source": "llm-text"
-    },
-    {
-     "ord": 2,
-     "label": "대상",
-     "value_text": "Welcome 이벤트: 인정 기간(2026.8.1.~10.31) 내 삼성증권 연금저축 최초 신규 개설 고객(연금계좌 폐쇄 후 개설하는 경우는 미인정) 또는 26년 7월 31일 기준 연금저축 잔고가 10만원 미만인 고객",
-     "source": "llm-text"
-    },
-    {
-     "ord": 3,
-     "label": "대상",
-     "value_text": "Re-start 이벤트: 25.1.1 ~ 26.7.31 동안 연금저축 순입금액이 10만원 미만인 고객",
-     "source": "llm-text"
-    },
-    {
-     "ord": 4,
-     "label": "대상",
-     "value_text": "타사이전 이벤트: 모든 고객",
-     "source": "llm-text"
-    },
-    {
-     "ord": 5,
-     "label": "신청",
-     "value_text": "이벤트 신청 및 SMS 마케팅 동의 필수",
-     "source": "llm-text"
-    },
-    {
-     "ord": 6,
-     "label": "유지조건",
-     "value_text": "경품 지급 시점까지 이벤트 신청 및 SMS 마케팅 동의 유지 필수",
-     "source": "llm-text"
-    },
-    {
-     "ord": 7,
-     "label": "유지조건",
-     "value_text": "경품 지급 시까지 잔고 유지 필수",
-     "source": "llm-text"
-    },
-    {
-     "ord": 8,
-     "label": "유지조건",
-     "value_text": "이벤트 종료일까지 각 이벤트별 조건을 충족하고, 혜택 지급 시까지 계좌 상태가 정상인 계좌에 한하여 지급",
-     "source": "llm-text"
-    },
-    {
-     "ord": 9,
-     "label": "한도",
-     "value_text": "이벤트 1,2,3 중복 지급 불가(고객별 최대 혜택 기준으로 한 번만 제공)",
-     "source": "llm-text"
-    },
-    {
-     "ord": 10,
-     "label": "한도",
-     "value_text": "당사가 진행하는 26년 연금저축 순입금 이벤트로 지급받을 수 있는 횟수는 연간 총 1회로 제한",
-     "source": "llm-text"
-    },
-    {
-     "ord": 11,
-     "label": "기타",
-     "value_text": "순입금액 산정 시 퇴직금(법정 퇴직금과 명예퇴직금, 퇴직위로금, 특별희망퇴직금 등과 같은 법정외 퇴직금 등을 모두 포함)은 입금액에서 제외됩니다. (타사에서 과거 퇴직금을 입금하여 이전하는 경우에도 제외)",
-     "source": "llm-text"
-    },
-    {
-     "ord": 12,
-     "label": "기타",
-     "value_text": "삼성증권 연금저축과 IRP의 상호 이체는 적용되지 않습니다.",
-     "source": "llm-text"
-    },
-    {
-     "ord": 13,
-     "label": "기타",
-     "value_text": "(구)개인연금, (구)연금저축펀드는 본 이벤트에서 제외됩니다.(단, 회사지원 연금저축B2B 이전금액의 경우 인정)",
-     "source": "llm-text"
-    },
-    {
-     "ord": 14,
-     "label": "기타",
-     "value_text": "법인 및 당사 임직원은 혜택이 제공되지 않습니다.",
-     "source": "llm-text"
-    },
-    {
-     "ord": 15,
-     "label": "기타",
-     "value_text": "순입금액의 기준은 입금 인정 기간 내 납입 및 이전된 입금액 - 출금액(세금 및 수수료 포함)으로 산정됩니다.",
-     "source": "llm-text"
-    },
-    {
-     "ord": 16,
-     "label": "기타",
-     "value_text": "이벤트 신청과 입금 순서는 무관합니다.",
-     "source": "llm-text"
-    }
-   ],
-   "extract_method": "text",
-   "last_verified_at": "2026-10-20T01:10:40.220208+00:00",
-   "review_reason": null,
-   "date_source": "list",
-   "needs_review": false,
-   "review_retry_count": 0,
-   "review_retry_key": "7d49f9dd87eaaffe:3:105701",
-   "image_url": "https://www.samsungpop.com/common.do?cmd=down&saveKey=upload.file&fileName=260811_1647_event.jpg",
-   "content_hash": "343329130ae94505"
-  },
-  {
-   "firm_name": "삼성증권",
-   "event_name": "퇴직연금(IRP/DC) 점프-업! 이벤트(26.8~10월)",
-   "start_date": "2026-08-01",
-   "end_date": "2026-10-31",
-   "event_url": "https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3867",
-   "raw_text": "연금 퇴직연금(IRP/DC) 점프-업! 이벤트(26.8~10월) 2026-08-01 ~ 2026-10-31 [카테고리:연금]",
-   "acct_pension": false,
-   "acct_irp": true,
-   "acct_dc": true,
-   "acct_etc": null,
-   "conditions": "대상: IRP 신규 고객 (이벤트 기간 내 최초 IRP 계좌 개설 또는 26.7.31 기준 IRP 잔고 10만원 미만), IRP 복귀 고객 (25.1.1~26.7.31 동안 IRP 순입금액 10만원 미만), IRP 타사 이전 또는 퇴직금 수령 고객, DC 신규 가입 고객\n신청: 이벤트 신청 및 SMS 마케팅 동의 필수\n유지조건: 경품 지급 시까지 이벤트 신청, SMS 마케팅 동의, 잔고 모두 유지 필수\n한도: 퇴직연금특별이익 제공 한도 내에서 제공 (IRP/DC 합산 연간 누적 3만원)\n이벤트 기간 (8.1~10.31) 내 입금 완료 필수\nIRP 계좌 입금 후 IRP 추가납입까지 완료되어야 입금 금액으로 인정\n삼성증권 연금저축과 IRP의 상호 이체는 입금 금액으로 적용되지 않음\n순입금액의 기준은 이벤트 기간 내 납입 및 이전된 입금액 - 출금액(세금 및 수수료 포함)\nDC 신규 가입 조건은 이벤트 기간 내 DC계좌 개설 완료 (단, 이벤트 기간 내 소속회사 DC전환신청 시 2026년 11월 30일까지 계좌 개설 완료 인정)",
-   "benefits": "순입금액 1백만원 이상 ~ 3백만원 미만 → 네이버페이 포인트쿠폰 2만원 (전원)\n순입금액 3백만원 이상 → 네이버페이 포인트쿠폰 3만원 (전원)\n순입금액 3백만원 이상 ~ 6백만원 미만 → 네이버페이 포인트 쿠폰 1만원 (전원)\n순입금액 6백만원 이상 → 네이버페이 포인트 쿠폰 2만원 (전원)\nIRP에 1백만원 이상 순입금 시 (퇴직금 입금, 타사 이전만 인정) → 네이버페이 포인트 쿠폰 3만원 (전원)\n삼성증권 DC 신규 가입 시 → 네이버페이 포인트 쿠폰 3만원 (전원)",
-   "remarks": "제외재원 조항 원문에 존재하나 추출 누락 — 원문 확인 필요",
-   "source_event_id": "3867",
-   "source_content_hash": "a21094bc6f33cb47",
-   "extract_schema_version": 3,
-   "benefit_rows": [
-    {
-     "tier_no": 1,
-     "condition_text": "순입금액 1백만원 이상 ~ 3백만원 미만",
-     "benefit_text": "네이버페이 포인트쿠폰 2만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 2,
-     "condition_text": "순입금액 3백만원 이상",
-     "benefit_text": "네이버페이 포인트쿠폰 3만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 3,
-     "condition_text": "순입금액 3백만원 이상 ~ 6백만원 미만",
-     "benefit_text": "네이버페이 포인트 쿠폰 1만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 4,
-     "condition_text": "순입금액 6백만원 이상",
-     "benefit_text": "네이버페이 포인트 쿠폰 2만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 5,
-     "condition_text": "IRP에 1백만원 이상 순입금 시 (퇴직금 입금, 타사 이전만 인정)",
-     "benefit_text": "네이버페이 포인트 쿠폰 3만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    },
-    {
-     "tier_no": 6,
-     "condition_text": "삼성증권 DC 신규 가입 시",
-     "benefit_text": "네이버페이 포인트 쿠폰 3만원",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-text"
-    }
-   ],
-   "multiplier_rows": [],
-   "stackable": false,
-   "annual_claim_limit": 1,
-   "rows_fresh": true,
-   "eligibility": "IRP 신규 고객 (이벤트 기간 내 최초 IRP 계좌 개설 또는 26.7.31 기준 IRP 잔고 10만원 미만), IRP 복귀 고객 (25.1.1~26.7.31 동안 IRP 순입금액 10만원 미만), IRP 타사 이전 또는 퇴직금 수령 고객, DC 신규 가입 고객",
-   "exclusions": null,
-   "apply_required": true,
-   "marketing_consent_required": true,
-   "annual_cap_krw": 30000,
-   "hold_condition": "경품 지급 시까지 이벤트 신청, SMS 마케팅 동의, 잔고 모두 유지 필수",
-   "cond_notes": "한도: 퇴직연금특별이익 제공 한도 내에서 제공 (IRP/DC 합산 연간 누적 3만원)\n이벤트 기간 (8.1~10.31) 내 입금 완료 필수\nIRP 계좌 입금 후 IRP 추가납입까지 완료되어야 입금 금액으로 인정\n삼성증권 연금저축과 IRP의 상호 이체는 입금 금액으로 적용되지 않음\n순입금액의 기준은 이벤트 기간 내 납입 및 이전된 입금액 - 출금액(세금 및 수수료 포함)\nDC 신규 가입 조건은 이벤트 기간 내 DC계좌 개설 완료 (단, 이벤트 기간 내 소속회사 DC전환신청 시 2026년 11월 30일까지 계좌 개설 완료 인정)",
-   "condition_rows": [
-    {
-     "ord": 1,
-     "label": "대상",
-     "value_text": "IRP 신규 고객 (이벤트 기간 내 최초 IRP 계좌 개설 또는 26.7.31 기준 IRP 잔고 10만원 미만), IRP 복귀 고객 (25.1.1~26.7.31 동안 IRP 순입금액 10만원 미만), IRP 타사 이전 또는 퇴직금 수령 고객, DC 신규 가입 고객",
-     "source": "llm-text"
-    },
-    {
-     "ord": 2,
-     "label": "신청",
-     "value_text": "이벤트 신청 및 SMS 마케팅 동의 필수",
-     "source": "llm-text"
-    },
-    {
-     "ord": 3,
-     "label": "유지조건",
-     "value_text": "경품 지급 시까지 이벤트 신청, SMS 마케팅 동의, 잔고 모두 유지 필수",
-     "source": "llm-text"
-    },
-    {
-     "ord": 4,
-     "label": "한도",
-     "value_text": "퇴직연금특별이익 제공 한도 내에서 제공 (IRP/DC 합산 연간 누적 3만원)",
-     "source": "llm-text"
-    },
-    {
-     "ord": 5,
-     "label": "기타",
-     "value_text": "이벤트 기간 (8.1~10.31) 내 입금 완료 필수",
-     "source": "llm-text"
-    },
-    {
-     "ord": 6,
-     "label": "기타",
-     "value_text": "IRP 계좌 입금 후 IRP 추가납입까지 완료되어야 입금 금액으로 인정",
-     "source": "llm-text"
-    },
-    {
-     "ord": 7,
-     "label": "기타",
-     "value_text": "삼성증권 연금저축과 IRP의 상호 이체는 입금 금액으로 적용되지 않음",
-     "source": "llm-text"
-    },
-    {
-     "ord": 8,
-     "label": "기타",
-     "value_text": "순입금액의 기준은 이벤트 기간 내 납입 및 이전된 입금액 - 출금액(세금 및 수수료 포함)",
-     "source": "llm-text"
-    },
-    {
-     "ord": 9,
-     "label": "기타",
-     "value_text": "DC 신규 가입 조건은 이벤트 기간 내 DC계좌 개설 완료 (단, 이벤트 기간 내 소속회사 DC전환신청 시 2026년 11월 30일까지 계좌 개설 완료 인정)",
-     "source": "llm-text"
-    }
-   ],
-   "extract_method": "text",
-   "last_verified_at": "2026-10-20T01:11:10.121461+00:00",
-   "review_reason": "제외재원 조항 원문에 존재하나 추출 누락 — 원문 확인 필요",
-   "date_source": "list",
-   "needs_review": true,
-   "review_retry_count": 1,
-   "review_retry_key": "a21094bc6f33cb47:3:105701",
-   "image_url": "https://www.samsungpop.com/common.do?cmd=down&saveKey=upload.file&fileName=260729_1646_event.jpg",
-   "content_hash": "9155d85e25b9a33d"
-  },
-  {
-   "firm_name": "삼성증권",
-   "event_name": "'26년 연금저축계좌 ETF/리츠 온라인 거래수수료 혜택",
-   "start_date": "2026-01-01",
-   "end_date": "2026-12-31",
-   "event_url": "https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3722",
-   "raw_text": "연금 '26년 연금저축계좌 ETF/리츠 온라인 거래수수료 혜택 2026-01-01 ~ 2026-12-31 [카테고리:연금]",
-   "acct_pension": true,
-   "acct_irp": false,
-   "acct_dc": false,
-   "acct_etc": null,
-   "conditions": "대상: 기존/신규고객 누구나\n신청: 별도 신청 없이 적용",
-   "benefits": "연금저축계좌 내 ETF 온라인 거래 → 온라인 거래 수수료 0.0042087% (전원)\n연금저축계좌 내 리츠 온라인 거래 → 온라인 거래 수수료 0.0036396% (전원)",
-   "remarks": null,
-   "source_event_id": "3722",
-   "source_content_hash": "1340e4388d3d4c8b",
-   "extract_schema_version": 3,
-   "extract_method": "text",
-   "review_reason": null,
-   "last_verified_at": "2026-10-20T01:10:11.596674+00:00",
-   "date_source": "list",
-   "needs_review": false,
-   "image_url": "https://www.samsungpop.com/common.do?cmd=down&saveKey=upload.file&fileName=251230_1551_event.jpg",
-   "content_hash": "df6c38b907d8c2fb"
   },
   {
    "firm_name": "KB증권",
@@ -804,53 +291,16 @@
    "acct_dc": false,
    "acct_etc": null,
    "conditions": "대상: 비대면으로 IRP 개설 고객\n개인형IRP 기본 수수료율은 1억5천만원 이하 연 0.25%, 1억5천만원 초과 연 0.20%입니다. (단, 비대면 개설 시 운용/자산관리 수수료 면제)",
-   "benefits": "비대면으로 IRP 개설 → 운용 자산관리 제도 수수료 평생 ZERO (전원)",
+   "benefits": "KB증권 IRP 비대면 계좌개설시 → 운용·자산관리 제도 수수료 평생 무료 (전원)",
    "remarks": null,
    "source_event_id": "10010482",
-   "source_content_hash": "3b8a1653ff3435d7",
+   "source_content_hash": "cfecdd00d5fcc951",
    "extract_schema_version": 3,
-   "benefit_rows": [
-    {
-     "tier_no": 1,
-     "condition_text": "비대면으로 IRP 개설",
-     "benefit_text": "운용 자산관리 제도 수수료 평생 ZERO",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-ocr"
-    }
-   ],
-   "multiplier_rows": [],
-   "stackable": false,
-   "annual_claim_limit": null,
-   "rows_fresh": true,
-   "eligibility": "비대면으로 IRP 개설 고객",
-   "exclusions": null,
-   "apply_required": null,
-   "marketing_consent_required": null,
-   "annual_cap_krw": null,
-   "hold_condition": null,
-   "cond_notes": "개인형IRP 기본 수수료율은 1억5천만원 이하 연 0.25%, 1억5천만원 초과 연 0.20%입니다. (단, 비대면 개설 시 운용/자산관리 수수료 면제)",
-   "condition_rows": [
-    {
-     "ord": 1,
-     "label": "대상",
-     "value_text": "비대면으로 IRP 개설 고객",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 2,
-     "label": "기타",
-     "value_text": "개인형IRP 기본 수수료율은 1억5천만원 이하 연 0.25%, 1억5천만원 초과 연 0.20%입니다. (단, 비대면 개설 시 운용/자산관리 수수료 면제)",
-     "source": "llm-ocr"
-    }
-   ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-10-20T01:11:42.076062+00:00",
    "review_reason": null,
+   "last_verified_at": "2026-11-30T02:37:08.174780+00:00",
    "date_source": null,
    "needs_review": false,
-   "review_retry_count": 0,
-   "review_retry_key": "3b8a1653ff3435d7:3:105701",
    "image_url": "https://etcimg.kbsec.com/html/design/20261012144156/img_01.jpg",
    "content_hash": "a7a6d3821e4f17ad"
   },
@@ -865,24 +315,24 @@
    "acct_irp": true,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: KB증권 IRP계좌 보유 개인고객\n유지조건: 2027년 1월 1일 ~ 2027년 1월 31일 잔고유지\n한도: 퇴직연금(DC/IRP) 이벤트 혜택 고객당 연간 누적 합산 3만원 이내 제한\n대상: 청년 대상 (생년월일 기준 1991-01-01 ~ 2011-12-31)\n유지조건: 2027년 1월 31일까지 해당 계좌 보유 필수 (폐쇄 시 혜택 제외)\n최초신규: 이벤트 기간 내 KB증권 최초 IRP 개설 고객\n휴면: 2026년 9월 30일 기준 잔고 0원 및 2026년 1월 1일 ~ 9월 30일까지 출금 이력 없는 고객 (IRP 전계좌 기준)\n최초신규 고객은 이벤트 시작 전 KB증권 IRP 개설 및 해지 이력 보유 시 제외\n유지조건: 잔고유지기간에 보유중인 IRP 전계좌에서 출금(해지, 이전 포함) 발생 시 혜택 지급 대상에서 제외\n순매수 인정 대상 상품: 채권, 국내주식형펀드 (ETF, MMF 등 제외)\n유지조건: 잔고유지기간에 매도(채권만기만료, 청약취소 등 포함) 발생 시 혜택 지급 대상에서 제외\n신청: 이벤트 신청 필수",
-   "benefits": "청년 대상 IRP 계좌 최초 신규 개설 → 1만원 (전원)\n최초신규 또는 휴면 고객 (이벤트 1), 순입금 10만원 이상 ~ 1백만원 미만 → 1만원 (전원)\n최초신규 또는 휴면 고객 (이벤트 1), 순입금 1백만원 이상 ~ 3백만원 미만 → 2만원 (전원)\n최초신규 또는 휴면 고객 (이벤트 1), 순입금 3백만원 이상 → 3만원 (전원)\n순입금 (이벤트 2) 10만원 이상 ~ 1백만원 미만 → 5천원 (전원)\n순입금 (이벤트 2) 1백만원 이상 ~ 3백만원 미만 → 1만원 (전원)\n순입금 (이벤트 2) 3백만원 이상 ~ 9백만원 미만 → 2만원 (전원)\n순입금 (이벤트 2) 9백만원 이상 → 3만원 (전원)\n채권 또는 국내주식형펀드 순매수 (이벤트 3) 3백만원 이상 ~ 9백만원 미만 → 1만원 (전원)\n채권 또는 국내주식형펀드 순매수 (이벤트 3) 9백만원 이상 ~ 2천만원 미만 → 2만원 (전원)\n채권 또는 국내주식형펀드 순매수 (이벤트 3) 2천만원 이상 → 3만원 (전원)",
+   "conditions": "대상: KB증권 IRP계좌 보유 개인고객\n신청: 이벤트 신청 필수\n유지조건: 잔고유지 기간: 2027년 1월 1일 ~ 2027년 1월 31일 (잔고유지조건 미충족시 혜택지급 대상에서 제외)\n한도: 고객당 연간 누적 합산 3만원 이내로 제한 (2026년 IRP 순입금 시즌4 이벤트는 2027년 한도에 합산)\nSpecial Event 청년 대상: 생년월일 기준 1991년 1월 1일 ~ 2011년 12월 31일\nSpecial Event 조건: 이벤트 기간 내 당사 IRP 계좌 최초신규 개설, 27.1.31까지 해당 계좌 보유 필수, 폐쇄 시 제외\n이벤트 1 최초신규: 이벤트 기간내 KB증권 최초로 IRP 개설 고객\n이벤트 1 휴면: 26년 9월30일 기준 잔고 0원 & '26년 1월 1일 ~ 9월 30일까지 출금 이력 없는 고객 (IRP 전계좌 기준)\n이벤트 1 최초신규의 경우 이벤트 시작 전 KB증권 IRP 개설 및 해지 이력 보유 시 제외\n이벤트 2 순입금 항목: 개인납입, 퇴직금, 타사연금 이전, 당사/타사ISA 만기전환\n이벤트 3 대상 상품: 채권, 국내주식형펀드\n이벤트 3 순매수 인정: 대상 상품에 한해서 순매수 인정 (ETF, MMF 등 그 외 상품 제외)\n이벤트 3 채권/펀드 상품간 순매수 금액 합산 불가\n이벤트 3 실적 산정: 이벤트 기간 내 결제완료 및 결제 완료된 금액 기준으로 산정\n이벤트 3 개인투자용 국채 청약금액도 채권 순매수 금액에 포함되며, 이벤트 기간 내 배정 완료된 금액 기준으로 실적 인정\n이벤트 3 잔고유지기간에 매도(채권만기 도래, 청약취소 등 포함) 발생 시 혜택 대상에서 제외",
+   "benefits": "청년 대상 계좌개설 → 1만원 혜택 (전원)\n이벤트 1 순입금 10만원 이상 ~ 1백만원 미만 → 1만원 (전원)\n이벤트 1 순입금 1백만원 이상 ~ 3백만원 미만 → 2만원 (전원)\n이벤트 1 순입금 3백만원 이상 → 3만원 (전원)\n이벤트 2 순입금 10만원 이상 ~ 1백만원 미만 → 5천원 (전원)\n이벤트 2 순입금 1백만원 이상 ~ 3백만원 미만 → 1만원 (전원)\n이벤트 2 순입금 3백만원 이상 ~ 9백만원 미만 → 2만원 (전원)\n이벤트 2 순입금 9백만원 이상 → 3만원 (전원)\n이벤트 3 순매수 3백만원 이상 ~ 9백만원 미만 → 1만원 (전원)\n이벤트 3 순매수 9백만원 이상 ~ 2천만원 미만 → 2만원 (전원)\n이벤트 3 순매수 2천만원 이상 → 3만원 (전원)",
    "remarks": null,
    "source_event_id": "10010426",
-   "source_content_hash": "371c273b0f178637",
+   "source_content_hash": "30b2668fe0b3f9ee",
    "extract_schema_version": 3,
    "benefit_rows": [
     {
      "tier_no": 1,
-     "condition_text": "청년 대상 IRP 계좌 최초 신규 개설",
-     "benefit_text": "1만원",
+     "condition_text": "청년 대상 계좌개설",
+     "benefit_text": "1만원 혜택",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
      "tier_no": 2,
-     "condition_text": "최초신규 또는 휴면 고객 (이벤트 1), 순입금 10만원 이상 ~ 1백만원 미만",
+     "condition_text": "이벤트 1 순입금 10만원 이상 ~ 1백만원 미만",
      "benefit_text": "1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -890,7 +340,7 @@
     },
     {
      "tier_no": 3,
-     "condition_text": "최초신규 또는 휴면 고객 (이벤트 1), 순입금 1백만원 이상 ~ 3백만원 미만",
+     "condition_text": "이벤트 1 순입금 1백만원 이상 ~ 3백만원 미만",
      "benefit_text": "2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -898,7 +348,7 @@
     },
     {
      "tier_no": 4,
-     "condition_text": "최초신규 또는 휴면 고객 (이벤트 1), 순입금 3백만원 이상",
+     "condition_text": "이벤트 1 순입금 3백만원 이상",
      "benefit_text": "3만원",
      "award_method": "전원",
      "award_limit": null,
@@ -906,7 +356,7 @@
     },
     {
      "tier_no": 5,
-     "condition_text": "순입금 (이벤트 2) 10만원 이상 ~ 1백만원 미만",
+     "condition_text": "이벤트 2 순입금 10만원 이상 ~ 1백만원 미만",
      "benefit_text": "5천원",
      "award_method": "전원",
      "award_limit": null,
@@ -914,7 +364,7 @@
     },
     {
      "tier_no": 6,
-     "condition_text": "순입금 (이벤트 2) 1백만원 이상 ~ 3백만원 미만",
+     "condition_text": "이벤트 2 순입금 1백만원 이상 ~ 3백만원 미만",
      "benefit_text": "1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -922,7 +372,7 @@
     },
     {
      "tier_no": 7,
-     "condition_text": "순입금 (이벤트 2) 3백만원 이상 ~ 9백만원 미만",
+     "condition_text": "이벤트 2 순입금 3백만원 이상 ~ 9백만원 미만",
      "benefit_text": "2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -930,7 +380,7 @@
     },
     {
      "tier_no": 8,
-     "condition_text": "순입금 (이벤트 2) 9백만원 이상",
+     "condition_text": "이벤트 2 순입금 9백만원 이상",
      "benefit_text": "3만원",
      "award_method": "전원",
      "award_limit": null,
@@ -938,7 +388,7 @@
     },
     {
      "tier_no": 9,
-     "condition_text": "채권 또는 국내주식형펀드 순매수 (이벤트 3) 3백만원 이상 ~ 9백만원 미만",
+     "condition_text": "이벤트 3 순매수 3백만원 이상 ~ 9백만원 미만",
      "benefit_text": "1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -946,7 +396,7 @@
     },
     {
      "tier_no": 10,
-     "condition_text": "채권 또는 국내주식형펀드 순매수 (이벤트 3) 9백만원 이상 ~ 2천만원 미만",
+     "condition_text": "이벤트 3 순매수 9백만원 이상 ~ 2천만원 미만",
      "benefit_text": "2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -954,7 +404,7 @@
     },
     {
      "tier_no": 11,
-     "condition_text": "채권 또는 국내주식형펀드 순매수 (이벤트 3) 2천만원 이상",
+     "condition_text": "이벤트 3 순매수 2천만원 이상",
      "benefit_text": "3만원",
      "award_method": "전원",
      "award_limit": null,
@@ -975,20 +425,20 @@
      "multiplier": 2.0,
      "scope": "인정금액",
      "min_threshold_krw": 0,
-     "extra_condition": "채권 거래금액",
+     "extra_condition": "채권에 한함",
      "source": "llm-ocr"
     }
    ],
    "stackable": true,
    "annual_claim_limit": null,
    "rows_fresh": true,
-   "eligibility": "KB증권 IRP계좌 보유 개인고객; 청년 대상 (생년월일 기준 1991-01-01 ~ 2011-12-31)",
+   "eligibility": "KB증권 IRP계좌 보유 개인고객",
    "exclusions": null,
    "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": 30000,
-   "hold_condition": "2027년 1월 1일 ~ 2027년 1월 31일 잔고유지; 2027년 1월 31일까지 해당 계좌 보유 필수 (폐쇄 시 혜택 제외); 잔고유지기간에 보유중인 IRP 전계좌에서 출금(해지, 이전 포함) 발생 시 혜택 지급 대상에서 제외; 잔고유지기간에 매도(채권만기만료, 청약취소 등 포함) 발생 시 혜택 지급 대상에서 제외",
-   "cond_notes": "한도: 퇴직연금(DC/IRP) 이벤트 혜택 고객당 연간 누적 합산 3만원 이내 제한\n최초신규: 이벤트 기간 내 KB증권 최초 IRP 개설 고객\n휴면: 2026년 9월 30일 기준 잔고 0원 및 2026년 1월 1일 ~ 9월 30일까지 출금 이력 없는 고객 (IRP 전계좌 기준)\n최초신규 고객은 이벤트 시작 전 KB증권 IRP 개설 및 해지 이력 보유 시 제외\n순매수 인정 대상 상품: 채권, 국내주식형펀드 (ETF, MMF 등 제외)",
+   "hold_condition": "잔고유지 기간: 2027년 1월 1일 ~ 2027년 1월 31일 (잔고유지조건 미충족시 혜택지급 대상에서 제외)",
+   "cond_notes": "한도: 고객당 연간 누적 합산 3만원 이내로 제한 (2026년 IRP 순입금 시즌4 이벤트는 2027년 한도에 합산)\nSpecial Event 청년 대상: 생년월일 기준 1991년 1월 1일 ~ 2011년 12월 31일\nSpecial Event 조건: 이벤트 기간 내 당사 IRP 계좌 최초신규 개설, 27.1.31까지 해당 계좌 보유 필수, 폐쇄 시 제외\n이벤트 1 최초신규: 이벤트 기간내 KB증권 최초로 IRP 개설 고객\n이벤트 1 휴면: 26년 9월30일 기준 잔고 0원 & '26년 1월 1일 ~ 9월 30일까지 출금 이력 없는 고객 (IRP 전계좌 기준)\n이벤트 1 최초신규의 경우 이벤트 시작 전 KB증권 IRP 개설 및 해지 이력 보유 시 제외\n이벤트 2 순입금 항목: 개인납입, 퇴직금, 타사연금 이전, 당사/타사ISA 만기전환\n이벤트 3 대상 상품: 채권, 국내주식형펀드\n이벤트 3 순매수 인정: 대상 상품에 한해서 순매수 인정 (ETF, MMF 등 그 외 상품 제외)\n이벤트 3 채권/펀드 상품간 순매수 금액 합산 불가\n이벤트 3 실적 산정: 이벤트 기간 내 결제완료 및 결제 완료된 금액 기준으로 산정\n이벤트 3 개인투자용 국채 청약금액도 채권 순매수 금액에 포함되며, 이벤트 기간 내 배정 완료된 금액 기준으로 실적 인정\n이벤트 3 잔고유지기간에 매도(채권만기 도래, 청약취소 등 포함) 발생 시 혜택 대상에서 제외",
    "condition_rows": [
     {
      "ord": 1,
@@ -998,79 +448,103 @@
     },
     {
      "ord": 2,
-     "label": "유지조건",
-     "value_text": "2027년 1월 1일 ~ 2027년 1월 31일 잔고유지",
+     "label": "신청",
+     "value_text": "이벤트 신청 필수",
      "source": "llm-ocr"
     },
     {
      "ord": 3,
-     "label": "한도",
-     "value_text": "퇴직연금(DC/IRP) 이벤트 혜택 고객당 연간 누적 합산 3만원 이내 제한",
+     "label": "유지조건",
+     "value_text": "잔고유지 기간: 2027년 1월 1일 ~ 2027년 1월 31일 (잔고유지조건 미충족시 혜택지급 대상에서 제외)",
      "source": "llm-ocr"
     },
     {
      "ord": 4,
-     "label": "대상",
-     "value_text": "청년 대상 (생년월일 기준 1991-01-01 ~ 2011-12-31)",
+     "label": "한도",
+     "value_text": "고객당 연간 누적 합산 3만원 이내로 제한 (2026년 IRP 순입금 시즌4 이벤트는 2027년 한도에 합산)",
      "source": "llm-ocr"
     },
     {
      "ord": 5,
-     "label": "유지조건",
-     "value_text": "2027년 1월 31일까지 해당 계좌 보유 필수 (폐쇄 시 혜택 제외)",
+     "label": "기타",
+     "value_text": "Special Event 청년 대상: 생년월일 기준 1991년 1월 1일 ~ 2011년 12월 31일",
      "source": "llm-ocr"
     },
     {
      "ord": 6,
      "label": "기타",
-     "value_text": "최초신규: 이벤트 기간 내 KB증권 최초 IRP 개설 고객",
+     "value_text": "Special Event 조건: 이벤트 기간 내 당사 IRP 계좌 최초신규 개설, 27.1.31까지 해당 계좌 보유 필수, 폐쇄 시 제외",
      "source": "llm-ocr"
     },
     {
      "ord": 7,
      "label": "기타",
-     "value_text": "휴면: 2026년 9월 30일 기준 잔고 0원 및 2026년 1월 1일 ~ 9월 30일까지 출금 이력 없는 고객 (IRP 전계좌 기준)",
+     "value_text": "이벤트 1 최초신규: 이벤트 기간내 KB증권 최초로 IRP 개설 고객",
      "source": "llm-ocr"
     },
     {
      "ord": 8,
      "label": "기타",
-     "value_text": "최초신규 고객은 이벤트 시작 전 KB증권 IRP 개설 및 해지 이력 보유 시 제외",
+     "value_text": "이벤트 1 휴면: 26년 9월30일 기준 잔고 0원 & '26년 1월 1일 ~ 9월 30일까지 출금 이력 없는 고객 (IRP 전계좌 기준)",
      "source": "llm-ocr"
     },
     {
      "ord": 9,
-     "label": "유지조건",
-     "value_text": "잔고유지기간에 보유중인 IRP 전계좌에서 출금(해지, 이전 포함) 발생 시 혜택 지급 대상에서 제외",
+     "label": "기타",
+     "value_text": "이벤트 1 최초신규의 경우 이벤트 시작 전 KB증권 IRP 개설 및 해지 이력 보유 시 제외",
      "source": "llm-ocr"
     },
     {
      "ord": 10,
      "label": "기타",
-     "value_text": "순매수 인정 대상 상품: 채권, 국내주식형펀드 (ETF, MMF 등 제외)",
+     "value_text": "이벤트 2 순입금 항목: 개인납입, 퇴직금, 타사연금 이전, 당사/타사ISA 만기전환",
      "source": "llm-ocr"
     },
     {
      "ord": 11,
-     "label": "유지조건",
-     "value_text": "잔고유지기간에 매도(채권만기만료, 청약취소 등 포함) 발생 시 혜택 지급 대상에서 제외",
+     "label": "기타",
+     "value_text": "이벤트 3 대상 상품: 채권, 국내주식형펀드",
      "source": "llm-ocr"
     },
     {
      "ord": 12,
-     "label": "신청",
-     "value_text": "이벤트 신청 필수",
+     "label": "기타",
+     "value_text": "이벤트 3 순매수 인정: 대상 상품에 한해서 순매수 인정 (ETF, MMF 등 그 외 상품 제외)",
+     "source": "llm-ocr"
+    },
+    {
+     "ord": 13,
+     "label": "기타",
+     "value_text": "이벤트 3 채권/펀드 상품간 순매수 금액 합산 불가",
+     "source": "llm-ocr"
+    },
+    {
+     "ord": 14,
+     "label": "기타",
+     "value_text": "이벤트 3 실적 산정: 이벤트 기간 내 결제완료 및 결제 완료된 금액 기준으로 산정",
+     "source": "llm-ocr"
+    },
+    {
+     "ord": 15,
+     "label": "기타",
+     "value_text": "이벤트 3 개인투자용 국채 청약금액도 채권 순매수 금액에 포함되며, 이벤트 기간 내 배정 완료된 금액 기준으로 실적 인정",
+     "source": "llm-ocr"
+    },
+    {
+     "ord": 16,
+     "label": "기타",
+     "value_text": "이벤트 3 잔고유지기간에 매도(채권만기 도래, 청약취소 등 포함) 발생 시 혜택 대상에서 제외",
      "source": "llm-ocr"
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-10-20T01:12:36.796099+00:00",
+   "last_verified_at": "2026-11-30T02:37:58.508597+00:00",
    "review_reason": null,
    "date_source": "llm",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "371c273b0f178637:3:105701",
-   "image_url": "https://etcimg.kbsec.com/html/design/20260914163006/img_02.jpg",
+   "review_retry_key": "30b2668fe0b3f9ee:3:105707",
+   "image_url": "https://etcimg.kbsec.com/html/design/20260914163006/img2_01.jpg",
    "content_hash": "19064e47cadbe6c7"
   },
   {
@@ -1084,16 +558,16 @@
    "acct_irp": false,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: KB증권 연금저축 계좌 보유 개인고객\n신청: 이벤트 신청 필수\n유지조건: 잔고유지 기간: 2027.01.01 ~ 2027.01.31 (잔고유지조건 미충족시 혜택 지급대상에서 제외)\n유지조건: 이벤트2: 보유중인 연금저축 전계좌 중에서 잔고유지기간 (27.1.1~1.31)에 1원 이상 출금(해지, 이전, 당사 본인명의 연금계좌간 대체 포함) 발생 시 혜택지급 대상에서 제외\n유지조건: 이벤트4: 연금저축 전계좌 기준 잔고유지기간 (27.1.1~1.31) 내 1원 이상 매도 발생 시 혜택지급 대상에서 제외\n한도: 이벤트2 상품권 3종 중 1종 선택\n한도: 이벤트3 각 기간별 중복 혜택은 불가하며, 총 1회 혜택 지급\n계좌 개설 후 타사 연금 이전 시 수관 전에 개인 입금이 발생되면 타사 연금 수관이 불가합니다.\n순입금액 산정 시 퇴직금은 입금액에서 제외\n이벤트1 최초신규는 이벤트 시작 전 KB증권 연금저축계좌의 개설 및 해지 이력 보유 시 제외\n이벤트3: 600만원 이상 순입금액 중 최소 1원 이상은 연금저축계좌에 직접 입금(개인납입)해야 조건 충족",
-   "benefits": "최초신규 또는 휴면고객이 이벤트 기간 내 연금저축계좌에 1백만원 이상 순입금 → 연금저축 ETF 쿠폰 30,000원 (전원)\n순입금 3백만원 이상 ~ 5백만원 미만 → 백화점 상품권 1만원 (전원)\n순입금 5백만원 이상 ~ 1천만원 미만 → 백화점 상품권 2만원 (전원)\n순입금 5백만원 이상 ~ 1천만원 미만 → BOSS QC 헤드폰 (추첨 10명)\n순입금 1천만원 이상 ~ 3천만원 미만 → 백화점 상품권 5만원 (전원)\n순입금 3천만원 이상 ~ 5천만원 미만 → 백화점 상품권 7만원 (전원)\n순입금 3천만원 이상 ~ 5천만원 미만 → LG 퓨리케어 AI에어로퍼니처 (추첨 5명)\n순입금 5천만원 이상 ~ 7천만원 미만 → 백화점 상품권 15만원 (전원)\n순입금 7천만원 이상 ~ 1억원 미만 → 백화점 상품권 20만원 (전원)\n순입금 7천만원 이상 ~ 1억원 미만 → LG 스탠바이미 MAX (추첨 3명)\n순입금 1억원 이상 ~ 1억 5천만원 미만 → 백화점 상품권 30만원 (전원)\n순입금 1억 5천만원 이상 ~ 2억원 미만 → 백화점 상품권 50만원 (전원)\n순입금 1억 5천만원 이상 ~ 2억원 미만 → LG 스타일러 오브제컬렉션 (추첨 2명)\n순입금 2억원 이상 ~ 3억원 미만 → 백화점 상품권 70만원 (전원)\n순입금 3억원 이상 ~ 5억원 미만 → 백화점 상품권 100만원 (전원)\n순입금 3억원 이상 ~ 5억원 미만 → LG 올레드 AI 65인치 TV (추첨 1명)\n순입금 5억원 이상 → 백화점 상품권 150만원 (전원)\n26.1.1 ~ 10.31 기간 내 당사 연금저축 순입금액 600만원 이상 (개인납입 최소 1원 이상 포함) → 연금저축전용 ETF 매수 쿠폰 2만원 (전원)\n26.1.1 ~ 11.30 기간 내 당사 연금저축 순입금액 600만원 이상 (개인납입 최소 1원 이상 포함) → 연금저축전용 ETF 매수 쿠폰 2만원 (전원)\n26.1.1 ~ 12.31 기간 내 당사 연금저축 순입금액 600만원 이상 (개인납입 최소 1원 이상 포함) → 연금저축전용 ETF 매폰 2만원 (전원)\n순매수 3백만원 이상 ~ 5백만원 미만 → Npay쿠폰 1만원 (전원)\n순매수 5백만원 이상 ~ 2천만원 미만 → Npay쿠폰 2만원 (전원)\n순매수 2천만원 이상 ~ 5천만원 미만 → Npay쿠폰 3만원 (전원)\n순매수 5천만원 이상 ~ 8천만원 미만 → Npay쿠폰 5만원 (전원)\n순매수 8천만원 이상 ~ 1억원 미만 → Npay쿠폰 7만원 (전원)\n순매수 1억원 이상 → Npay쿠폰 10만원 (전원)",
+   "conditions": "대상: KB증권 연금저축 계좌 보유 개인고객\n신청: 이벤트 신청 필수\n유지조건: 잔고유지 기간: 2027.01.01 ~ 2027.01.31 (미충족시 혜택 지급대상에서 제외)\n순입금 항목: 개인납입, 타사연금 이전, 당사/타사 ISA 만기전환 (퇴직금 제외)\n이벤트1 (최초신규/휴면고객): 이벤트 기간 내 최초 KB증권 연금저축계좌 개설 고객 또는 26년 9월 30일 기준 잔고 0원 & 26년 1월 1일~9월 30일까지 출금 이력 없는 고객 (이벤트 시작 전 개설 및 해지 이력 보유 시 최초신규에서 제외)\n이벤트3 (연말 보너스): 각 기간별 중복 혜택 불가, 총 1회 혜택 지급\n이벤트4 (순매수): 매수금액 - 매도금액으로 산정, 이벤트 기간 내 결제완료 및 결제 완료된 금액 기준, 대상상품 국내주식형펀드 (MMF, ETF 제외), 잔고유지기간(27.1.1~1.31) 내 1원 이상 매도 발생 시 혜택지급 제외\n계좌 개설 후 타사 연금 이전 시 수관 전에 개인 입금이 발생되면 타사 연금 수관 불가",
+   "benefits": "이벤트 기간 내 연금저축계좌에 1백만원 이상 순입금 (최초신규 또는 휴면고객) → 연금저축 ETF 쿠폰 30,000원 (전원)\n순입금 구간 3백만원 이상 ~ 5백만원 미만 → 백화점 상품권 1만원 (전원)\n순입금 구간 5백만원 이상 ~ 1천만원 미만 → 백화점 상품권 2만원 (전원)\n순입금 구간 1천만원 이상 ~ 3천만원 미만 → 백화점 상품권 5만원 (전원)\n순입금 구간 3천만원 이상 ~ 5천만원 미만 → 백화점 상품권 7만원 (전원)\n순입금 구간 5천만원 이상 ~ 7천만원 미만 → 백화점 상품권 15만원 (전원)\n순입금 구간 7천만원 이상 ~ 1억원 미만 → 백화점 상품권 20만원 (전원)\n순입금 구간 1억원 이상 ~ 1억 5천만원 미만 → 백화점 상품권 30만원 (전원)\n순입금 구간 1억 5천만원 이상 ~ 2억원 미만 → 백화점 상품권 50만원 (전원)\n순입금 구간 2억원 이상 ~ 3억원 미만 → 백화점 상품권 70만원 (전원)\n순입금 구간 3억원 이상 ~ 5억원 미만 → 백화점 상품권 100만원 (전원)\n순입금 구간 5억원 이상 → 백화점 상품권 150만원 (전원)\n순입금 구간 5백만원 이상 ~ 1천만원 미만 → BOSS QC 헤드폰 (추첨 10명)\n순입금 구간 5천만원 이상 ~ 7천만원 미만 → LG 퓨리케어 AI에어러피처 (추첨 5명)\n순입금 구간 7천만원 이상 ~ 1억원 미만 → LG 스탠바이미 MAX (추첨 3명)\n순입금 구간 1억 5천만원 이상 ~ 2억원 미만 → LG 스타일러 오브제컬렉션 (추첨 2명)\n순입금 구간 5억원 이상 → LG 올레드 AI 65인치 TV (추첨 1명)\n26.1.1 ~ 10.31 기간 내 당사 연금저축 순입금액 600만원 이상 충족시 (개인납입 최소 1원 이상 필요) → 연금저축전용 ETF 매수 쿠폰 2만원 (전원)\n26.1.1 ~ 11.30 기간 내 당사 연금저축 순입금액 600만원 이상 충족시 (개인납입 최소 1원 이상 필요) → 연금저축전용 ETF 매수 쿠폰 2만원 (전원)\n26.1.1 ~ 12.31 기간 내 당사 연금저축 순입금액 600만원 이상 충족시 (개인납입 최소 1원 이상 필요) → 연금저축전용 ETF 매수 쿠폰 2만원 (전원)\n순매수 구간 3백만원 이상 ~ 5백만원 미만 → Npay쿠폰 1만원 (전원)\n순매수 구간 5백만원 이상 ~ 2천만원 미만 → Npay쿠폰 2만원 (전원)\n순매수 구간 2천만원 이상 ~ 5천만원 미만 → Npay쿠폰 3만원 (전원)\n순매수 구간 5천만원 이상 ~ 8천만원 미만 → Npay쿠폰 5만원 (전원)\n순매수 구간 8천만원 이상 ~ 1억원 미만 → Npay쿠폰 7만원 (전원)\n순매수 구간 1억원 이상 → Npay쿠폰 10만원 (전원)",
    "remarks": null,
    "source_event_id": "10010422",
-   "source_content_hash": "dccdacca41eb3d2e",
+   "source_content_hash": "fa444bec42c39797",
    "extract_schema_version": 3,
    "benefit_rows": [
     {
      "tier_no": 1,
-     "condition_text": "최초신규 또는 휴면고객이 이벤트 기간 내 연금저축계좌에 1백만원 이상 순입금",
+     "condition_text": "이벤트 기간 내 연금저축계좌에 1백만원 이상 순입금 (최초신규 또는 휴면고객)",
      "benefit_text": "연금저축 ETF 쿠폰 30,000원",
      "award_method": "전원",
      "award_limit": null,
@@ -1101,7 +575,7 @@
     },
     {
      "tier_no": 2,
-     "condition_text": "순입금 3백만원 이상 ~ 5백만원 미만",
+     "condition_text": "순입금 구간 3백만원 이상 ~ 5백만원 미만",
      "benefit_text": "백화점 상품권 1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1109,7 +583,7 @@
     },
     {
      "tier_no": 3,
-     "condition_text": "순입금 5백만원 이상 ~ 1천만원 미만",
+     "condition_text": "순입금 구간 5백만원 이상 ~ 1천만원 미만",
      "benefit_text": "백화점 상품권 2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1117,119 +591,119 @@
     },
     {
      "tier_no": 4,
-     "condition_text": "순입금 5백만원 이상 ~ 1천만원 미만",
-     "benefit_text": "BOSS QC 헤드폰",
-     "award_method": "추첨",
-     "award_limit": 10,
-     "source": "llm-ocr"
-    },
-    {
-     "tier_no": 5,
-     "condition_text": "순입금 1천만원 이상 ~ 3천만원 미만",
+     "condition_text": "순입금 구간 1천만원 이상 ~ 3천만원 미만",
      "benefit_text": "백화점 상품권 5만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 6,
-     "condition_text": "순입금 3천만원 이상 ~ 5천만원 미만",
+     "tier_no": 5,
+     "condition_text": "순입금 구간 3천만원 이상 ~ 5천만원 미만",
      "benefit_text": "백화점 상품권 7만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 7,
-     "condition_text": "순입금 3천만원 이상 ~ 5천만원 미만",
-     "benefit_text": "LG 퓨리케어 AI에어로퍼니처",
-     "award_method": "추첨",
-     "award_limit": 5,
-     "source": "llm-ocr"
-    },
-    {
-     "tier_no": 8,
-     "condition_text": "순입금 5천만원 이상 ~ 7천만원 미만",
+     "tier_no": 6,
+     "condition_text": "순입금 구간 5천만원 이상 ~ 7천만원 미만",
      "benefit_text": "백화점 상품권 15만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 9,
-     "condition_text": "순입금 7천만원 이상 ~ 1억원 미만",
+     "tier_no": 7,
+     "condition_text": "순입금 구간 7천만원 이상 ~ 1억원 미만",
      "benefit_text": "백화점 상품권 20만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 10,
-     "condition_text": "순입금 7천만원 이상 ~ 1억원 미만",
-     "benefit_text": "LG 스탠바이미 MAX",
-     "award_method": "추첨",
-     "award_limit": 3,
-     "source": "llm-ocr"
-    },
-    {
-     "tier_no": 11,
-     "condition_text": "순입금 1억원 이상 ~ 1억 5천만원 미만",
+     "tier_no": 8,
+     "condition_text": "순입금 구간 1억원 이상 ~ 1억 5천만원 미만",
      "benefit_text": "백화점 상품권 30만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 12,
-     "condition_text": "순입금 1억 5천만원 이상 ~ 2억원 미만",
+     "tier_no": 9,
+     "condition_text": "순입금 구간 1억 5천만원 이상 ~ 2억원 미만",
      "benefit_text": "백화점 상품권 50만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 13,
-     "condition_text": "순입금 1억 5천만원 이상 ~ 2억원 미만",
-     "benefit_text": "LG 스타일러 오브제컬렉션",
-     "award_method": "추첨",
-     "award_limit": 2,
-     "source": "llm-ocr"
-    },
-    {
-     "tier_no": 14,
-     "condition_text": "순입금 2억원 이상 ~ 3억원 미만",
+     "tier_no": 10,
+     "condition_text": "순입금 구간 2억원 이상 ~ 3억원 미만",
      "benefit_text": "백화점 상품권 70만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 15,
-     "condition_text": "순입금 3억원 이상 ~ 5억원 미만",
+     "tier_no": 11,
+     "condition_text": "순입금 구간 3억원 이상 ~ 5억원 미만",
      "benefit_text": "백화점 상품권 100만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
-     "tier_no": 16,
-     "condition_text": "순입금 3억원 이상 ~ 5억원 미만",
-     "benefit_text": "LG 올레드 AI 65인치 TV",
-     "award_method": "추첨",
-     "award_limit": 1,
-     "source": "llm-ocr"
-    },
-    {
-     "tier_no": 17,
-     "condition_text": "순입금 5억원 이상",
+     "tier_no": 12,
+     "condition_text": "순입금 구간 5억원 이상",
      "benefit_text": "백화점 상품권 150만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
+     "tier_no": 13,
+     "condition_text": "순입금 구간 5백만원 이상 ~ 1천만원 미만",
+     "benefit_text": "BOSS QC 헤드폰",
+     "award_method": "추첨",
+     "award_limit": 10,
+     "source": "llm-ocr"
+    },
+    {
+     "tier_no": 14,
+     "condition_text": "순입금 구간 5천만원 이상 ~ 7천만원 미만",
+     "benefit_text": "LG 퓨리케어 AI에어러피처",
+     "award_method": "추첨",
+     "award_limit": 5,
+     "source": "llm-ocr"
+    },
+    {
+     "tier_no": 15,
+     "condition_text": "순입금 구간 7천만원 이상 ~ 1억원 미만",
+     "benefit_text": "LG 스탠바이미 MAX",
+     "award_method": "추첨",
+     "award_limit": 3,
+     "source": "llm-ocr"
+    },
+    {
+     "tier_no": 16,
+     "condition_text": "순입금 구간 1억 5천만원 이상 ~ 2억원 미만",
+     "benefit_text": "LG 스타일러 오브제컬렉션",
+     "award_method": "추첨",
+     "award_limit": 2,
+     "source": "llm-ocr"
+    },
+    {
+     "tier_no": 17,
+     "condition_text": "순입금 구간 5억원 이상",
+     "benefit_text": "LG 올레드 AI 65인치 TV",
+     "award_method": "추첨",
+     "award_limit": 1,
+     "source": "llm-ocr"
+    },
+    {
      "tier_no": 18,
-     "condition_text": "26.1.1 ~ 10.31 기간 내 당사 연금저축 순입금액 600만원 이상 (개인납입 최소 1원 이상 포함)",
+     "condition_text": "26.1.1 ~ 10.31 기간 내 당사 연금저축 순입금액 600만원 이상 충족시 (개인납입 최소 1원 이상 필요)",
      "benefit_text": "연금저축전용 ETF 매수 쿠폰 2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1237,7 +711,7 @@
     },
     {
      "tier_no": 19,
-     "condition_text": "26.1.1 ~ 11.30 기간 내 당사 연금저축 순입금액 600만원 이상 (개인납입 최소 1원 이상 포함)",
+     "condition_text": "26.1.1 ~ 11.30 기간 내 당사 연금저축 순입금액 600만원 이상 충족시 (개인납입 최소 1원 이상 필요)",
      "benefit_text": "연금저축전용 ETF 매수 쿠폰 2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1245,15 +719,15 @@
     },
     {
      "tier_no": 20,
-     "condition_text": "26.1.1 ~ 12.31 기간 내 당사 연금저축 순입금액 600만원 이상 (개인납입 최소 1원 이상 포함)",
-     "benefit_text": "연금저축전용 ETF 매폰 2만원",
+     "condition_text": "26.1.1 ~ 12.31 기간 내 당사 연금저축 순입금액 600만원 이상 충족시 (개인납입 최소 1원 이상 필요)",
+     "benefit_text": "연금저축전용 ETF 매수 쿠폰 2만원",
      "award_method": "전원",
      "award_limit": null,
      "source": "llm-ocr"
     },
     {
      "tier_no": 21,
-     "condition_text": "순매수 3백만원 이상 ~ 5백만원 미만",
+     "condition_text": "순매수 구간 3백만원 이상 ~ 5백만원 미만",
      "benefit_text": "Npay쿠폰 1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1261,7 +735,7 @@
     },
     {
      "tier_no": 22,
-     "condition_text": "순매수 5백만원 이상 ~ 2천만원 미만",
+     "condition_text": "순매수 구간 5백만원 이상 ~ 2천만원 미만",
      "benefit_text": "Npay쿠폰 2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1269,7 +743,7 @@
     },
     {
      "tier_no": 23,
-     "condition_text": "순매수 2천만원 이상 ~ 5천만원 미만",
+     "condition_text": "순매수 구간 2천만원 이상 ~ 5천만원 미만",
      "benefit_text": "Npay쿠폰 3만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1277,7 +751,7 @@
     },
     {
      "tier_no": 24,
-     "condition_text": "순매수 5천만원 이상 ~ 8천만원 미만",
+     "condition_text": "순매수 구간 5천만원 이상 ~ 8천만원 미만",
      "benefit_text": "Npay쿠폰 5만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1285,7 +759,7 @@
     },
     {
      "tier_no": 25,
-     "condition_text": "순매수 8천만원 이상 ~ 1억원 미만",
+     "condition_text": "순매수 구간 8천만원 이상 ~ 1억원 미만",
      "benefit_text": "Npay쿠폰 7만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1293,7 +767,7 @@
     },
     {
      "tier_no": 26,
-     "condition_text": "순매수 1억원 이상",
+     "condition_text": "순매수 구간 1억원 이상",
      "benefit_text": "Npay쿠폰 10만원",
      "award_method": "전원",
      "award_limit": null,
@@ -1306,7 +780,7 @@
      "multiplier": 2.0,
      "scope": "인정금액",
      "min_threshold_krw": 0,
-     "extra_condition": "고객별 연간 1회로 제한 (22년도에 시행한 연금저축 이벤트 중 타사 연금 이전 혜택 이력이 없는 고객에 한해서 적용)",
+     "extra_condition": "당사 연금저축 이벤트 중 타사 연금 이전 이력이 없는 고객에 한해서 적용",
      "source": "llm-ocr"
     }
    ],
@@ -1318,8 +792,8 @@
    "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": null,
-   "hold_condition": "잔고유지 기간: 2027.01.01 ~ 2027.01.31 (잔고유지조건 미충족시 혜택 지급대상에서 제외); 이벤트2: 보유중인 연금저축 전계좌 중에서 잔고유지기간 (27.1.1~1.31)에 1원 이상 출금(해지, 이전, 당사 본인명의 연금계좌간 대체 포함) 발생 시 혜택지급 대상에서 제외; 이벤트4: 연금저축 전계좌 기준 잔고유지기간 (27.1.1~1.31) 내 1원 이상 매도 발생 시 혜택지급 대상에서 제외",
-   "cond_notes": "한도: 이벤트2 상품권 3종 중 1종 선택\n한도: 이벤트3 각 기간별 중복 혜택은 불가하며, 총 1회 혜택 지급\n계좌 개설 후 타사 연금 이전 시 수관 전에 개인 입금이 발생되면 타사 연금 수관이 불가합니다.\n순입금액 산정 시 퇴직금은 입금액에서 제외\n이벤트1 최초신규는 이벤트 시작 전 KB증권 연금저축계좌의 개설 및 해지 이력 보유 시 제외\n이벤트3: 600만원 이상 순입금액 중 최소 1원 이상은 연금저축계좌에 직접 입금(개인납입)해야 조건 충족",
+   "hold_condition": "잔고유지 기간: 2027.01.01 ~ 2027.01.31 (미충족시 혜택 지급대상에서 제외)",
+   "cond_notes": "순입금 항목: 개인납입, 타사연금 이전, 당사/타사 ISA 만기전환 (퇴직금 제외)\n이벤트1 (최초신규/휴면고객): 이벤트 기간 내 최초 KB증권 연금저축계좌 개설 고객 또는 26년 9월 30일 기준 잔고 0원 & 26년 1월 1일~9월 30일까지 출금 이력 없는 고객 (이벤트 시작 전 개설 및 해지 이력 보유 시 최초신규에서 제외)\n이벤트3 (연말 보너스): 각 기간별 중복 혜택 불가, 총 1회 혜택 지급\n이벤트4 (순매수): 매수금액 - 매도금액으로 산정, 이벤트 기간 내 결제완료 및 결제 완료된 금액 기준, 대상상품 국내주식형펀드 (MMF, ETF 제외), 잔고유지기간(27.1.1~1.31) 내 1원 이상 매도 발생 시 혜택지급 제외\n계좌 개설 후 타사 연금 이전 시 수관 전에 개인 입금이 발생되면 타사 연금 수관 불가",
    "condition_rows": [
     {
      "ord": 1,
@@ -1336,65 +810,47 @@
     {
      "ord": 3,
      "label": "유지조건",
-     "value_text": "잔고유지 기간: 2027.01.01 ~ 2027.01.31 (잔고유지조건 미충족시 혜택 지급대상에서 제외)",
+     "value_text": "잔고유지 기간: 2027.01.01 ~ 2027.01.31 (미충족시 혜택 지급대상에서 제외)",
      "source": "llm-ocr"
     },
     {
      "ord": 4,
-     "label": "유지조건",
-     "value_text": "이벤트2: 보유중인 연금저축 전계좌 중에서 잔고유지기간 (27.1.1~1.31)에 1원 이상 출금(해지, 이전, 당사 본인명의 연금계좌간 대체 포함) 발생 시 혜택지급 대상에서 제외",
+     "label": "기타",
+     "value_text": "순입금 항목: 개인납입, 타사연금 이전, 당사/타사 ISA 만기전환 (퇴직금 제외)",
      "source": "llm-ocr"
     },
     {
      "ord": 5,
-     "label": "유지조건",
-     "value_text": "이벤트4: 연금저축 전계좌 기준 잔고유지기간 (27.1.1~1.31) 내 1원 이상 매도 발생 시 혜택지급 대상에서 제외",
+     "label": "기타",
+     "value_text": "이벤트1 (최초신규/휴면고객): 이벤트 기간 내 최초 KB증권 연금저축계좌 개설 고객 또는 26년 9월 30일 기준 잔고 0원 & 26년 1월 1일~9월 30일까지 출금 이력 없는 고객 (이벤트 시작 전 개설 및 해지 이력 보유 시 최초신규에서 제외)",
      "source": "llm-ocr"
     },
     {
      "ord": 6,
-     "label": "한도",
-     "value_text": "이벤트2 상품권 3종 중 1종 선택",
+     "label": "기타",
+     "value_text": "이벤트3 (연말 보너스): 각 기간별 중복 혜택 불가, 총 1회 혜택 지급",
      "source": "llm-ocr"
     },
     {
      "ord": 7,
-     "label": "한도",
-     "value_text": "이벤트3 각 기간별 중복 혜택은 불가하며, 총 1회 혜택 지급",
+     "label": "기타",
+     "value_text": "이벤트4 (순매수): 매수금액 - 매도금액으로 산정, 이벤트 기간 내 결제완료 및 결제 완료된 금액 기준, 대상상품 국내주식형펀드 (MMF, ETF 제외), 잔고유지기간(27.1.1~1.31) 내 1원 이상 매도 발생 시 혜택지급 제외",
      "source": "llm-ocr"
     },
     {
      "ord": 8,
      "label": "기타",
-     "value_text": "계좌 개설 후 타사 연금 이전 시 수관 전에 개인 입금이 발생되면 타사 연금 수관이 불가합니다.",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 9,
-     "label": "기타",
-     "value_text": "순입금액 산정 시 퇴직금은 입금액에서 제외",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 10,
-     "label": "기타",
-     "value_text": "이벤트1 최초신규는 이벤트 시작 전 KB증권 연금저축계좌의 개설 및 해지 이력 보유 시 제외",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 11,
-     "label": "기타",
-     "value_text": "이벤트3: 600만원 이상 순입금액 중 최소 1원 이상은 연금저축계좌에 직접 입금(개인납입)해야 조건 충족",
+     "value_text": "계좌 개설 후 타사 연금 이전 시 수관 전에 개인 입금이 발생되면 타사 연금 수관 불가",
      "source": "llm-ocr"
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-10-20T01:13:33.866195+00:00",
+   "last_verified_at": "2026-11-30T02:36:38.854926+00:00",
    "review_reason": null,
    "date_source": "llm",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "dccdacca41eb3d2e:3:105701",
+   "review_retry_key": "fa444bec42c39797:3:105707",
    "image_url": "https://etcimg.kbsec.com/html/design/20260918095159/img_01.jpg",
    "content_hash": "be09be19ce08fdaf"
   },
@@ -1409,16 +865,16 @@
    "acct_irp": false,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: 연금저축 고객\n신청: 이벤트 신청 필수, 개인(신용)정보 선택 동의(편의서비스) 및 문자 동의 고객에 한하여 지급\n유지조건: 2026. 12. 31(목)까지 상품 보유 기준, 이벤트 종료일 기준으로 잔고 유지 고객에 한함, 이벤트 종료일 및 추첨일 기준 개인(신용)정보 선택 동의(편의서비스) 등과 관련 철회가 있을 경우 이벤트 대상에서 제외\n순매수 금액은 기간 중 매수체결금액-매도체결금액(결제일 기준)으로 계산되며, 이벤트 이전 보유 중인 대상 종목을 매도하는 경우도 매도금액으로 계산됨, 이벤트 기간 내 주민등록번호 기준 고객의 각 연금저축계좌를 합산하여 적용",
-   "benefits": "KB자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만 → [투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 1매 (전원)\nKB자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만 → [투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 2매 (전원)\nKB자산운용 TDF 순매수 500만원 이상 → [투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 3매 (전원)\nKB자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만 → 배달의 민족 금액권 1만원권 (추첨 300명)\nKB자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만 → 배달의 민족 금액권 2만원권 (추첨 300명)\nKB자산운용 ETF 순매수 1,000만원 이상 → 배달의 민족 금액권 3만원권 (추첨 200명)\n삼성자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만 → [투썸플레이스] 금액권 1만원권 (전원)\n삼성자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원권 (전원)\n삼성자산운용 TDF 순매수 500만원 이상 → [투썸플레이스] 금액권 3만원권 (전원)\n삼성자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원권 (추첨 300명)\n삼성자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만 → [투썸플레이스] 금액권 3만원권 (추첨 300명)\n삼성자산운용 ETF 순매수 1,000만원 이상 → [투썸플레이스] 금액권 5만원권 (추첨 300명)\n미래에셋자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만 → [스타벅스] 금액권 1만원권 (전원)\n미래에셋자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만 → [스타벅스] 금액권 2만원권 (전원)\n미래에셋자산운용 TDF 순매수 500만원 이상 → [스타벅스] 금액권 3만원권 (전원)\n미래에셋자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만 → [스타벅스] 금액권 2만원권 (추첨 400명)\n미래에셋자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만 → [스타벅스] 금액권 3만원권 (추첨 200명)\n미래에셋자산운용 ETF 순매수 1,000만원 이상 → [스타벅스] 금액권 5만원권 (추첨 100명)\n한국투자신탁운용 TDF 순매수 100만원 이상 ~ 300만원 미만 → [투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 1매 (추첨 200명)\n한국투자신탁운용 TDF 순매수 300만원 이상 ~ 500만원 미만 → [투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 2매 (추첨 100명)\n한국투자신탁운용 TDF 순매수 500만원 이상 → [투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 3매 (추첨 200명)\n한국투자신탁운용 ETF 순매수 300만원 이상 ~ 500만원 미만 → 모바일 문화상품권 2만원 (추첨 300명)\n한국투자신탁운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만 → 모바일 문화상품권 3만원 (추첨 200명)\n한국투자신탁운용 ETF 순매수 1,000만원 이상 → 모바일 문화상품권 5만원 (추첨 300명)\n한화자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만 → [투썸플레이스] 금액권 1만원 (추첨 50명)\n한화자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원 (추첨 50명)\n한화자산운용 TDF 순매수 500만원 이상 → [투썸플레이스] 금액권 3만원 (추첨 50명)\n한화자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원 (추첨 500명)\n한화자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만 → [투썸플레이스] 금액권 3만원 (추첨 200명)\n한화자산운용 ETF 순매수 1,000만원 이상 → [투썸플레이스] 금액권 5만원 (추첨 200명)",
+   "conditions": "대상: 연금저축 고객\n신청: 이벤트 신청 필수\n유지조건: 2026. 12. 31(목)까지 상품 보유 기준\n개인(신용)정보 선택 동의(편의서비스) 및 문자 동의 고객에 한함\n주민등록번호 기준 고객의 각 연금저축계좌 합산 적용",
+   "benefits": "100만원 이상 ~ 300만원 미만 → [투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 1매 (전원)\n300만원 이상 ~ 500만원 미만 → [투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 2매 (전원)\n500만원 이상 → [투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 3매 (전원)\n300만원 이상 ~ 500만원 미만 → 배달의 민족 금액권 1만원권 (추첨 300명)\n500만원 이상 ~ 1,000만원 미만 → 배달의 민족 금액권 2만원권 (추첨 300명)\n1,000만원 이상 → 배달의 민족 금액권 3만원권 (추첨 200명)\n100만원 이상 ~ 300만원 미만 → [투썸플레이스] 금액권 1만원권 (전원)\n300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원권 (전원)\n500만원 이상 → [투썸플레이스] 금액권 3만원권 (전원)\n300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원권 (추첨 300명)\n500만원 이상 ~ 1,000만원 미만 → [투썸플레이스] 금액권 3만원권 (추첨 300명)\n1,000만원 이상 → [투썸플레이스] 금액권 5만원권 (추첨 300명)\n100만원 이상 ~ 300만원 미만 → [스타벅스] 금액권 1만원권 (전원)\n300만원 이상 ~ 500만원 미만 → [스타벅스] 금액권 2만원권 (전원)\n500만원 이상 → [스타벅스] 금액권 3만원권 (전원)\n300만원 이상 ~ 500만원 미만 → [스타벅스] 금액권 2만원권 (추첨 400명)\n500만원 이상 ~ 1,000만원 미만 → [스타벅스] 금액권 3만원권 (추첨 200명)\n1,000만원 이상 → [스타벅스] 금액권 5만원권 (추첨 100명)\n100만원 이상 ~ 300만원 미만 → [투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 1매 (추첨 200명)\n300만원 이상 ~ 500만원 미만 → [투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 2매 (추첨 100명)\n500만원 이상 → [투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 3매 (추첨 200명)\n300만원 이상 ~ 500만원 미만 → 모바일 문화상품권 2만원 (추첨 300명)\n500만원 이상 ~ 1,000만원 미만 → 모바일 문화상품권 3만원 (추첨 200명)\n1,000만원 이상 → 모바일 문화상품권 5만원 (추첨 300명)\n100만원 이상 ~ 300만원 미만 → [투썸플레이스] 금액권 1만원 (추첨 50명)\n300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원 (추첨 50명)\n500만원 이상 → [투썸플레이스] 금액권 3만원 (추첨 50명)\n300만원 이상 ~ 500만원 미만 → [투썸플레이스] 금액권 2만원 (추첨 500명)\n500만원 이상 ~ 1,000만원 미만 → [투썸플레이스] 금액권 3만원 (추첨 200명)\n1,000만원 이상 → [투썸플레이스] 금액권 5만원 (추첨 200명)",
    "remarks": null,
    "source_event_id": "10010419",
-   "source_content_hash": "593222d1df9ff364",
+   "source_content_hash": "559941a7c8764506",
    "extract_schema_version": 3,
    "benefit_rows": [
     {
      "tier_no": 1,
-     "condition_text": "KB자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만",
+     "condition_text": "100만원 이상 ~ 300만원 미만",
      "benefit_text": "[투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 1매",
      "award_method": "전원",
      "award_limit": null,
@@ -1426,7 +882,7 @@
     },
     {
      "tier_no": 2,
-     "condition_text": "KB자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 2매",
      "award_method": "전원",
      "award_limit": null,
@@ -1434,7 +890,7 @@
     },
     {
      "tier_no": 3,
-     "condition_text": "KB자산운용 TDF 순매수 500만원 이상",
+     "condition_text": "500만원 이상",
      "benefit_text": "[투썸플레이스] 카페라떼 2잔세트 (1만원 상당) 3매",
      "award_method": "전원",
      "award_limit": null,
@@ -1442,7 +898,7 @@
     },
     {
      "tier_no": 4,
-     "condition_text": "KB자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "배달의 민족 금액권 1만원권",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1450,7 +906,7 @@
     },
     {
      "tier_no": 5,
-     "condition_text": "KB자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만",
+     "condition_text": "500만원 이상 ~ 1,000만원 미만",
      "benefit_text": "배달의 민족 금액권 2만원권",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1458,7 +914,7 @@
     },
     {
      "tier_no": 6,
-     "condition_text": "KB자산운용 ETF 순매수 1,000만원 이상",
+     "condition_text": "1,000만원 이상",
      "benefit_text": "배달의 민족 금액권 3만원권",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1466,7 +922,7 @@
     },
     {
      "tier_no": 7,
-     "condition_text": "삼성자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만",
+     "condition_text": "100만원 이상 ~ 300만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 1만원권",
      "award_method": "전원",
      "award_limit": null,
@@ -1474,7 +930,7 @@
     },
     {
      "tier_no": 8,
-     "condition_text": "삼성자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 2만원권",
      "award_method": "전원",
      "award_limit": null,
@@ -1482,7 +938,7 @@
     },
     {
      "tier_no": 9,
-     "condition_text": "삼성자산운용 TDF 순매수 500만원 이상",
+     "condition_text": "500만원 이상",
      "benefit_text": "[투썸플레이스] 금액권 3만원권",
      "award_method": "전원",
      "award_limit": null,
@@ -1490,7 +946,7 @@
     },
     {
      "tier_no": 10,
-     "condition_text": "삼성자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 2만원권",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1498,7 +954,7 @@
     },
     {
      "tier_no": 11,
-     "condition_text": "삼성자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만",
+     "condition_text": "500만원 이상 ~ 1,000만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 3만원권",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1506,7 +962,7 @@
     },
     {
      "tier_no": 12,
-     "condition_text": "삼성자산운용 ETF 순매수 1,000만원 이상",
+     "condition_text": "1,000만원 이상",
      "benefit_text": "[투썸플레이스] 금액권 5만원권",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1514,7 +970,7 @@
     },
     {
      "tier_no": 13,
-     "condition_text": "미래에셋자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만",
+     "condition_text": "100만원 이상 ~ 300만원 미만",
      "benefit_text": "[스타벅스] 금액권 1만원권",
      "award_method": "전원",
      "award_limit": null,
@@ -1522,7 +978,7 @@
     },
     {
      "tier_no": 14,
-     "condition_text": "미래에셋자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[스타벅스] 금액권 2만원권",
      "award_method": "전원",
      "award_limit": null,
@@ -1530,7 +986,7 @@
     },
     {
      "tier_no": 15,
-     "condition_text": "미래에셋자산운용 TDF 순매수 500만원 이상",
+     "condition_text": "500만원 이상",
      "benefit_text": "[스타벅스] 금액권 3만원권",
      "award_method": "전원",
      "award_limit": null,
@@ -1538,7 +994,7 @@
     },
     {
      "tier_no": 16,
-     "condition_text": "미래에셋자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[스타벅스] 금액권 2만원권",
      "award_method": "추첨",
      "award_limit": 400,
@@ -1546,7 +1002,7 @@
     },
     {
      "tier_no": 17,
-     "condition_text": "미래에셋자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만",
+     "condition_text": "500만원 이상 ~ 1,000만원 미만",
      "benefit_text": "[스타벅스] 금액권 3만원권",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1554,7 +1010,7 @@
     },
     {
      "tier_no": 18,
-     "condition_text": "미래에셋자산운용 ETF 순매수 1,000만원 이상",
+     "condition_text": "1,000만원 이상",
      "benefit_text": "[스타벅스] 금액권 5만원권",
      "award_method": "추첨",
      "award_limit": 100,
@@ -1562,7 +1018,7 @@
     },
     {
      "tier_no": 19,
-     "condition_text": "한국투자신탁운용 TDF 순매수 100만원 이상 ~ 300만원 미만",
+     "condition_text": "100만원 이상 ~ 300만원 미만",
      "benefit_text": "[투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 1매",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1570,7 +1026,7 @@
     },
     {
      "tier_no": 20,
-     "condition_text": "한국투자신탁운용 TDF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 2매",
      "award_method": "추첨",
      "award_limit": 100,
@@ -1578,7 +1034,7 @@
     },
     {
      "tier_no": 21,
-     "condition_text": "한국투자신탁운용 TDF 순매수 500만원 이상",
+     "condition_text": "500만원 이상",
      "benefit_text": "[투썸플레이스] 아메리카노 2잔 세트 (1만원 상당) 3매",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1586,7 +1042,7 @@
     },
     {
      "tier_no": 22,
-     "condition_text": "한국투자신탁운용 ETF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "모바일 문화상품권 2만원",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1594,7 +1050,7 @@
     },
     {
      "tier_no": 23,
-     "condition_text": "한국투자신탁운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만",
+     "condition_text": "500만원 이상 ~ 1,000만원 미만",
      "benefit_text": "모바일 문화상품권 3만원",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1602,7 +1058,7 @@
     },
     {
      "tier_no": 24,
-     "condition_text": "한국투자신탁운용 ETF 순매수 1,000만원 이상",
+     "condition_text": "1,000만원 이상",
      "benefit_text": "모바일 문화상품권 5만원",
      "award_method": "추첨",
      "award_limit": 300,
@@ -1610,7 +1066,7 @@
     },
     {
      "tier_no": 25,
-     "condition_text": "한화자산운용 TDF 순매수 100만원 이상 ~ 300만원 미만",
+     "condition_text": "100만원 이상 ~ 300만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 1만원",
      "award_method": "추첨",
      "award_limit": 50,
@@ -1618,7 +1074,7 @@
     },
     {
      "tier_no": 26,
-     "condition_text": "한화자산운용 TDF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 2만원",
      "award_method": "추첨",
      "award_limit": 50,
@@ -1626,7 +1082,7 @@
     },
     {
      "tier_no": 27,
-     "condition_text": "한화자산운용 TDF 순매수 500만원 이상",
+     "condition_text": "500만원 이상",
      "benefit_text": "[투썸플레이스] 금액권 3만원",
      "award_method": "추첨",
      "award_limit": 50,
@@ -1634,7 +1090,7 @@
     },
     {
      "tier_no": 28,
-     "condition_text": "한화자산운용 ETF 순매수 300만원 이상 ~ 500만원 미만",
+     "condition_text": "300만원 이상 ~ 500만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 2만원",
      "award_method": "추첨",
      "award_limit": 500,
@@ -1642,7 +1098,7 @@
     },
     {
      "tier_no": 29,
-     "condition_text": "한화자산운용 ETF 순매수 500만원 이상 ~ 1,000만원 미만",
+     "condition_text": "500만원 이상 ~ 1,000만원 미만",
      "benefit_text": "[투썸플레이스] 금액권 3만원",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1650,7 +1106,7 @@
     },
     {
      "tier_no": 30,
-     "condition_text": "한화자산운용 ETF 순매수 1,000만원 이상",
+     "condition_text": "1,000만원 이상",
      "benefit_text": "[투썸플레이스] 금액권 5만원",
      "award_method": "추첨",
      "award_limit": 200,
@@ -1666,8 +1122,8 @@
    "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": null,
-   "hold_condition": "2026. 12. 31(목)까지 상품 보유 기준, 이벤트 종료일 기준으로 잔고 유지 고객에 한함, 이벤트 종료일 및 추첨일 기준 개인(신용)정보 선택 동의(편의서비스) 등과 관련 철회가 있을 경우 이벤트 대상에서 제외",
-   "cond_notes": "순매수 금액은 기간 중 매수체결금액-매도체결금액(결제일 기준)으로 계산되며, 이벤트 이전 보유 중인 대상 종목을 매도하는 경우도 매도금액으로 계산됨, 이벤트 기간 내 주민등록번호 기준 고객의 각 연금저축계좌를 합산하여 적용",
+   "hold_condition": "2026. 12. 31(목)까지 상품 보유 기준",
+   "cond_notes": "개인(신용)정보 선택 동의(편의서비스) 및 문자 동의 고객에 한함\n주민등록번호 기준 고객의 각 연금저축계좌 합산 적용",
    "condition_rows": [
     {
      "ord": 1,
@@ -1678,99 +1134,37 @@
     {
      "ord": 2,
      "label": "신청",
-     "value_text": "이벤트 신청 필수, 개인(신용)정보 선택 동의(편의서비스) 및 문자 동의 고객에 한하여 지급",
+     "value_text": "이벤트 신청 필수",
      "source": "llm-text"
     },
     {
      "ord": 3,
      "label": "유지조건",
-     "value_text": "2026. 12. 31(목)까지 상품 보유 기준, 이벤트 종료일 기준으로 잔고 유지 고객에 한함, 이벤트 종료일 및 추첨일 기준 개인(신용)정보 선택 동의(편의서비스) 등과 관련 철회가 있을 경우 이벤트 대상에서 제외",
+     "value_text": "2026. 12. 31(목)까지 상품 보유 기준",
      "source": "llm-text"
     },
     {
      "ord": 4,
      "label": "기타",
-     "value_text": "순매수 금액은 기간 중 매수체결금액-매도체결금액(결제일 기준)으로 계산되며, 이벤트 이전 보유 중인 대상 종목을 매도하는 경우도 매도금액으로 계산됨, 이벤트 기간 내 주민등록번호 기준 고객의 각 연금저축계좌를 합산하여 적용",
+     "value_text": "개인(신용)정보 선택 동의(편의서비스) 및 문자 동의 고객에 한함",
+     "source": "llm-text"
+    },
+    {
+     "ord": 5,
+     "label": "기타",
+     "value_text": "주민등록번호 기준 고객의 각 연금저축계좌 합산 적용",
      "source": "llm-text"
     }
    ],
    "extract_method": "text",
-   "last_verified_at": "2026-10-20T01:14:02.819463+00:00",
+   "last_verified_at": "2026-11-30T02:37:08.174275+00:00",
    "review_reason": null,
    "date_source": "detail",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "593222d1df9ff364:3:105701",
+   "review_retry_key": "559941a7c8764506:3:105707",
    "image_url": "https://etcimg.kbsec.com/html/design/20260917144011/img01.jpg",
    "content_hash": "5f26d2fd8fd47364"
-  },
-  {
-   "firm_name": "KB증권",
-   "event_name": "노후준비 진단하고 주식쿠폰까지 받아보세요",
-   "start_date": "2026-09-28",
-   "end_date": "2026-10-31",
-   "event_url": "https://www.kbsec.com/go.able?linkcd=s060902030000&seq=10010392&idt=20260923&clsfcd=1&gubun=1",
-   "raw_text": "노후준비 진단하고 주식쿠폰까지 받아보세요",
-   "acct_pension": false,
-   "acct_irp": false,
-   "acct_dc": false,
-   "acct_etc": null,
-   "conditions": "대상: 국내 거주 19세 이상 개인고객 (법인, 임의단체, 재외국민, 외국인, 임직원 제외)\n신청: 마이데이터 가입 (기 가입고객 포함), 마이데이터 마케팅 동의, 노후준비진단 콘텐츠 內 [자산추가하기] 버튼 눌러서 타기관 자산연동\n2026.08.03 기준 자산연동 고객 제외",
-   "benefits": "이벤트 신청 후 마이데이터 가입 및 마케팅 동의, 노후준비진단 콘텐츠 내 타기관 자산연동을 모두 충족 시 → 국내주식 1만원 쿠폰 (전원)",
-   "remarks": "대상계좌 미확인",
-   "source_event_id": "10010392",
-   "source_content_hash": "206f66a4c109eb68",
-   "extract_schema_version": 3,
-   "benefit_rows": [
-    {
-     "tier_no": 1,
-     "condition_text": "이벤트 신청 후 마이데이터 가입 및 마케팅 동의, 노후준비진단 콘텐츠 내 타기관 자산연동을 모두 충족 시",
-     "benefit_text": "국내주식 1만원 쿠폰",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-ocr"
-    }
-   ],
-   "multiplier_rows": [],
-   "stackable": false,
-   "annual_claim_limit": null,
-   "rows_fresh": true,
-   "eligibility": "국내 거주 19세 이상 개인고객 (법인, 임의단체, 재외국민, 외국인, 임직원 제외)",
-   "exclusions": "법인, 임의단체, 재외국민, 외국인, 임직원 제외",
-   "apply_required": null,
-   "marketing_consent_required": null,
-   "annual_cap_krw": null,
-   "hold_condition": null,
-   "cond_notes": "신청: 마이데이터 가입 (기 가입고객 포함), 마이데이터 마케팅 동의, 노후준비진단 콘텐츠 內 [자산추가하기] 버튼 눌러서 타기관 자산연동\n2026.08.03 기준 자산연동 고객 제외",
-   "condition_rows": [
-    {
-     "ord": 1,
-     "label": "대상",
-     "value_text": "국내 거주 19세 이상 개인고객 (법인, 임의단체, 재외국민, 외국인, 임직원 제외)",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 2,
-     "label": "신청",
-     "value_text": "마이데이터 가입 (기 가입고객 포함), 마이데이터 마케팅 동의, 노후준비진단 콘텐츠 內 [자산추가하기] 버튼 눌러서 타기관 자산연동",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 3,
-     "label": "기타",
-     "value_text": "2026.08.03 기준 자산연동 고객 제외",
-     "source": "llm-ocr"
-    }
-   ],
-   "extract_method": "ocr",
-   "last_verified_at": "2026-10-20T01:14:28.966121+00:00",
-   "review_reason": "대상계좌 미확인",
-   "date_source": "llm",
-   "needs_review": true,
-   "review_retry_count": 1,
-   "review_retry_key": "206f66a4c109eb68:3:105701",
-   "image_url": "https://etcimg.kbsec.com/html/design/20260907162431/img01.jpg",
-   "content_hash": "9fbf3dac27fb94f0"
   },
   {
    "firm_name": "KB증권",
@@ -1783,11 +1177,11 @@
    "acct_irp": false,
    "acct_dc": true,
    "acct_etc": null,
-   "conditions": "대상: KB증권 퇴직연금 DC 고객 중 최초 납입이 발생한 고객\n신청: 조건 충족 시 자동 참여. 혜택 수령을 위해 개인(신용)정보 선택 동의 (편의서비스) 및 문자 수신 동의 필수\n유지조건: 잔고유지 기간 내 출금 발생 시 경품 지급 조건에서 제외\n한도: 퇴직연금 감독규정에 따라 KB증권에서 제공되는 퇴직연금(DC/IRP) 관련 이벤트 혜택은 동일 연도(2026년) 기준 고객 1인당 합산 최대 3만원으로 제한되며, 4분기 본 이벤트 혜택 고객은 2027년 연간 한도에 합산",
+   "conditions": "대상: DC계좌 첫 입금 고객, KB증권 퇴직연금 DC 고객 중 최초 납입이 발생한 고객\n신청: 조건 충족 시 자동 참여되며 혜택 수령을 위해 개인(신용)정보 동의 및 문자 수신 동의 필수\n유지조건: 잔고유지 기간 내 출금 발생 시 경품 지급 조건에서 제외\n한도: 퇴직연금 감독규정에 따라 KB증권에서 제공되는 퇴직연금(DC/IRP) 관련 이벤트 혜택은 동일 연도(2026년) 기준 고객 1인당 합산 최대 3만원으로 제한되며, 4분기 본 이벤트 혜택 고객은 2027년 연간 한도에 합산",
    "benefits": "순입금 1천만원 이상 → 신세계이마트상품권 3만원 (전원)\n순입금 1원 이상 ~ 1천만원 미만 → 신세계이마트상품권 1만원 (전원)",
    "remarks": null,
    "source_event_id": "10009676",
-   "source_content_hash": "93d7dbb439f51fe0",
+   "source_content_hash": "5ec06bda668d59fa",
    "extract_schema_version": 3,
    "benefit_rows": [
     {
@@ -1811,7 +1205,7 @@
    "stackable": false,
    "annual_claim_limit": null,
    "rows_fresh": true,
-   "eligibility": "KB증권 퇴직연금 DC 고객 중 최초 납입이 발생한 고객",
+   "eligibility": "DC계좌 첫 입금 고객, KB증권 퇴직연금 DC 고객 중 최초 납입이 발생한 고객",
    "exclusions": null,
    "apply_required": false,
    "marketing_consent_required": true,
@@ -1822,13 +1216,13 @@
     {
      "ord": 1,
      "label": "대상",
-     "value_text": "KB증권 퇴직연금 DC 고객 중 최초 납입이 발생한 고객",
+     "value_text": "DC계좌 첫 입금 고객, KB증권 퇴직연금 DC 고객 중 최초 납입이 발생한 고객",
      "source": "llm-text"
     },
     {
      "ord": 2,
      "label": "신청",
-     "value_text": "조건 충족 시 자동 참여. 혜택 수령을 위해 개인(신용)정보 선택 동의 (편의서비스) 및 문자 수신 동의 필수",
+     "value_text": "조건 충족 시 자동 참여되며 혜택 수령을 위해 개인(신용)정보 동의 및 문자 수신 동의 필수",
      "source": "llm-text"
     },
     {
@@ -1845,12 +1239,12 @@
     }
    ],
    "extract_method": "text",
-   "last_verified_at": "2026-10-20T01:14:44.953006+00:00",
+   "last_verified_at": "2026-11-30T02:38:15.821174+00:00",
    "review_reason": null,
    "date_source": "detail",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "93d7dbb439f51fe0:3:105701",
+   "review_retry_key": "5ec06bda668d59fa:3:105707",
    "image_url": "https://etcimg.kbsec.com/html/design/20260327082106/evt01.png",
    "content_hash": "8f7ac91a6e485850"
   },
@@ -1865,11 +1259,11 @@
    "acct_irp": false,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: 비대면 채널을 통해 개설한 KB증권 연금저축 최초 1계좌\n영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우, 혜택 적용 불가",
+   "conditions": "대상: 비대면 채널을 통해 개설한 KB증권 연금저축 최초 1계좌\n주민등록번호 기준 최초 1개의 연금저축계좌에만 적용\n영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우 혜택 적용 불가",
    "benefits": "신연금저축계좌에서 온라인으로 ETF 거래 시 → ETF 수수료 0.0050483% (전원)",
    "remarks": null,
    "source_event_id": "10009370",
-   "source_content_hash": "cb20b0a2d54917f7",
+   "source_content_hash": "ac3e552acf8bda43",
    "extract_schema_version": 3,
    "benefit_rows": [
     {
@@ -1891,7 +1285,7 @@
    "marketing_consent_required": null,
    "annual_cap_krw": null,
    "hold_condition": null,
-   "cond_notes": "영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우, 혜택 적용 불가",
+   "cond_notes": "주민등록번호 기준 최초 1개의 연금저축계좌에만 적용\n영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우 혜택 적용 불가",
    "condition_rows": [
     {
      "ord": 1,
@@ -1902,19 +1296,50 @@
     {
      "ord": 2,
      "label": "기타",
-     "value_text": "영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우, 혜택 적용 불가",
+     "value_text": "주민등록번호 기준 최초 1개의 연금저축계좌에만 적용",
+     "source": "llm-ocr"
+    },
+    {
+     "ord": 3,
+     "label": "기타",
+     "value_text": "영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우 혜택 적용 불가",
      "source": "llm-ocr"
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-10-20T01:15:07.039441+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.074279+00:00",
    "review_reason": null,
    "date_source": "llm",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "cb20b0a2d54917f7:3:105701",
+   "review_retry_key": "ac3e552acf8bda43:3:105707",
    "image_url": "https://etcimg.kbsec.com/html/design/20251226104205/img01.jpg",
    "content_hash": "5fbd314cb9108c3a"
+  },
+  {
+   "firm_name": "NH투자증권",
+   "event_name": "N2연금저축계좌 연말정산 이벤트",
+   "start_date": "2026-11-10",
+   "end_date": "2026-12-31",
+   "event_url": "https://m.nhsec.com/customer/event/eventView?mNo=1072",
+   "raw_text": "N2연금저축계좌 연말정산 이벤트 N2계좌 대상 순입금 100만원 이상 이벤트 신청 고객 추첨 이벤트",
+   "acct_pension": true,
+   "acct_irp": false,
+   "acct_dc": false,
+   "acct_etc": null,
+   "conditions": "대상: 이벤트 기간 내 N2연금저축계좌에 100만원 이상 순입금한 고객\n신청: 이벤트 신청 필수\n신청: 지급시점까지 마케팅 동의(SMS, PUSH) 필수\n유지조건: 2027년 1월 31일 연금잔고 유지 필수\n순입금 = 이벤트 기간 내 N2연금저축펀드계좌 '입금액 - 출금액'\n타사 이전금액, 중개형 ISA만기 자금 연금 납입금 제외\n나무연금저축 금액은 이전, 합산 대상 아님 (나무에서 N2이전)",
+   "benefits": "N2연금저축계좌에 100만원 이상 순입금 → Pulio 마사지기 세트 (허벅지+목어깨+파우치) (추첨 10명)\nN2연금저축계좌에 100만원 이상 순입금 → 아웃백 모바일 상품권 10만원 (추첨 20명)\nN2연금저축계좌에 100만원 이상 순입금 → 메가커피 아메리카노 2잔 (추첨 300명)",
+   "remarks": null,
+   "source_event_id": "1072",
+   "source_content_hash": "c33c73a396cc1222",
+   "extract_schema_version": 3,
+   "extract_method": "ocr",
+   "review_reason": null,
+   "last_verified_at": "2026-11-30T02:37:58.508958+00:00",
+   "date_source": "list",
+   "needs_review": false,
+   "image_url": "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1795480145491.png",
+   "content_hash": "59cdcdc480759664"
   },
   {
    "firm_name": "NH투자증권",
@@ -1935,7 +1360,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:11:10.121824+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075682+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1791786456509.png",
@@ -1960,7 +1385,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:11:10.121734+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075587+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1790048369060.png",
@@ -1985,7 +1410,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:11:10.121901+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075768+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1791943274335.png",
@@ -2001,16 +1426,16 @@
    "acct_pension": false,
    "acct_irp": true,
    "acct_dc": false,
-   "acct_etc": null,
+   "acct_etc": "ISA",
    "conditions": "대상: NH투자증권 퇴직연금계좌(IRP) 보유 개인고객\n이벤트 기간 내 IRP 계좌로 순입금 (신규 입금, 타사 IRP 실물이전, 중개형 ISA 만기자금 연금납입 합산)\n유지조건: 2027.01.31까지 IRP 계좌 잔고유지 필수\n신청: 이벤트 신청 및 마케팅 동의(SMS, PUSH) 필수\n당사간 이전 금액은 대상이 되지 않습니다.\n한도: 퇴직연금 특별이익 제공한도 연간누적 3만원 (NH투자증권 퇴직연금 관련 모든 이벤트 사은품 및 판촉물 금액 합산, 타 퇴직연금 이벤트 혜택과 합산하여 초과 시 미지급)",
    "benefits": "순입금액 1백만원 이상 ~ 3백만원 미만 → 1만원 (추첨 1,000명)\n순입금액 3백만원 이상 ~ 9백만원 미만 → 1만원 (전원)\n순입금액 9백만원 이상 → 3만원 (전원)",
    "remarks": null,
    "source_event_id": "1038",
-   "source_content_hash": "f8e9c35b788af136",
+   "source_content_hash": "0ac5475a578aa4e3",
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-10-20T01:11:10.121972+00:00",
+   "last_verified_at": "2026-11-30T02:38:46.075848+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1792037655454.png",
@@ -2035,10 +1460,9 @@
    "extract_schema_version": 3,
    "extract_method": null,
    "review_reason": null,
+   "last_verified_at": "2026-11-30T02:38:46.075926+00:00",
    "date_source": "list",
    "needs_review": false,
-   "review_retry_count": 0,
-   "review_retry_key": "aac8fa0737cfe459:3:105701",
    "image_url": "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1782176384698.png",
    "content_hash": "db3cdb932017b464"
   }
