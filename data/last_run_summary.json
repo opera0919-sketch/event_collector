@@ -1,44 +1,48 @@
 {
- "run_at": "2026-11-27T03:39:23.495674+00:00",
+ "run_at": "2026-11-30T02:39:08.674100+00:00",
  "trigger": "weekly",
  "active": 29,
  "by_firm": {
   "미래에셋증권": 4,
   "한국투자증권": 7,
-  "삼성증권": 6,
   "KB증권": 6,
   "NH투자증권": 6
  },
- "firms_failed": [],
+ "firms_failed": [
+  "삼성증권"
+ ],
  "new": 0,
  "closed": 0,
- "changed": 2,
+ "changed": 3,
  "note": "",
- "fail_reasons": {},
- "timings": {
-  "list_sec": 19,
-  "detail_sec": 42,
-  "normalize_sec": 191,
-  "sync_sec": 32,
-  "total_sec": 287
+ "fail_reasons": {
+  "삼성증권": "zero_items"
  },
- "llm_calls": 6,
- "cache_hits": 23,
+ "timings": {
+  "list_sec": 48,
+  "detail_sec": 22,
+  "normalize_sec": 180,
+  "sync_sec": 22,
+  "total_sec": 274
+ },
+ "llm_calls": 5,
+ "cache_hits": 18,
  "retry_skips": 0,
  "fetch_failed": 0,
  "llm_reasons": {
-  "period_changed": 5,
-  "flag_retry": 1
+  "period_changed": 5
  },
  "llm_failed": 0,
  "llm_rate_limited": 0,
  "llm_blocked": false,
  "detail_fetch_failed": [],
- "fail_streak": {},
+ "fail_streak": {
+  "삼성증권": 1
+ },
  "hash_changed": 0,
  "hash_changed_parts": {
   "text": 0,
   "imgs": 0
  },
- "review_count": 4
+ "review_count": 3
 }
