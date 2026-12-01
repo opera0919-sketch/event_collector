@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-30T02:35:45.781546+00:00",
+ "collected_at": "2026-12-01T09:50:17.083514+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
   {
@@ -92,20 +92,6 @@
    "n_imgs": 0,
    "imgs": [],
    "text": "IRP 대고객 이벤트\nIRP 대고객 이벤트",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6790",
-   "event_name": "퇴직연금 개인투자용 국채 매수 이벤트",
-   "detail_status": "ok",
-   "hash": "3b2cfbde08cf2c82",
-   "text_sha": "556e85a60cd12ccf",
-   "text_len": 31,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "퇴직연금 개인투자용 국채 매수 이벤트\n2026.11.30",
    "text_truncated": false
   },
   {
@@ -324,22 +310,6 @@
   },
   {
    "firm_name": "NH투자증권",
-   "source_event_id": "1059",
-   "event_name": "N2 퇴직연금 ELS 100호 기념이벤트",
-   "detail_status": "ok",
-   "hash": "e5adc6a2c26887cc",
-   "text_sha": "a572ce26c3846e36",
-   "text_len": 56,
-   "imgs_sha": "d5b10e480f7462c8",
-   "n_imgs": 1,
-   "imgs": [
-    "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1791786456509.png"
-   ],
-   "text": "N2 퇴직연금 ELS 100호 기념이벤트\nN2 퇴직연금 ELS 100호 기념이벤트\n2026.10.13",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "NH투자증권",
    "source_event_id": "1053",
    "event_name": "퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)",
    "detail_status": "ok",
@@ -352,22 +322,6 @@
     "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1790048369060.png"
    ],
    "text": "퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)\n퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)\n2026.10.01\n2027.01.31",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "NH투자증권",
-   "source_event_id": "1051",
-   "event_name": "연금저축 펀드 이벤트",
-   "detail_status": "ok",
-   "hash": "4ad63f610921b948",
-   "text_sha": "25e3b7fafe26ef98",
-   "text_len": 34,
-   "imgs_sha": "9f8c3f0aa15a1659",
-   "n_imgs": 1,
-   "imgs": [
-    "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1791943274335.png"
-   ],
-   "text": "연금저축 펀드 이벤트\n연금저축 펀드 이벤트\n2026.09.21",
    "text_truncated": false
   },
   {
