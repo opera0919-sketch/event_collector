@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-01T09:50:17.083514+00:00",
+ "collected_at": "2026-12-02T16:43:15.998958+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
   {
@@ -64,90 +64,6 @@
     "https://securities.miraeasset.com/public/mw/event/202601004/1790751246284.jpg"
    ],
    "text": "다이렉트 연금저축계좌 온라인 매매수수료 우대혜택 안내\n2026.01.01 ~ 2026.12.31\n연금저축계좌 개설하기",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6792",
-   "event_name": "개인연금 대고객 이벤트",
-   "detail_status": "ok",
-   "hash": "d0a3211f6350f16f",
-   "text_sha": "cf8a86734694eee5",
-   "text_len": 12,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "개인연금 대고객 이벤트",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6791",
-   "event_name": "IRP 대고객 이벤트",
-   "detail_status": "ok",
-   "hash": "91219686d70b79c0",
-   "text_sha": "c4bee4a9c9235ef8",
-   "text_len": 23,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "IRP 대고객 이벤트\nIRP 대고객 이벤트",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6789",
-   "event_name": "개인연금 운용사 ETF 매수 이벤트",
-   "detail_status": "ok",
-   "hash": "04159c0ce8816ba4",
-   "text_sha": "fa746a180946b75c",
-   "text_len": 19,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "개인연금 운용사 ETF 매수 이벤트",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6788",
-   "event_name": "퇴직연금 운용사 ETF 매수 이벤트",
-   "detail_status": "ok",
-   "hash": "3502efffc7398162",
-   "text_sha": "2e4fab4355d631c9",
-   "text_len": 19,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "퇴직연금 운용사 ETF 매수 이벤트",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6787",
-   "event_name": "퇴직연금 DC 신규 입금 이벤트",
-   "detail_status": "ok",
-   "hash": "53ac7ca73a751bd9",
-   "text_sha": "3032891cc4e6757e",
-   "text_len": 17,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "퇴직연금 DC 신규 입금 이벤트",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "한국투자증권",
-   "source_event_id": "6137",
-   "event_name": "연금저축 온라인 매매수수료 우대 이벤트",
-   "detail_status": "ok",
-   "hash": "3d063f8cbb670480",
-   "text_sha": "1cfe6b85a0a866f6",
-   "text_len": 32,
-   "imgs_sha": "e3b0c44298fc1c14",
-   "n_imgs": 0,
-   "imgs": [],
-   "text": "연금저축 온라인 매매수수료 우대 이벤트\n2024.12.20",
    "text_truncated": false
   },
   {
@@ -290,70 +206,6 @@
     "https://etcimg.kbsec.com/html/design/20251226104205/img08.jpg"
    ],
    "text": "2026년 연금저축 온라인 ETF 매매수수료 혜택 이벤트\n2025/12/31 10:38:15\n연금저축 계좌 개설하기",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "NH투자증권",
-   "source_event_id": "1072",
-   "event_name": "N2연금저축계좌 연말정산 이벤트",
-   "detail_status": "ok",
-   "hash": "c33c73a396cc1222",
-   "text_sha": "42ff9b98a3d2d91d",
-   "text_len": 46,
-   "imgs_sha": "49d28de51810c778",
-   "n_imgs": 1,
-   "imgs": [
-    "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1795480145491.png"
-   ],
-   "text": "N2연금저축계좌 연말정산 이벤트\nN2연금저축계좌 연말정산 이벤트\n2026.11.10",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "NH투자증권",
-   "source_event_id": "1053",
-   "event_name": "퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)",
-   "detail_status": "ok",
-   "hash": "f62a9ed1b1650ff4",
-   "text_sha": "f1fbe63eef8d50fb",
-   "text_len": 101,
-   "imgs_sha": "ea126680f1628a43",
-   "n_imgs": 1,
-   "imgs": [
-    "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1790048369060.png"
-   ],
-   "text": "퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)\n퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)\n2026.10.01\n2027.01.31",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "NH투자증권",
-   "source_event_id": "1038",
-   "event_name": "26년 IRP 3차 이벤트(연말정산도 IRP로 차곡차곡)",
-   "detail_status": "ok",
-   "hash": "0ac5475a578aa4e3",
-   "text_sha": "f8088f0ba2653002",
-   "text_len": 74,
-   "imgs_sha": "6f7f57cb2c97481d",
-   "n_imgs": 1,
-   "imgs": [
-    "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1792037655454.png"
-   ],
-   "text": "26년 IRP 3차 이벤트(연말정산도 IRP로 차곡차곡)\n26년 IRP 3차 이벤트(연말정산도 IRP로 차곡차곡)\n2026.09.01",
-   "text_truncated": false
-  },
-  {
-   "firm_name": "NH투자증권",
-   "source_event_id": "573",
-   "event_name": "NH투자증권 연금계좌3종 개설하기",
-   "detail_status": "ok",
-   "hash": "aac8fa0737cfe459",
-   "text_sha": "cc177ea1fd88b1fa",
-   "text_len": 59,
-   "imgs_sha": "4613cae49a45ebb2",
-   "n_imgs": 1,
-   "imgs": [
-    "https://m.nhqv.com/fileUpload/namoCrossEditor/temp/1782176384698.png"
-   ],
-   "text": "NH투자증권 연금계좌3종 개설하기\nNH투자증권 연금계좌3종 개설하기\n2026.03.12\n2027.02.19",
    "text_truncated": false
   }
  ]
