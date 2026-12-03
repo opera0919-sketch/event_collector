@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-02T16:57:16.359483+00:00",
+ "run_at": "2026-12-03T21:16:44.639038+00:00",
  "trigger": "weekly",
  "active": 26,
  "by_firm": {
@@ -21,11 +21,11 @@
   "NH투자증권": "error"
  },
  "timings": {
-  "list_sec": 155,
+  "list_sec": 130,
   "detail_sec": 11,
   "normalize_sec": 830,
   "sync_sec": 9,
-  "total_sec": 1008
+  "total_sec": 983
  },
  "llm_calls": 1,
  "cache_hits": 5,
@@ -39,9 +39,9 @@
  "llm_blocked": false,
  "detail_fetch_failed": [],
  "fail_streak": {
-  "한국투자증권": 1,
-  "삼성증권": 3,
-  "NH투자증권": 1
+  "한국투자증권": 2,
+  "삼성증권": 4,
+  "NH투자증권": 2
  },
  "hash_changed": 0,
  "hash_changed_parts": {
