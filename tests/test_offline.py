@@ -1934,3 +1934,33 @@ if __name__ == "__main__":
     test_p0_miraeasset_api_and_pc_sources()
     test_p0_kst_date_and_llm_reasons()
     print("P0(2026-11) 회귀 11종 통과")
+
+
+def test_c4_list_without_period_keeps_cache():
+    """C4: 목록이 기간을 주지 않는 증권사(KB)에서 종료일 비교가 캐시를 깨지 않는다.
+
+    KB 목록에는 기간이 없어 cache_ok 평가 시점의 ev.end_date 가 항상 None 인데
+    old.end_date 는 상세/LLM 유래로 채워져 있다. 종전 비교(old == ev)는 매 실행
+    거짓 불일치를 만들어 캐시가 구조적으로 영구 미스였다 — 2026-11-30 실행 로그:
+    hash_changed 0(원문 불변)인데 llm_reasons {'period_changed': 5}. 그 재추출의
+    비결정성이 KB id 71 의 왕복 덮어쓰기(8일간 각 필드 4~5회 변경)를 만들었다."""
+    det = "KB 연금저축 순입금 이벤트 본문 " * 40
+    year = today_kst().year
+    old = _p0_old(det, start_date=f"{year}-10-01", end_date=f"{year}-12-31")
+    ev = _retry_ev(det, start_date=None, end_date=None)   # 목록이 기간 미제공
+    assert normalize._miss_reason(old, ev, old["source_content_hash"]) != "period_changed"
+    n = _run_with_vision([ev], [old], lambda t, h: {})
+    assert n == 0, "목록에 기간이 없을 뿐인데 재추출하면 안 됨"
+    assert ev.get("last_verified_at"), "캐시 적중 = 검증"
+    # 안전: 캐시 적중 분기도 기간을 재조정하므로 기존 기간이 유지된다 (NULL 진동 없음)
+    assert (ev["start_date"], ev["end_date"]) == (old["start_date"], old["end_date"]), ev
+    # 목록이 '다른' 종료일을 준 경우는 종전대로 재추출 (실질 기간 변경 감지 유지)
+    ev2 = _retry_ev(det, start_date=f"{year}-10-01", end_date=f"{year}-11-30")
+    assert normalize._miss_reason(old, ev2, old["source_content_hash"]) == "period_changed"
+    assert _run_with_vision([ev2], [old], lambda t, h: {}) == 1, "기간 변경은 재추출해야 함"
+    print("OK C4 목록 기간 부재가 캐시를 깨지 않음 (KB period_changed 헛돌이 차단)")
+
+
+if __name__ == "__main__":
+    test_c4_list_without_period_keeps_cache()
+    print("C4 회귀 1종 통과")

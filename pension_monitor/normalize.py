@@ -584,7 +584,8 @@ def _miss_reason(old, ev, src_hash) -> str:
         return "never_extracted"
     if old.get("source_content_hash") != src_hash:
         return "hash_changed"
-    if old.get("end_date") != ev.get("end_date"):
+    # cache_ok 와 같은 규칙: 목록이 종료일을 준 경우에만 '기간 변경'으로 본다.
+    if ev.get("end_date") is not None and old.get("end_date") != ev.get("end_date"):
         return "period_changed"
     if blocks_cache(old):
         return "flag_retry"
@@ -651,9 +652,22 @@ def normalize_events(pension, existing):
         # source_content_hash/extract_schema_version 불일치면(조항 변경·추출 개선)
         # 재추출을 유발한다. _is_trustworthy 로 old.benefits 정크 여부도 재검사.
         # 검토 표기는 '재추출로 해소될 수 있는 사유'가 있을 때만 캐시를 막는다 (A4).
+        #
+        # 종료일 비교는 '목록이 종료일을 준 경우'에만 한다 (C4). KB 처럼 목록에 기간이
+        # 없는 증권사는 이 시점의 ev.end_date 가 항상 None 이고(기간은 reconcile_period
+        # 가 상세/LLM 에서 뒤늦게 채운다) old.end_date 는 채워져 있어, 비교가 매 실행
+        # 거짓 불일치를 만들어 캐시가 구조적으로 영구 미스였다. 2026-11-30 실측:
+        # hash_changed 0(원문 불변)인데 llm_reasons {'period_changed': 5} — KB 5건이
+        # 매 실행 재추출되며 LLM 5콜을 쓰고, 추출 비결정성 때문에 같은 원문이 두 표현
+        # 사이를 왕복했다(id 71: 8일간 benefits/conditions 각 4~5회 변경, 추첨 경품
+        # 구간 문턱까지 흔들림). 상세 유래 기간 변경은 source_content_hash 가 잡고,
+        # 종료 판정은 db.sync 가 end_date 로 하므로 비교를 건너뛰어도 안전하다.
+        period_same = (old is not None
+                       and (ev.get("end_date") is None
+                            or old.get("end_date") == ev.get("end_date")))
         cache_ok = (old
                     and fetch_ok
-                    and old.get("end_date") == ev.get("end_date")
+                    and period_same
                     and old.get("source_content_hash") == src_hash
                     and old.get("extract_schema_version") == vision.EXTRACT_SCHEMA_VERSION
                     and not blocks_cache(old)
@@ -671,7 +685,7 @@ def normalize_events(pension, existing):
         # 재사용하되, 플래그와 사유는 유지한다 (리포트 '검토 필요' 노출 지속).
         retry_exhausted = (old
                            and old.get("needs_review")
-                           and old.get("end_date") == ev.get("end_date")
+                           and period_same
                            and old_retries >= REVIEW_RETRY_LIMIT)
         if retry_exhausted:
             if _is_trustworthy(old.get("benefits")):
