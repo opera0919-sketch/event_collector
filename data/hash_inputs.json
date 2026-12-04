@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-03T21:02:45.158961+00:00",
+ "collected_at": "2026-12-04T10:36:16.051646+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
   {
@@ -64,6 +64,90 @@
     "https://securities.miraeasset.com/public/mw/event/202601004/1790751246284.jpg"
    ],
    "text": "다이렉트 연금저축계좌 온라인 매매수수료 우대혜택 안내\n2026.01.01 ~ 2026.12.31\n연금저축계좌 개설하기",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "한국투자증권",
+   "source_event_id": "6792",
+   "event_name": "개인연금 대고객 이벤트",
+   "detail_status": "ok",
+   "hash": "d0a3211f6350f16f",
+   "text_sha": "cf8a86734694eee5",
+   "text_len": 12,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "개인연금 대고객 이벤트",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "한국투자증권",
+   "source_event_id": "6791",
+   "event_name": "IRP 대고객 이벤트",
+   "detail_status": "ok",
+   "hash": "91219686d70b79c0",
+   "text_sha": "c4bee4a9c9235ef8",
+   "text_len": 23,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "IRP 대고객 이벤트\nIRP 대고객 이벤트",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "한국투자증권",
+   "source_event_id": "6789",
+   "event_name": "개인연금 운용사 ETF 매수 이벤트",
+   "detail_status": "ok",
+   "hash": "04159c0ce8816ba4",
+   "text_sha": "fa746a180946b75c",
+   "text_len": 19,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "개인연금 운용사 ETF 매수 이벤트",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "한국투자증권",
+   "source_event_id": "6788",
+   "event_name": "퇴직연금 운용사 ETF 매수 이벤트",
+   "detail_status": "ok",
+   "hash": "3502efffc7398162",
+   "text_sha": "2e4fab4355d631c9",
+   "text_len": 19,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "퇴직연금 운용사 ETF 매수 이벤트",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "한국투자증권",
+   "source_event_id": "6787",
+   "event_name": "퇴직연금 DC 신규 입금 이벤트",
+   "detail_status": "ok",
+   "hash": "53ac7ca73a751bd9",
+   "text_sha": "3032891cc4e6757e",
+   "text_len": 17,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "퇴직연금 DC 신규 입금 이벤트",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "한국투자증권",
+   "source_event_id": "6137",
+   "event_name": "연금저축 온라인 매매수수료 우대 이벤트",
+   "detail_status": "ok",
+   "hash": "3d063f8cbb670480",
+   "text_sha": "1cfe6b85a0a866f6",
+   "text_len": 32,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "연금저축 온라인 매매수수료 우대 이벤트\n2024.12.20",
    "text_truncated": false
   },
   {
