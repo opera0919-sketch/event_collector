@@ -17,6 +17,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from ..config import UA
+from ..tls import ca_bundle
 
 LIST_JSON = "https://m.nhsec.com/customer/event/eventList.json"
 EVENT_VIEW = "https://m.nhsec.com/customer/event/eventView?mNo={mno}"
@@ -36,7 +37,8 @@ def fetch_content_html(mno: str, retries=3) -> str:
         try:
             r = requests.get(CONTENT_URL.format(mno=mno), headers={
                 "User-Agent": UA, "X-Requested-With": "XMLHttpRequest",
-                "Referer": EVENT_VIEW.format(mno=mno)}, timeout=30)
+                "Referer": EVENT_VIEW.format(mno=mno)},
+                timeout=30, verify=ca_bundle())
             r.raise_for_status()
             r.encoding = r.apparent_encoding
             return r.text
@@ -102,7 +104,7 @@ def _fetch_json(retries=3):
                 "User-Agent": UA,
                 "X-Requested-With": "XMLHttpRequest",
                 "Referer": f"https://{host}/customer/event/eventList",
-            }, timeout=40)
+            }, timeout=40, verify=ca_bundle())
             r.raise_for_status()
             return r.json()
         except Exception as e:

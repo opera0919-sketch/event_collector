@@ -19,7 +19,7 @@ import re
 import sys
 import time
 
-from . import db, mailer, normalize, report as report_mod
+from . import db, mailer, normalize, report as report_mod, tls
 from .classify import (is_pension, detect_accounts, extract_details, content_hash,
                        source_event_id, clip_detail, select_content_images,
                        hash_text_per_firm, hash_input_record, diff_hash_inputs)
@@ -414,6 +414,8 @@ def main():
     ap.add_argument("--collect-only", action="store_true")
     args = ap.parse_args()
 
+    # 불완전 체인 서버(NH: 중간 인증서 미전송) 대응 — 검증을 끄지 않고 번들만 보강
+    tls.install()
     t_start = time.monotonic()
     events, failed = asyncio.run(collect())
     pension = classify_all(events)
