@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-04T10:37:42.055345+00:00",
+ "collected_at": "2026-12-07T02:25:17.397961+00:00",
  "firms_failed": [
   "삼성증권",
   "NH투자증권"
@@ -24,7 +24,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.054645+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.397301+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202609012/1795573006204.jpg",
@@ -49,7 +49,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.054457+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.397130+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202609014/1794819519155.jpg",
@@ -74,7 +74,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.054510+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.397181+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202609013/1794819888600.jpg",
@@ -99,7 +99,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.054562+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.397231+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202601004/1790751246284.jpg",
@@ -125,7 +125,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.053699+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.396353+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "16d061075bdea206"
@@ -150,7 +150,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.053951+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.396590+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "62fbc840205b6882"
@@ -175,7 +175,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.054192+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.396861+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "541d0b04e6aebcc2"
@@ -200,7 +200,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.053104+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.395816+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "b81780b78bb04811"
@@ -225,7 +225,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:36:59.382661+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.395491+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "e3c4e36dc313d1e0"
@@ -250,7 +250,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.053370+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.396055+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "8d19274c89e168dd"
@@ -274,7 +274,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:37:42.054413+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.397087+00:00",
    "date_source": null,
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20261012144156/img_01.jpg",
@@ -291,8 +291,8 @@
    "acct_irp": true,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: KB증권 IRP계좌 보유 개인고객\n신청: 이벤트 신청하기 (*필수)\n유지조건: 2027년 1월 31일까지 잔고유지 필수, 미충족시 혜택지급 대상에서 제외\n한도: 퇴직연금 감독규정에 따라 KB증권의 퇴직연금(DC/IRP) 이벤트로 받을 수 있는 혜택은 고객당 연간 누적 합산 3만원 이내로 제한",
-   "benefits": "청년 대상 이벤트 기간 내 당사 IRP계좌 최초신규 개설 → 1만원 혜택 (전원)\n최초신규 또는 휴면고객, IRP 순입금 10만원 이상 ~ 1백만원 미만 → 1만원 (전원)\n최초신규 또는 휴면고객, IRP 순입금 1백만원 이상 ~ 3백만원 미만 → 2만원 (전원)\n최초신규 또는 휴면고객, IRP 순입금 3백만원 이상 → 3만원 (전원)\nIRP 순입금 10만원 이상 ~ 1백만원 미만 → 5천원 (전원)\nIRP 순입금 1백만원 이상 ~ 3백만원 미만 → 1만원 (전원)\nIRP 순입금 3백만원 이상 ~ 9백만원 미만 → 2만원 (전원)\nIRP 순입금 9백만원 이상 → 3만원 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 3백만원 이상 ~ 9백만원 미만 → 1만원 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 9백만원 이상 ~ 2천만원 미만 → 2만원 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 2천만원 이상 → 3만원 (전원)",
+   "conditions": "대상: KB증권 IRP계좌 보유 개인고객 (일부 혜택은 청년 또는 최초신규/휴먼고객 한정)\n신청: 이벤트 신청하기(*필수)\n유지조건: 잔고유지기간(2027년 1월 1일 ~ 2027년 1월 31일) 동안 출금(해지, 이전 등) 발생 시 혜택 지급 대상에서 제외\n한도: 퇴직연금 감독규정에 따라 KB증권의 퇴직연금(DC/IRP) 이벤트로 받을 수 있는 혜택은 고객당 연간 누적 합산 3만원 이내로 제한",
+   "benefits": "청년 대상 이벤트 기간 내 당사 IRP계좌 최초신규 개설 → 1만원 혜택 (전원)\n최초신규/휴먼고객 이벤트 기간 내 IRP 순입금 10만원 이상 ~ 1백만원 미만 → 1만원 (전원)\n최초신규/휴먼고객 이벤트 기간 내 IRP 순입금 1백만원 이상 ~ 3백만원 미만 → 2만원 (전원)\n최초신규/휴먼고객 이벤트 기간 내 IRP 순입금 3백만원 이상 → 3만원 (전원)\n이벤트2 순입금 10만원 이상 ~ 1백만원 미만 → 5천원 (전원)\n이벤트2 순입금 1백만원 이상 ~ 3백만원 미만 → 1만원 (전원)\n이벤트2 순입금 3백만원 이상 ~ 9백만원 미만 → 2만원 (전원)\n이벤트2 순입금 9백만원 이상 → 3만원 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 3백만원 이상 ~ 9백만원 미만 → 1만원 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 9백만원 이상 ~ 2천만원 미만 → 2만원 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 2천만원 이상 → 3만원 (전원)",
    "remarks": null,
    "source_event_id": "10010426",
    "source_content_hash": "30b2668fe0b3f9ee",
@@ -308,7 +308,7 @@
     },
     {
      "tier_no": 2,
-     "condition_text": "최초신규 또는 휴면고객, IRP 순입금 10만원 이상 ~ 1백만원 미만",
+     "condition_text": "최초신규/휴먼고객 이벤트 기간 내 IRP 순입금 10만원 이상 ~ 1백만원 미만",
      "benefit_text": "1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -316,7 +316,7 @@
     },
     {
      "tier_no": 3,
-     "condition_text": "최초신규 또는 휴면고객, IRP 순입금 1백만원 이상 ~ 3백만원 미만",
+     "condition_text": "최초신규/휴먼고객 이벤트 기간 내 IRP 순입금 1백만원 이상 ~ 3백만원 미만",
      "benefit_text": "2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -324,7 +324,7 @@
     },
     {
      "tier_no": 4,
-     "condition_text": "최초신규 또는 휴면고객, IRP 순입금 3백만원 이상",
+     "condition_text": "최초신규/휴먼고객 이벤트 기간 내 IRP 순입금 3백만원 이상",
      "benefit_text": "3만원",
      "award_method": "전원",
      "award_limit": null,
@@ -332,7 +332,7 @@
     },
     {
      "tier_no": 5,
-     "condition_text": "IRP 순입금 10만원 이상 ~ 1백만원 미만",
+     "condition_text": "이벤트2 순입금 10만원 이상 ~ 1백만원 미만",
      "benefit_text": "5천원",
      "award_method": "전원",
      "award_limit": null,
@@ -340,7 +340,7 @@
     },
     {
      "tier_no": 6,
-     "condition_text": "IRP 순입금 1백만원 이상 ~ 3백만원 미만",
+     "condition_text": "이벤트2 순입금 1백만원 이상 ~ 3백만원 미만",
      "benefit_text": "1만원",
      "award_method": "전원",
      "award_limit": null,
@@ -348,7 +348,7 @@
     },
     {
      "tier_no": 7,
-     "condition_text": "IRP 순입금 3백만원 이상 ~ 9백만원 미만",
+     "condition_text": "이벤트2 순입금 3백만원 이상 ~ 9백만원 미만",
      "benefit_text": "2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -356,7 +356,7 @@
     },
     {
      "tier_no": 8,
-     "condition_text": "IRP 순입금 9백만원 이상",
+     "condition_text": "이벤트2 순입금 9백만원 이상",
      "benefit_text": "3만원",
      "award_method": "전원",
      "award_limit": null,
@@ -389,49 +389,49 @@
    ],
    "multiplier_rows": [
     {
-     "source_type": "타사이전",
-     "multiplier": 2.0,
-     "scope": "인정금액",
-     "min_threshold_krw": 0,
-     "extra_condition": "[이벤트2]에만 적용",
-     "source": "llm-ocr"
-    },
-    {
      "source_type": "기타",
      "multiplier": 2.0,
      "scope": "인정금액",
      "min_threshold_krw": 0,
-     "extra_condition": "채권 거래금액 실적 2배 인정 (채권에 한함)",
+     "extra_condition": "채권 거래금액 (채권에 한함)",
+     "source": "llm-ocr"
+    },
+    {
+     "source_type": "타사이전",
+     "multiplier": 2.0,
+     "scope": "인정금액",
+     "min_threshold_krw": 0,
+     "extra_condition": "타사 연금 이전금액 ([이벤트2]에만 적용)",
      "source": "llm-ocr"
     }
    ],
    "stackable": true,
    "annual_claim_limit": 1,
    "rows_fresh": true,
-   "eligibility": "KB증권 IRP계좌 보유 개인고객",
+   "eligibility": "KB증권 IRP계좌 보유 개인고객 (일부 혜택은 청년 또는 최초신규/휴먼고객 한정)",
    "exclusions": null,
    "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": 30000,
-   "hold_condition": "2027년 1월 31일까지 잔고유지 필수, 미충족시 혜택지급 대상에서 제외",
+   "hold_condition": "잔고유지기간(2027년 1월 1일 ~ 2027년 1월 31일) 동안 출금(해지, 이전 등) 발생 시 혜택 지급 대상에서 제외",
    "cond_notes": "한도: 퇴직연금 감독규정에 따라 KB증권의 퇴직연금(DC/IRP) 이벤트로 받을 수 있는 혜택은 고객당 연간 누적 합산 3만원 이내로 제한",
    "condition_rows": [
     {
      "ord": 1,
      "label": "대상",
-     "value_text": "KB증권 IRP계좌 보유 개인고객",
+     "value_text": "KB증권 IRP계좌 보유 개인고객 (일부 혜택은 청년 또는 최초신규/휴먼고객 한정)",
      "source": "llm-ocr"
     },
     {
      "ord": 2,
      "label": "신청",
-     "value_text": "이벤트 신청하기 (*필수)",
+     "value_text": "이벤트 신청하기(*필수)",
      "source": "llm-ocr"
     },
     {
      "ord": 3,
      "label": "유지조건",
-     "value_text": "2027년 1월 31일까지 잔고유지 필수, 미충족시 혜택지급 대상에서 제외",
+     "value_text": "잔고유지기간(2027년 1월 1일 ~ 2027년 1월 31일) 동안 출금(해지, 이전 등) 발생 시 혜택 지급 대상에서 제외",
      "source": "llm-ocr"
     },
     {
@@ -442,12 +442,12 @@
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-12-04T10:36:59.382264+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.395113+00:00",
    "review_reason": null,
    "date_source": "llm",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "30b2668fe0b3f9ee:3:105707",
+   "review_retry_key": "30b2668fe0b3f9ee:3:105708",
    "image_url": "https://etcimg.kbsec.com/html/design/20260914163006/img2_01.jpg",
    "content_hash": "19064e47cadbe6c7"
   },
@@ -470,7 +470,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:36:16.652450+00:00",
+   "last_verified_at": "2026-12-07T02:24:59.428309+00:00",
    "date_source": "llm",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20260918095159/img_01.jpg",
@@ -495,7 +495,7 @@
    "extract_schema_version": 3,
    "extract_method": "text",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:36:16.652844+00:00",
+   "last_verified_at": "2026-12-07T02:24:59.428751+00:00",
    "date_source": "detail",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20260917144011/img01.jpg",
@@ -520,7 +520,7 @@
    "extract_schema_version": 3,
    "extract_method": "text",
    "review_reason": null,
-   "last_verified_at": "2026-12-04T10:36:59.382447+00:00",
+   "last_verified_at": "2026-12-07T02:25:17.395309+00:00",
    "date_source": "detail",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20260327082106/evt01.png",
@@ -537,54 +537,17 @@
    "acct_irp": false,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: 비대면 채널을 통해 개설한 KB증권 연금저축 최초 1계좌 (주민등록번호 기준 최초 1개의 연금저축계좌에만 적용)\n신청: 별도 이벤트 신청 없이 적용",
+   "conditions": "대상: 비대면 채널을 통해 개설한 KB증권 연금저축 최초 1계좌\n신청: 별도 이벤트 신청 없이 적용\n주민등록번호 기준 KB증권 비대면 채널로 개설된 최초 1개의 연금저축계좌에만 이벤트 혜택 적용\n영업점에서 개설한 연금저축 계좌를 보유한 고객이 비대면으로 추가 개설하는 경우 혜택 적용 불가",
    "benefits": "신연금저축계좌에서 온라인으로 ETF 거래 시 → ETF 수수료 0.0050483% (전원)",
    "remarks": null,
    "source_event_id": "10009370",
    "source_content_hash": "ac3e552acf8bda43",
    "extract_schema_version": 3,
-   "benefit_rows": [
-    {
-     "tier_no": 1,
-     "condition_text": "신연금저축계좌에서 온라인으로 ETF 거래 시",
-     "benefit_text": "ETF 수수료 0.0050483%",
-     "award_method": "전원",
-     "award_limit": null,
-     "source": "llm-ocr"
-    }
-   ],
-   "multiplier_rows": [],
-   "stackable": false,
-   "annual_claim_limit": null,
-   "rows_fresh": true,
-   "eligibility": "비대면 채널을 통해 개설한 KB증권 연금저축 최초 1계좌 (주민등록번호 기준 최초 1개의 연금저축계좌에만 적용)",
-   "exclusions": null,
-   "apply_required": false,
-   "marketing_consent_required": null,
-   "annual_cap_krw": null,
-   "hold_condition": null,
-   "cond_notes": null,
-   "condition_rows": [
-    {
-     "ord": 1,
-     "label": "대상",
-     "value_text": "비대면 채널을 통해 개설한 KB증권 연금저축 최초 1계좌 (주민등록번호 기준 최초 1개의 연금저축계좌에만 적용)",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 2,
-     "label": "신청",
-     "value_text": "별도 이벤트 신청 없이 적용",
-     "source": "llm-ocr"
-    }
-   ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-12-04T10:37:42.052992+00:00",
    "review_reason": null,
+   "last_verified_at": "2026-12-07T02:25:17.395754+00:00",
    "date_source": "llm",
    "needs_review": false,
-   "review_retry_count": 0,
-   "review_retry_key": "ac3e552acf8bda43:3:105707",
    "image_url": "https://etcimg.kbsec.com/html/design/20251226104205/img01.jpg",
    "content_hash": "5fbd314cb9108c3a"
   }
