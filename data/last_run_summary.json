@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T02:25:30.573527+00:00",
+ "run_at": "2026-12-08T07:04:37.754662+00:00",
  "trigger": "weekly",
  "active": 26,
  "by_firm": {
@@ -13,18 +13,18 @@
  ],
  "new": 0,
  "closed": 0,
- "changed": 0,
+ "changed": 1,
  "note": "",
  "fail_reasons": {
   "삼성증권": "zero_items",
   "NH투자증권": "error"
  },
  "timings": {
-  "list_sec": 71,
-  "detail_sec": 15,
-  "normalize_sec": 18,
-  "sync_sec": 13,
-  "total_sec": 120
+  "list_sec": 74,
+  "detail_sec": 20,
+  "normalize_sec": 49,
+  "sync_sec": 12,
+  "total_sec": 159
  },
  "llm_calls": 1,
  "cache_hits": 15,
@@ -38,8 +38,8 @@
  "llm_blocked": false,
  "detail_fetch_failed": [],
  "fail_streak": {
-  "삼성증권": 6,
-  "NH투자증권": 4
+  "삼성증권": 7,
+  "NH투자증권": 5
  },
  "hash_changed": 0,
  "hash_changed_parts": {
