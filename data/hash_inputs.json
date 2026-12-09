@@ -1,7 +1,23 @@
 {
- "collected_at": "2026-12-08T07:03:35.426981+00:00",
+ "collected_at": "2026-12-09T05:26:35.376251+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
+  {
+   "firm_name": "미래에셋증권",
+   "source_event_id": "202612004",
+   "event_name": "연금투자의 새로운 습관 연금계좌로 미국 대표지수 ETF 모으기",
+   "detail_status": "ok",
+   "hash": "479d36b98f573c0f",
+   "text_sha": "10404822dbecb5ed",
+   "text_len": 102,
+   "imgs_sha": "b43da5fa797155ef",
+   "n_imgs": 1,
+   "imgs": [
+    "https://securities.miraeasset.com/public/mw/event/202612004/1796780901133.jpg"
+   ],
+   "text": "NEW\n연금투자의 새로운 습관 연금계좌로 미국 대표지수 ETF 모으기\n2026.12.08 ~ 2027.01.31\n연금투자의 새로운 습관, 연금계좌로 미국 대표지수 ETF 모으기 이벤트",
+   "text_truncated": false
+  },
   {
    "firm_name": "미래에셋증권",
    "source_event_id": "202609012",
