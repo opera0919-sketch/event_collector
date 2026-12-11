@@ -1,51 +1,52 @@
 {
- "run_at": "2026-12-10T09:21:34.029675+00:00",
+ "run_at": "2026-12-11T10:54:15.122592+00:00",
  "trigger": "weekly",
  "active": 27,
  "by_firm": {
   "미래에셋증권": 5,
-  "한국투자증권": 6,
   "KB증권": 6
  },
  "firms_failed": [
+  "한국투자증권",
   "삼성증권",
   "NH투자증권"
  ],
  "new": 0,
  "closed": 0,
- "changed": 1,
+ "changed": 0,
  "note": "",
  "fail_reasons": {
+  "한국투자증권": "error",
   "삼성증권": "zero_items",
   "NH투자증권": "error"
  },
  "timings": {
-  "list_sec": 71,
-  "detail_sec": 16,
-  "normalize_sec": 49,
-  "sync_sec": 17,
-  "total_sec": 156
+  "list_sec": 131,
+  "detail_sec": 11,
+  "normalize_sec": 54,
+  "sync_sec": 9,
+  "total_sec": 208
  },
  "llm_calls": 3,
- "cache_hits": 15,
+ "cache_hits": 9,
  "retry_skips": 0,
  "fetch_failed": 0,
  "llm_reasons": {
-  "hash_changed": 2,
-  "flag_retry": 1
+  "flag_retry": 3
  },
  "llm_failed": 0,
  "llm_rate_limited": 0,
  "llm_blocked": false,
  "detail_fetch_failed": [],
  "fail_streak": {
-  "삼성증권": 9,
-  "NH투자증권": 7
+  "한국투자증권": 1,
+  "삼성증권": 10,
+  "NH투자증권": 8
  },
- "hash_changed": 1,
+ "hash_changed": 0,
  "hash_changed_parts": {
   "text": 0,
-  "imgs": 1
+  "imgs": 0
  },
  "review_count": 4
 }

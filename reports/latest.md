@@ -1,14 +1,14 @@
-# 연금 이벤트 리포트 (2026-12-10 기준)
+# 연금 이벤트 리포트 (2026-12-11 기준)
 
 ## 요약
-진행중 27건 | 🆕 신규 0건 | 🔚 종료 0건 | ✏️ 변경 1건 (직전 대비)
+진행중 27건 | 🆕 신규 0건 | 🔚 종료 0건 | ✏️ 변경 0건 (직전 대비)
 
-⚠️ 수집 실패: 삼성증권(9회 연속 · 0건), NH투자증권(7회 연속 · 오류) — 직전 수집분을 아래 표에 유지 (⚠ 최종확인일 표기)
+⚠️ 수집 실패: 한국투자증권(오류), 삼성증권(10회 연속 · 0건), NH투자증권(8회 연속 · 오류) — 직전 수집분을 아래 표에 유지 (⚠ 최종확인일 표기)
 
 📋 데이터 신뢰도: 정상 23건 / 검토 필요 4건 (기타 3건, 기간 미확인 1건)
 
 ## 직전 대비 주요 변동
-- ✏️ 미래에셋증권 「연금투자의 새로운 습관 연금계좌로 미국 대표지수 ETF 모으기」 conditions: 대상: 미래에셋증권 개인 고객 · 신청: 이벤트 신청 후, MAPS [연금 모으기]를 통해 다이렉트 개인연금(연금저축) 계좌에서 대상 ETF 매 → 대상: 미래에셋증권 개인 고객 · 신청: 이벤트 신청 필수, MAPS [연금 모으기]를 통해 다이렉트 개인연금(연금저축) 계좌에서 대상 ETF 
+- 변동 없음
 
 ## 종료 임박 (7일 이내 마감)
 - 해당 없음
@@ -37,18 +37,18 @@
 | 삼성증권 | [[신규] IRP·연금저축 절세 FESTA! 이벤트 (26.11~27.1)](https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3944) ⚠(최종확인 2026-11-27) | 2026-11-01 ~ 2027-01-31 | ○ | ○ |  |  | IRP 입금 100만원 이상 → Npay상품권 1만원 (전원) · IRP 입금 400만원 이상 → Npay상품권 2만원 (전원 | ✅ |
 | 삼성증권 | [[연금] DC 신규가입 이벤트 (26.11~27.1)](https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3942) ⚠(최종확인 2026-11-27) | 2026-11-01 ~ 2027-01-31 |  |  | ○ |  | DC 신규가입 → 3만원 (전원) | ✅ |
 | 삼성증권 | [중개형ISA 연금전환 이벤트 (26.11~27.1)](https://www.samsungpop.com/mbw/customer/noticeEvent.do?cmd=eventView&MenuSeqNo=3952) ⚠(최종확인 2026-11-27) | 2026-11-01 ~ 2027-01-31 | ○ | ○ |  | ISA | 중개형ISA 재개설 → CJ기프트카드 5천원 (전원) · ISA 만기자금 1백만원 이상 연금저축 전환 → 갤럭시Z 폴드8 (추 | ⚠ |
-| 한국투자증권 | [개인연금 대고객 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6792) | 2026-10-01 ~ 2026-12-31 | ○ |  |  |  | 신규계좌 개설 및 10만원 이상 입금 → 투썸플레이스 아메리카노 R 1매 (전원) · 개인연금 순입금 4백만원 이상 ~ 6백만 | ✅ |
-| 한국투자증권 | [IRP 대고객 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6791) | 2026-10-01 ~ 2026-12-31 |  | ○ |  |  | IRP 계좌 신규 개설 및 10만원 이상 입금 시 → 투썸플레이스 아메리카노 R 1매 (전원) · 11월 입금액(11배 인정) | ✅ |
-| 한국투자증권 | [개인연금 운용사 ETF 매수 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6789) | 2026-10-01 ~ 2026-12-31 | ○ |  |  |  | EVENT 1: 순매수 5천만원 이상 1억원 미만 → 모바일 문화상품권 1만원 (선착순 500명) · EVENT 1: 순매수  | ✅ |
-| 한국투자증권 | [퇴직연금 운용사 ETF 매수 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6788) | 2026-10-01 ~ 2026-12-31 |  | ○ | ○ |  | 순매수 5천만원 이상 1억원 미만 → 모바일 문화상품권 1만원 (선착순 500명) · 순매수 1억원 이상 2억원 미만 → 모바 | ✅ |
-| 한국투자증권 | [퇴직연금 DC 신규 입금 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6787) | 2026-10-01 ~ 2026-12-31 |  |  | ○ |  | DC 신규 입금 후 디폴트옵션 지정 시 → 네이버페이 상품권 3만원 (전원) · DC 신규 입금 후 디폴트옵션 지정 시 → 신 | ✅ |
-| 한국투자증권 | [연금저축 온라인 매매수수료 우대 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6137) | 2024-12-20 ~ 2026-12-31 | ○ |  |  |  | 온라인 매매시 → ETF 매매수수료 0.0042087% (전원) · 온라인 매매시 → 상장리츠/상장인프라펀드 매매수수료 0.0 | ✅ |
+| 한국투자증권 | [개인연금 운용사 ETF 매수 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6789) ⚠(최종확인 2026-12-10) | 2026-10-01 ~ 2026-12-31 | ○ |  |  |  | EVENT 1: 순매수 5천만원 이상 1억원 미만 → 모바일 문화상품권 1만원 (선착순 500명) · EVENT 1: 순매수  | ✅ |
+| 한국투자증권 | [연금저축 온라인 매매수수료 우대 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6137) ⚠(최종확인 2026-12-10) | 2024-12-20 ~ 2026-12-31 | ○ |  |  |  | 온라인 매매시 → ETF 매매수수료 0.0042087% (전원) · 온라인 매매시 → 상장리츠/상장인프라펀드 매매수수료 0.0 | ✅ |
+| 한국투자증권 | [개인연금 대고객 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6792) ⚠(최종확인 2026-12-10) | 2026-10-01 ~ 2026-12-31 | ○ |  |  |  | 신규계좌 개설 및 10만원 이상 입금 → 투썸플레이스 아메리카노 R 1매 (전원) · 개인연금 순입금 4백만원 이상 ~ 6백만 | ✅ |
+| 한국투자증권 | [퇴직연금 DC 신규 입금 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6787) ⚠(최종확인 2026-12-10) | 2026-10-01 ~ 2026-12-31 |  |  | ○ |  | DC 신규 입금 후 디폴트옵션 지정 시 → 네이버페이 상품권 3만원 (전원) · DC 신규 입금 후 디폴트옵션 지정 시 → 신 | ✅ |
+| 한국투자증권 | [IRP 대고객 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6791) ⚠(최종확인 2026-12-10) | 2026-10-01 ~ 2026-12-31 |  | ○ |  |  | IRP 계좌 신규 개설 및 10만원 이상 입금 시 → 투썸플레이스 아메리카노 R 1매 (전원) · 11월 입금액(11배 인정) | ✅ |
+| 한국투자증권 | [퇴직연금 운용사 ETF 매수 이벤트](https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6788) ⚠(최종확인 2026-12-10) | 2026-10-01 ~ 2026-12-31 |  | ○ | ○ |  | 순매수 5천만원 이상 1억원 미만 → 모바일 문화상품권 1만원 (선착순 500명) · 순매수 1억원 이상 2억원 미만 → 모바 | ✅ |
 
 ## 인사이트
 - 진행중 이벤트 최다 증권사: KB증권 (6건)
 - 대상계좌 분포: 연금저축 15건 / IRP 11건
-- 연간 혜택한도 명시 이벤트: 7건 (대부분 퇴직연금 감독규정 3만원)
-- 신청 필수 이벤트: 7건 (자동 참여 아님 — 별도 신청 필요)
+- 연간 혜택한도 명시 이벤트: 10건 (대부분 퇴직연금 감독규정 3만원)
+- 신청 필수 이벤트: 11건 (자동 참여 아님 — 별도 신청 필요)
 
 ## 검토 필요
 - 삼성증권 「2026 특별한 연금페스타」 — 기간 불일치(목록 2026-12-31 vs 상세 2026-10-31) — 목록 우선 적용 [본문 추출]
