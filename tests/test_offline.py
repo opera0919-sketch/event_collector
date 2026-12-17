@@ -7,6 +7,7 @@
 
 import datetime as dt
 import os
+import pathlib
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -1964,3 +1965,44 @@ def test_c4_list_without_period_keeps_cache():
 if __name__ == "__main__":
     test_c4_list_without_period_keeps_cache()
     print("C4 회귀 1종 통과")
+
+
+def test_nh_tls_bundle_supplements_missing_intermediate():
+    """NH(m.nhsec.com)가 중간 인증서를 보내지 않아 생긴 검증 실패 대응 (2026-12-02~07).
+
+    서버가 리프만 전송하므로 파이썬 ssl 은 'unable to get local issuer certificate'
+    로 실패한다(브라우저는 AIA 로 스스로 받아옴). 검증을 끄는 대신 certifi 루트에
+    발급자 중간 인증서를 더한 번들을 쓴다. 이 테스트는 네트워크를 쓰지 않고
+    번들 구성만 검증한다."""
+    from pension_monitor import tls
+    pems = sorted(tls.CERT_DIR.glob("*.pem"))
+    assert pems, "certs/*.pem 이 비면 번들 보강이 무의미해진다"
+    bundle = tls.ca_bundle()
+    text = pathlib.Path(bundle).read_text(encoding="utf-8")
+    # 루트 묶음을 대체하지 않고 '추가'해야 한다 (다른 증권사 검증이 깨지면 안 됨)
+    base = pathlib.Path(tls._base_bundle()).read_text(encoding="utf-8")
+    assert text.count("BEGIN CERTIFICATE") >= base.count("BEGIN CERTIFICATE") + len(pems)
+    for pem in pems:
+        assert pem.read_text(encoding="utf-8").strip() in text, pem.name
+    # install() 은 requests 기본 신뢰 저장소로 꽂는다 (이미지 OCR 요청까지 커버)
+    try:
+        before = os.environ.get("REQUESTS_CA_BUNDLE")
+        assert tls.install() == os.environ["REQUESTS_CA_BUNDLE"]
+    finally:
+        if before is None:
+            os.environ.pop("REQUESTS_CA_BUNDLE", None)
+        else:
+            os.environ["REQUESTS_CA_BUNDLE"] = before
+    # 동봉한 중간 인증서는 NH 리프의 발급자여야 한다
+    import ssl
+    subjects = []
+    for pem in pems:
+        d = ssl._ssl._test_decode_cert(str(pem)) if hasattr(ssl, "_ssl") else {}
+        subjects += [v for rdn in (d.get("subject") or ()) for k, v in rdn if k == "commonName"]
+    assert any("GlobalSign GCC R3 EV TLS CA 2025" == s for s in subjects), subjects
+    print("OK NH 중간 인증서 번들 보강 (검증 유지, 체인 구멍만 메움)")
+
+
+if __name__ == "__main__":
+    test_nh_tls_bundle_supplements_missing_intermediate()
+    print("NH TLS 회귀 1종 통과")
