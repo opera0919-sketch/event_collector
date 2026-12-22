@@ -21,14 +21,15 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36")
 
 # 키움증권은 WAF(eversafe) 상시 차단으로 수집 대상에서 제외 (2026-07 결정)
+# 삼성증권은 2026-11-30 부터 사이트 전체가 410 Gone 을 반환해 제외 (2026-12 결정)
 FIRMS = [
-    "미래에셋증권", "한국투자증권", "삼성증권", "KB증권", "NH투자증권",
+    "미래에셋증권", "한국투자증권", "KB증권", "NH투자증권",
 ]
 
 # 수집 불가(WAF 차단 등)로 FIRMS 에서 제외한 증권사. DB 에 과거 웹검색 수집분이
 # 남아 있어도 '미노출 → 종료'로 자동 판정하지 않는다(수집 안 하는 회사를 '사라졌다'고
 # 종료 처리하는 것은 오류 — E8). 대신 needs_review 로 수동 검증 대상 표기.
-EXCLUDED_FIRMS = {"키움증권"}
+EXCLUDED_FIRMS = {"키움증권", "삼성증권"}
 
 # 연금 이벤트 판별 키워드 (youtube_pension_db.py 의 PENSION_KEYWORDS 보강)
 PENSION_KEYWORDS = [
