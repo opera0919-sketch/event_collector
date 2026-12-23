@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-22T02:38:33.688398+00:00",
+ "collected_at": "2026-12-23T01:12:26.069821+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
   {
@@ -23,16 +23,30 @@
    "source_event_id": "202609012",
    "event_name": "「투자하는 연금」 2026년 개인연금 입금 이벤트",
    "detail_status": "ok",
-   "hash": "89f8d561fea72ffe",
+   "hash": "e8c167b14e082b88",
    "text_sha": "1f7fb44fc159ba67",
    "text_len": 55,
-   "imgs_sha": "c9c91b809f9ae0a9",
+   "imgs_sha": "1f78333ee7d52d46",
    "n_imgs": 1,
    "imgs": [
-    "https://securities.miraeasset.com/public/mw/event/202609012/1797819078188.jpg"
+    "https://securities.miraeasset.com/public/mw/event/202609012/1797926559568.jpg"
    ],
    "text": "「투자하는 연금」 2026년 개인연금 입금 이벤트\n2026년 개인연금 입금 이벤트\n이벤트 참여 신청",
-   "text_truncated": false
+   "text_truncated": false,
+   "changed_from_prev": {
+    "imgs": {
+     "removed": [
+      "https://securities.miraeasset.com/public/mw/event/202609012/1797819078188.jpg"
+     ],
+     "added": [
+      "https://securities.miraeasset.com/public/mw/event/202609012/1797926559568.jpg"
+     ],
+     "n": [
+      1,
+      1
+     ]
+    }
+   }
   },
   {
    "firm_name": "미래에셋증권",

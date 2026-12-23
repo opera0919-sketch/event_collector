@@ -1,7 +1,6 @@
 {
- "collected_at": "2026-12-22T02:40:09.313190+00:00",
+ "collected_at": "2026-12-23T01:13:30.726640+00:00",
  "firms_failed": [
-  "삼성증권",
   "NH투자증권"
  ],
  "events": [
@@ -16,8 +15,8 @@
    "acct_irp": false,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: 미래에셋증권 개인 고객\n신청: 이벤트 신청 후, MAPS [연금 모으기]를 통해 다이렉트 개인연금(연금저축) 계좌에서 대상 ETF 매수\n유지조건: 경품 제공 시점까지 잔고 유지 필수",
-   "benefits": "동일한 운용사의 대상 ETF를 이벤트 기간 내 총 10만원 이상 순매수 → 모바일 커피·디저트 쿠폰 (투썸플레이스 아메리카노+떠먹는 화이트 초생) (추첨 1,000명)",
+   "conditions": "대상: 미래에셋증권 개인 고객 (다이렉트 연금 계좌만 참여 가능)\n신청: 이벤트 신청 필수\n유지조건: 경품 제공 시점까지 잔고 유지 필수",
+   "benefits": "이벤트 신청 후 MAPS [연금 모으기]를 통해 동일한 운용사의 대상 ETF를 이벤트 기간 내 총 10만원 이상 순매수 → 투썸플레이스 아메리카노+떠먹는 화이트 초생 (추첨 1,000명)",
    "remarks": null,
    "source_event_id": "202612004",
    "source_content_hash": "2f30922c29cb6815",
@@ -25,8 +24,8 @@
    "benefit_rows": [
     {
      "tier_no": 1,
-     "condition_text": "동일한 운용사의 대상 ETF를 이벤트 기간 내 총 10만원 이상 순매수",
-     "benefit_text": "모바일 커피·디저트 쿠폰 (투썸플레이스 아메리카노+떠먹는 화이트 초생)",
+     "condition_text": "이벤트 신청 후 MAPS [연금 모으기]를 통해 동일한 운용사의 대상 ETF를 이벤트 기간 내 총 10만원 이상 순매수",
+     "benefit_text": "투썸플레이스 아메리카노+떠먹는 화이트 초생",
      "award_method": "추첨",
      "award_limit": 1000,
      "source": "llm-ocr"
@@ -36,24 +35,24 @@
    "stackable": true,
    "annual_claim_limit": null,
    "rows_fresh": true,
-   "eligibility": "미래에셋증권 개인 고객",
+   "eligibility": "미래에셋증권 개인 고객 (다이렉트 연금 계좌만 참여 가능)",
    "exclusions": null,
-   "apply_required": null,
+   "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": null,
    "hold_condition": "경품 제공 시점까지 잔고 유지 필수",
-   "cond_notes": "신청: 이벤트 신청 후, MAPS [연금 모으기]를 통해 다이렉트 개인연금(연금저축) 계좌에서 대상 ETF 매수",
+   "cond_notes": null,
    "condition_rows": [
     {
      "ord": 1,
      "label": "대상",
-     "value_text": "미래에셋증권 개인 고객",
+     "value_text": "미래에셋증권 개인 고객 (다이렉트 연금 계좌만 참여 가능)",
      "source": "llm-ocr"
     },
     {
      "ord": 2,
      "label": "신청",
-     "value_text": "이벤트 신청 후, MAPS [연금 모으기]를 통해 다이렉트 개인연금(연금저축) 계좌에서 대상 ETF 매수",
+     "value_text": "이벤트 신청 필수",
      "source": "llm-ocr"
     },
     {
@@ -64,7 +63,7 @@
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-12-22T02:39:01.283712+00:00",
+   "last_verified_at": "2026-12-23T01:12:40.924270+00:00",
    "review_reason": null,
    "date_source": "list",
    "needs_review": false,
@@ -81,19 +80,19 @@
    "event_url": "https://securities.miraeasset.com/mw/mki/mki7000/v01.do?cs_ecis_id=202609012&pub_sect=O&mod=S&returnURL=/mw/mki/mki7000/r01.do",
    "raw_text": "「투자하는 연금」 2026년 개인연금 입금 이벤트",
    "acct_pension": true,
-   "acct_irp": false,
+   "acct_irp": true,
    "acct_dc": false,
-   "acct_etc": "ISA만기전환",
-   "conditions": "대상: 개인연금 계좌 보유고객\n신청: 이벤트 신청 필수 (분기별 1회 가능)\n유지조건: 사은품 지급 시까지 계좌 상태가 정상이며, 조건을 유지한 고객에 한하여 지급됩니다\n2025~2026년 타사 이관 후 수수관 건은 제외",
-   "benefits": "타사연금 순입금 6백만원 이상 ~ 1천만원 미만 → 롯데 모바일상품권 2만원 (전원)\n타사연금 순입금 1천만원 이상 ~ 3천만원 미만 → 롯데 모바일상품권 4만원 (전원)\n타사연금 순입금 3천만원 이상 ~ 5천만원 미만 → 롯데 모바일상품권 6만원 (전원)\n타사연금 순입금 5천만원 이상 ~ 1억원 미만 → 롯데 모바일상품권 15만원 (전원)\n타사연금 순입금 1억원 이상 ~ 2억원 미만 → 롯데 모바일상품권 30만원 (전원)\n타사연금 순입금 2억원 이상 ~ 3억원 미만 → 롯데 모바일상품권 60만원 (전원)\n타사연금 순입금 3억원 이상 → 롯데 모바일상품권 100만원 (전원)\n퇴직금 입금 1천만원 이상 ~ 3천만원 미만 → 롯데 모바일상품권 1만원 (전원)\n퇴직금 입금 3천만원 이상 → 롯데 모바일상품권 3만원 (전원)",
+   "acct_etc": null,
+   "conditions": "대상: 개인연금 계좌 보유고객 (미래에셋증권 연금저축 및 IRP 대상)\n신청: 이벤트 신청 필수 (분기별 1회 가능)\n유지조건: 사은품 지급 시까지 계좌 상태가 정상이며, 조건을 유지한 고객에 한하여 지급됩니다.",
+   "benefits": "IRP 또는 연금저축 순입금 6백만원 이상 ~ 1천만원 미만 → 롯데 모바일상품권 2만원 (전원)\nIRP 또는 연금저축 순입금 1천만원 이상 ~ 3천만원 미만 → 롯데 모바일상품권 4만원 (전원)\nIRP 또는 연금저축 순입금 3천만원 이상 ~ 5천만원 미만 → 롯데 모바일상품권 6만원 (전원)\nIRP 또는 연금저축 순입금 5천만원 이상 ~ 1억원 미만 → 롯데 모바일상품권 15만원 (전원)\nIRP 또는 연금저축 순입금 1억원 이상 ~ 2억원 미만 → 롯데 모바일상품권 30만원 (전원)\nIRP 또는 연금저축 순입금 2억원 이상 ~ 3억원 미만 → 롯데 모바일상품권 60만원 (전원)\nIRP 또는 연금저축 순입금 3억원 이상 → 롯데 모바일상품권 100만원 (전원)\n퇴직금 입금 1천만원 이상 ~ 3천만원 미만 → 롯데 모바일상품권 1만원 (전원)\n퇴직금 입금 3천만원 이상 → 롯데 모바일상품권 3만원 (전원)",
    "remarks": null,
    "source_event_id": "202609012",
-   "source_content_hash": "89f8d561fea72ffe",
+   "source_content_hash": "e8c167b14e082b88",
    "extract_schema_version": 3,
    "benefit_rows": [
     {
      "tier_no": 1,
-     "condition_text": "타사연금 순입금 6백만원 이상 ~ 1천만원 미만",
+     "condition_text": "IRP 또는 연금저축 순입금 6백만원 이상 ~ 1천만원 미만",
      "benefit_text": "롯데 모바일상품권 2만원",
      "award_method": "전원",
      "award_limit": null,
@@ -101,7 +100,7 @@
     },
     {
      "tier_no": 2,
-     "condition_text": "타사연금 순입금 1천만원 이상 ~ 3천만원 미만",
+     "condition_text": "IRP 또는 연금저축 순입금 1천만원 이상 ~ 3천만원 미만",
      "benefit_text": "롯데 모바일상품권 4만원",
      "award_method": "전원",
      "award_limit": null,
@@ -109,7 +108,7 @@
     },
     {
      "tier_no": 3,
-     "condition_text": "타사연금 순입금 3천만원 이상 ~ 5천만원 미만",
+     "condition_text": "IRP 또는 연금저축 순입금 3천만원 이상 ~ 5천만원 미만",
      "benefit_text": "롯데 모바일상품권 6만원",
      "award_method": "전원",
      "award_limit": null,
@@ -117,7 +116,7 @@
     },
     {
      "tier_no": 4,
-     "condition_text": "타사연금 순입금 5천만원 이상 ~ 1억원 미만",
+     "condition_text": "IRP 또는 연금저축 순입금 5천만원 이상 ~ 1억원 미만",
      "benefit_text": "롯데 모바일상품권 15만원",
      "award_method": "전원",
      "award_limit": null,
@@ -125,7 +124,7 @@
     },
     {
      "tier_no": 5,
-     "condition_text": "타사연금 순입금 1억원 이상 ~ 2억원 미만",
+     "condition_text": "IRP 또는 연금저축 순입금 1억원 이상 ~ 2억원 미만",
      "benefit_text": "롯데 모바일상품권 30만원",
      "award_method": "전원",
      "award_limit": null,
@@ -133,7 +132,7 @@
     },
     {
      "tier_no": 6,
-     "condition_text": "타사연금 순입금 2억원 이상 ~ 3억원 미만",
+     "condition_text": "IRP 또는 연금저축 순입금 2억원 이상 ~ 3억원 미만",
      "benefit_text": "롯데 모바일상품권 60만원",
      "award_method": "전원",
      "award_limit": null,
@@ -141,7 +140,7 @@
     },
     {
      "tier_no": 7,
-     "condition_text": "타사연금 순입금 3억원 이상",
+     "condition_text": "IRP 또는 연금저축 순입금 3억원 이상",
      "benefit_text": "롯데 모바일상품권 100만원",
      "award_method": "전원",
      "award_limit": null,
@@ -169,7 +168,7 @@
      "source_type": "타사이전",
      "multiplier": 1.5,
      "scope": "인정금액",
-     "min_threshold_krw": 6000000,
+     "min_threshold_krw": 0,
      "extra_condition": "",
      "source": "llm-ocr"
     },
@@ -177,7 +176,7 @@
      "source_type": "타사ISA만기전환",
      "multiplier": 1.5,
      "scope": "인정금액",
-     "min_threshold_krw": 6000000,
+     "min_threshold_krw": 0,
      "extra_condition": "",
      "source": "llm-ocr"
     },
@@ -186,25 +185,25 @@
      "multiplier": 3.0,
      "scope": "인정금액",
      "min_threshold_krw": 0,
-     "extra_condition": "개인연금 랩(WRAP) 가입 시",
+     "extra_condition": "개인연금 랩(WRAP) 가입 시 (퇴직금 입금은 배수 인정 없음)",
      "source": "llm-ocr"
     }
    ],
-   "stackable": true,
+   "stackable": false,
    "annual_claim_limit": null,
    "rows_fresh": true,
-   "eligibility": "개인연금 계좌 보유고객",
+   "eligibility": "개인연금 계좌 보유고객 (미래에셋증권 연금저축 및 IRP 대상)",
    "exclusions": null,
    "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": null,
-   "hold_condition": "사은품 지급 시까지 계좌 상태가 정상이며, 조건을 유지한 고객에 한하여 지급됩니다",
-   "cond_notes": "2025~2026년 타사 이관 후 수수관 건은 제외",
+   "hold_condition": "사은품 지급 시까지 계좌 상태가 정상이며, 조건을 유지한 고객에 한하여 지급됩니다.",
+   "cond_notes": null,
    "condition_rows": [
     {
      "ord": 1,
      "label": "대상",
-     "value_text": "개인연금 계좌 보유고객",
+     "value_text": "개인연금 계좌 보유고객 (미래에셋증권 연금저축 및 IRP 대상)",
      "source": "llm-ocr"
     },
     {
@@ -216,24 +215,18 @@
     {
      "ord": 3,
      "label": "유지조건",
-     "value_text": "사은품 지급 시까지 계좌 상태가 정상이며, 조건을 유지한 고객에 한하여 지급됩니다",
-     "source": "llm-ocr"
-    },
-    {
-     "ord": 4,
-     "label": "기타",
-     "value_text": "2025~2026년 타사 이관 후 수수관 건은 제외",
+     "value_text": "사은품 지급 시까지 계좌 상태가 정상이며, 조건을 유지한 고객에 한하여 지급됩니다.",
      "source": "llm-ocr"
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-12-22T02:39:37.914986+00:00",
+   "last_verified_at": "2026-12-23T01:13:03.931499+00:00",
    "review_reason": null,
    "date_source": "list",
    "needs_review": false,
    "review_retry_count": 0,
-   "review_retry_key": "89f8d561fea72ffe:3:105710",
-   "image_url": "https://securities.miraeasset.com/public/mw/event/202609012/1797819078188.jpg",
+   "review_retry_key": "e8c167b14e082b88:3:105710",
+   "image_url": "https://securities.miraeasset.com/public/mw/event/202609012/1797926559568.jpg",
    "content_hash": "22ae01f95827a222"
   },
   {
@@ -255,7 +248,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:39:01.283874+00:00",
+   "last_verified_at": "2026-12-23T01:12:40.924406+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202609014/1794819519155.jpg",
@@ -280,7 +273,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:39:01.283962+00:00",
+   "last_verified_at": "2026-12-23T01:12:40.924474+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202609013/1794819888600.jpg",
@@ -305,7 +298,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:39:01.284045+00:00",
+   "last_verified_at": "2026-12-23T01:12:40.924533+00:00",
    "date_source": "list",
    "needs_review": false,
    "image_url": "https://securities.miraeasset.com/public/mw/event/202601004/1790751246284.jpg",
@@ -317,7 +310,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6792",
-   "raw_text": "개인연금 대고객 이벤트 진행중 연금자산 옮기고, 혜택도 챙기자! 기간 : 2026.10.01 ~ 2026.12.31 종료 9일전",
+   "raw_text": "개인연금 대고객 이벤트 진행중 연금자산 옮기고, 혜택도 챙기자! 기간 : 2026.10.01 ~ 2026.12.31 종료 8일전",
    "_detail_id": "6792",
    "acct_pension": true,
    "acct_irp": false,
@@ -331,7 +324,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.310096+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.724159+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "16d061075bdea206"
@@ -342,7 +335,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6791",
-   "raw_text": "IRP 대고객 이벤트 진행중 확실하게 IRP! 세액공제는 한투! 기간 : 2026.10.01 ~ 2026.12.31 종료 9일전",
+   "raw_text": "IRP 대고객 이벤트 진행중 확실하게 IRP! 세액공제는 한투! 기간 : 2026.10.01 ~ 2026.12.31 종료 8일전",
    "_detail_id": "6791",
    "acct_pension": false,
    "acct_irp": true,
@@ -356,7 +349,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.310416+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.724393+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "62fbc840205b6882"
@@ -367,7 +360,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6789",
-   "raw_text": "개인연금 운용사 ETF 매수 이벤트 진행중 모바일 문화상품권 최대 3만원 혜택!! 기간 : 2026.10.01 ~ 2026.12.31 종료 9일전",
+   "raw_text": "개인연금 운용사 ETF 매수 이벤트 진행중 모바일 문화상품권 최대 3만원 혜택!! 기간 : 2026.10.01 ~ 2026.12.31 종료 8일전",
    "_detail_id": "6789",
    "acct_pension": true,
    "acct_irp": false,
@@ -381,7 +374,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.310766+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.724641+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "541d0b04e6aebcc2"
@@ -392,7 +385,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6788",
-   "raw_text": "퇴직연금 운용사 ETF 매수 이벤트 진행중 모바일 문화상품권 최대 3만원 혜택!! 기간 : 2026.10.01 ~ 2026.12.31 종료 9일전",
+   "raw_text": "퇴직연금 운용사 ETF 매수 이벤트 진행중 모바일 문화상품권 최대 3만원 혜택!! 기간 : 2026.10.01 ~ 2026.12.31 종료 8일전",
    "_detail_id": "6788",
    "acct_pension": false,
    "acct_irp": true,
@@ -406,7 +399,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.309338+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.723626+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "b81780b78bb04811"
@@ -417,7 +410,7 @@
    "start_date": "2026-10-01",
    "end_date": "2026-12-31",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6787",
-   "raw_text": "퇴직연금 DC 신규 입금 이벤트 진행중 DC 신규 입금하면 3만원 100% 증정혜택!! 기간 : 2026.10.01 ~ 2026.12.31 종료 9일전",
+   "raw_text": "퇴직연금 DC 신규 입금 이벤트 진행중 DC 신규 입금하면 3만원 100% 증정혜택!! 기간 : 2026.10.01 ~ 2026.12.31 종료 8일전",
    "_detail_id": "6787",
    "acct_pension": false,
    "acct_irp": false,
@@ -431,7 +424,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.308922+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.723334+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "e3c4e36dc313d1e0"
@@ -442,7 +435,7 @@
    "start_date": "2024-12-20",
    "end_date": "2026-12-31",
    "event_url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i&cmd=TF04gb010002&num=6137",
-   "raw_text": "연금저축 온라인 매매수수료 우대 이벤트 진행중 수수료 우대로 든든하니깐 ~ 연금저축 온라인 매매수수료 우대 혜택받아가세요~! 기간 : 2024.12.20 ~ 2026.12.31 종료 9일전",
+   "raw_text": "연금저축 온라인 매매수수료 우대 이벤트 진행중 수수료 우대로 든든하니깐 ~ 연금저축 온라인 매매수수료 우대 혜택받아가세요~! 기간 : 2024.12.20 ~ 2026.12.31 종료 8일전",
    "_detail_id": "6137",
    "acct_pension": true,
    "acct_irp": false,
@@ -456,7 +449,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.309698+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.723865+00:00",
    "date_source": "list",
    "needs_review": false,
    "content_hash": "8d19274c89e168dd"
@@ -480,7 +473,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.312414+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.725889+00:00",
    "date_source": null,
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20261012144156/img_01.jpg",
@@ -497,8 +490,8 @@
    "acct_irp": true,
    "acct_dc": false,
    "acct_etc": null,
-   "conditions": "대상: KB증권 IRP계좌 보유 개인고객\n신청: 이벤트 신청하기 (*필수)\n유지조건: 잔고유지 기간 2027년 1월 1일 ~ 2027년 1월 31일 (미충족시 혜택지급 대상에서 제외)\n한도: 퇴직연금 감독규정에 따라 KB증권의 퇴직연금(DC/IRP) 이벤트로 받을 수 있는 혜택은 고객당 연간 누적 합산 3만원 이내로 제한",
-   "benefits": "청년 대상 이벤트 기간 내 당사 IRP계좌 최초신규 개설 (27.1.31까지 해당 계좌 보유 필수) → 1만원 혜택 (전원)\n최초신규 또는 휴면고객, 이벤트 기간 내 IRP 순입금 10만원 이상 ~ 1백만원 미만 → 1만원 쿠폰 (전원)\n최초신규 또는 휴면고객, 이벤트 기간 내 IRP 순입금 1백만원 이상 ~ 3백만원 미만 → 2만원 쿠폰 (전원)\n최초신규 또는 휴면고객, 이벤트 기간 내 IRP 순입금 3백만원 이상 → 3만원 쿠폰 (전원)\n이벤트 기간 내 IRP 순입금 10만원 이상 ~ 1백만원 미만 → 5천원 쿠폰 (전원)\n이벤트 기간 내 IRP 순입금 1백만원 이상 ~ 3백만원 미만 → 1만원 쿠폰 (전원)\n이벤트 기간 내 IRP 순입금 3백만원 이상 ~ 9백만원 미만 → 2만원 쿠폰 (전원)\n이벤트 기간 내 IRP 순입금 9백만원 이상 → 3만원 쿠폰 (전원)\n이벤트 기간 내 IRP에서 상품(채권, 국내주식형펀드) 순매수 3백만원 이상 ~ 9백만원 미만 → 1만원 쿠폰 (전원)\n이벤트 기간 내 IRP에서 상품(채권, 국내주식형펀드) 순매수 9백만원 이상 ~ 2천만원 미만 → 2만원 쿠폰 (전원)\n이벤트 기간 내 IRP에서 상품(채권, 국내주식형펀드) 순매수 2천만원 이상 → 3만원 쿠폰 (전원)",
+   "conditions": "대상: KB증권 IRP계좌 보유 개인고객\n신청: 이벤트 신청하기(*필수)\n유지조건: 잔고유지기간 2027년 1월 1일 ~ 2027년 1월 31일 동안 잔고 유지 필수\n한도: 퇴직연금 감독규정에 따라 연간 누적 합산 3만원 이내로 제한",
+   "benefits": "청년 대상 이벤트 기간 내 당사 IRP계좌 최초신규 개설 → 1만원 혜택 (전원)\n최초신규/휴면고객 IRP 순입금 10만원 이상 ~ 1백만원 미만 → 1만원 쿠폰 (전원)\n최초신규/휴면고객 IRP 순입금 1백만원 이상 ~ 3백만원 미만 → 2만원 쿠폰 (전원)\n최초신규/휴면고객 IRP 순입금 3백만원 이상 → 3만원 쿠폰 (전원)\n일반고객 IRP 순입금 10만원 이상 ~ 1백만원 미만 → 5천원 쿠폰 (전원)\n일반고객 IRP 순입금 1백만원 이상 ~ 3백만원 미만 → 1만원 쿠폰 (전원)\n일반고객 IRP 순입금 3백만원 이상 ~ 9백만원 미만 → 2만원 쿠폰 (전원)\n일반고객 IRP 순입금 9백만원 이상 → 3만원 쿠폰 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 3백만원 이상 ~ 9백만원 미만 → 1만원 쿠폰 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 9백만원 이상 ~ 2천만원 미만 → 2만원 쿠폰 (전원)\nIRP 상품 순매수(채권, 국내주형펀드) 2천만원 이상 → 3만원 쿠폰 (전원)",
    "remarks": null,
    "source_event_id": "10010426",
    "source_content_hash": "30b2668fe0b3f9ee",
@@ -506,7 +499,7 @@
    "benefit_rows": [
     {
      "tier_no": 1,
-     "condition_text": "청년 대상 이벤트 기간 내 당사 IRP계좌 최초신규 개설 (27.1.31까지 해당 계좌 보유 필수)",
+     "condition_text": "청년 대상 이벤트 기간 내 당사 IRP계좌 최초신규 개설",
      "benefit_text": "1만원 혜택",
      "award_method": "전원",
      "award_limit": null,
@@ -514,7 +507,7 @@
     },
     {
      "tier_no": 2,
-     "condition_text": "최초신규 또는 휴면고객, 이벤트 기간 내 IRP 순입금 10만원 이상 ~ 1백만원 미만",
+     "condition_text": "최초신규/휴면고객 IRP 순입금 10만원 이상 ~ 1백만원 미만",
      "benefit_text": "1만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -522,7 +515,7 @@
     },
     {
      "tier_no": 3,
-     "condition_text": "최초신규 또는 휴면고객, 이벤트 기간 내 IRP 순입금 1백만원 이상 ~ 3백만원 미만",
+     "condition_text": "최초신규/휴면고객 IRP 순입금 1백만원 이상 ~ 3백만원 미만",
      "benefit_text": "2만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -530,7 +523,7 @@
     },
     {
      "tier_no": 4,
-     "condition_text": "최초신규 또는 휴면고객, 이벤트 기간 내 IRP 순입금 3백만원 이상",
+     "condition_text": "최초신규/휴면고객 IRP 순입금 3백만원 이상",
      "benefit_text": "3만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -538,7 +531,7 @@
     },
     {
      "tier_no": 5,
-     "condition_text": "이벤트 기간 내 IRP 순입금 10만원 이상 ~ 1백만원 미만",
+     "condition_text": "일반고객 IRP 순입금 10만원 이상 ~ 1백만원 미만",
      "benefit_text": "5천원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -546,7 +539,7 @@
     },
     {
      "tier_no": 6,
-     "condition_text": "이벤트 기간 내 IRP 순입금 1백만원 이상 ~ 3백만원 미만",
+     "condition_text": "일반고객 IRP 순입금 1백만원 이상 ~ 3백만원 미만",
      "benefit_text": "1만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -554,7 +547,7 @@
     },
     {
      "tier_no": 7,
-     "condition_text": "이벤트 기간 내 IRP 순입금 3백만원 이상 ~ 9백만원 미만",
+     "condition_text": "일반고객 IRP 순입금 3백만원 이상 ~ 9백만원 미만",
      "benefit_text": "2만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -562,7 +555,7 @@
     },
     {
      "tier_no": 8,
-     "condition_text": "이벤트 기간 내 IRP 순입금 9백만원 이상",
+     "condition_text": "일반고객 IRP 순입금 9백만원 이상",
      "benefit_text": "3만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -570,7 +563,7 @@
     },
     {
      "tier_no": 9,
-     "condition_text": "이벤트 기간 내 IRP에서 상품(채권, 국내주식형펀드) 순매수 3백만원 이상 ~ 9백만원 미만",
+     "condition_text": "IRP 상품 순매수(채권, 국내주형펀드) 3백만원 이상 ~ 9백만원 미만",
      "benefit_text": "1만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -578,7 +571,7 @@
     },
     {
      "tier_no": 10,
-     "condition_text": "이벤트 기간 내 IRP에서 상품(채권, 국내주식형펀드) 순매수 9백만원 이상 ~ 2천만원 미만",
+     "condition_text": "IRP 상품 순매수(채권, 국내주형펀드) 9백만원 이상 ~ 2천만원 미만",
      "benefit_text": "2만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -586,7 +579,7 @@
     },
     {
      "tier_no": 11,
-     "condition_text": "이벤트 기간 내 IRP에서 상품(채권, 국내주식형펀드) 순매수 2천만원 이상",
+     "condition_text": "IRP 상품 순매수(채권, 국내주형펀드) 2천만원 이상",
      "benefit_text": "3만원 쿠폰",
      "award_method": "전원",
      "award_limit": null,
@@ -599,7 +592,7 @@
      "multiplier": 2.0,
      "scope": "인정금액",
      "min_threshold_krw": 0,
-     "extra_condition": "이벤트2만 적용",
+     "extra_condition": "이벤트2만 해당",
      "source": "llm-ocr"
     },
     {
@@ -607,7 +600,7 @@
      "multiplier": 2.0,
      "scope": "인정금액",
      "min_threshold_krw": 0,
-     "extra_condition": "채권 거래금액 실적 (채권에 한함)",
+     "extra_condition": "채권 거래금액 (이벤트3)",
      "source": "llm-ocr"
     }
    ],
@@ -619,8 +612,8 @@
    "apply_required": true,
    "marketing_consent_required": null,
    "annual_cap_krw": 30000,
-   "hold_condition": "잔고유지 기간 2027년 1월 1일 ~ 2027년 1월 31일 (미충족시 혜택지급 대상에서 제외)",
-   "cond_notes": "한도: 퇴직연금 감독규정에 따라 KB증권의 퇴직연금(DC/IRP) 이벤트로 받을 수 있는 혜택은 고객당 연간 누적 합산 3만원 이내로 제한",
+   "hold_condition": "잔고유지기간 2027년 1월 1일 ~ 2027년 1월 31일 동안 잔고 유지 필수",
+   "cond_notes": "한도: 퇴직연금 감독규정에 따라 연간 누적 합산 3만원 이내로 제한",
    "condition_rows": [
     {
      "ord": 1,
@@ -631,24 +624,24 @@
     {
      "ord": 2,
      "label": "신청",
-     "value_text": "이벤트 신청하기 (*필수)",
+     "value_text": "이벤트 신청하기(*필수)",
      "source": "llm-ocr"
     },
     {
      "ord": 3,
      "label": "유지조건",
-     "value_text": "잔고유지 기간 2027년 1월 1일 ~ 2027년 1월 31일 (미충족시 혜택지급 대상에서 제외)",
+     "value_text": "잔고유지기간 2027년 1월 1일 ~ 2027년 1월 31일 동안 잔고 유지 필수",
      "source": "llm-ocr"
     },
     {
      "ord": 4,
      "label": "한도",
-     "value_text": "퇴직연금 감독규정에 따라 KB증권의 퇴직연금(DC/IRP) 이벤트로 받을 수 있는 혜택은 고객당 연간 누적 합산 3만원 이내로 제한",
+     "value_text": "퇴직연금 감독규정에 따라 연간 누적 합산 3만원 이내로 제한",
      "source": "llm-ocr"
     }
    ],
    "extract_method": "ocr",
-   "last_verified_at": "2026-12-22T02:40:09.308760+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.723224+00:00",
    "review_reason": null,
    "date_source": "llm",
    "needs_review": false,
@@ -676,7 +669,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.311169+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.724941+00:00",
    "date_source": "llm",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20260918095159/img_01.jpg",
@@ -701,7 +694,7 @@
    "extract_schema_version": 3,
    "extract_method": "text",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.311640+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.725292+00:00",
    "date_source": "detail",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20260917144011/img01.jpg",
@@ -726,7 +719,7 @@
    "extract_schema_version": 3,
    "extract_method": "text",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.312135+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.725677+00:00",
    "date_source": "detail",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20260327082106/evt01.png",
@@ -751,7 +744,7 @@
    "extract_schema_version": 3,
    "extract_method": "ocr",
    "review_reason": null,
-   "last_verified_at": "2026-12-22T02:40:09.312353+00:00",
+   "last_verified_at": "2026-12-23T01:13:30.725844+00:00",
    "date_source": "llm",
    "needs_review": false,
    "image_url": "https://etcimg.kbsec.com/html/design/20251226104205/img01.jpg",
