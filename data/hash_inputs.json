@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-23T01:12:26.069821+00:00",
+ "collected_at": "2026-12-24T01:17:26.680634+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
   {
@@ -32,21 +32,7 @@
     "https://securities.miraeasset.com/public/mw/event/202609012/1797926559568.jpg"
    ],
    "text": "「투자하는 연금」 2026년 개인연금 입금 이벤트\n2026년 개인연금 입금 이벤트\n이벤트 참여 신청",
-   "text_truncated": false,
-   "changed_from_prev": {
-    "imgs": {
-     "removed": [
-      "https://securities.miraeasset.com/public/mw/event/202609012/1797819078188.jpg"
-     ],
-     "added": [
-      "https://securities.miraeasset.com/public/mw/event/202609012/1797926559568.jpg"
-     ],
-     "n": [
-      1,
-      1
-     ]
-    }
-   }
+   "text_truncated": false
   },
   {
    "firm_name": "미래에셋증권",
@@ -115,14 +101,24 @@
    "source_event_id": "6791",
    "event_name": "IRP 대고객 이벤트",
    "detail_status": "ok",
-   "hash": "91219686d70b79c0",
-   "text_sha": "c4bee4a9c9235ef8",
-   "text_len": 23,
+   "hash": "02c95fe93cc385a6",
+   "text_sha": "5ea2c8eff5f2fc80",
+   "text_len": 11,
    "imgs_sha": "e3b0c44298fc1c14",
    "n_imgs": 0,
    "imgs": [],
-   "text": "IRP 대고객 이벤트\nIRP 대고객 이벤트",
-   "text_truncated": false
+   "text": "IRP 대고객 이벤트",
+   "text_truncated": false,
+   "changed_from_prev": {
+    "text": {
+     "removed": [],
+     "added": [],
+     "len": [
+      23,
+      11
+     ]
+    }
+   }
   },
   {
    "firm_name": "한국투자증권",
