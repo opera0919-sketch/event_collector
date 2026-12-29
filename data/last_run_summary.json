@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-28T00:53:10.758250+00:00",
+ "run_at": "2026-12-29T03:37:18.063414+00:00",
  "trigger": "weekly",
- "active": 18,
+ "active": 21,
  "by_firm": {
-  "미래에셋증권": 2,
+  "미래에셋증권": 5,
   "한국투자증권": 6,
   "KB증권": 6
  },
@@ -18,18 +18,18 @@
   "NH투자증권": "error"
  },
  "timings": {
-  "list_sec": 65,
-  "detail_sec": 31,
-  "normalize_sec": 101,
-  "sync_sec": 23,
-  "total_sec": 223
+  "list_sec": 67,
+  "detail_sec": 63,
+  "normalize_sec": 115,
+  "sync_sec": 21,
+  "total_sec": 269
  },
- "llm_calls": 5,
+ "llm_calls": 8,
  "cache_hits": 10,
  "retry_skips": 0,
  "fetch_failed": 0,
  "llm_reasons": {
-  "hash_changed": 4,
+  "hash_changed": 7,
   "flag_retry": 1
  },
  "llm_failed": 0,
@@ -39,10 +39,10 @@
  "fail_streak": {
   "NH투자증권": 16
  },
- "hash_changed": 2,
+ "hash_changed": 0,
  "hash_changed_parts": {
-  "text": 2,
-  "imgs": 2
+  "text": 0,
+  "imgs": 0
  },
- "review_count": 1
+ "review_count": 3
 }

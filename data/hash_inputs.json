@@ -1,11 +1,11 @@
 {
- "collected_at": "2026-12-28T00:51:05.667234+00:00",
+ "collected_at": "2026-12-29T03:35:00.560762+00:00",
  "note": "source_content_hash 입력 계측 (A1). text 는 공통 라인 제거본.",
  "events": [
   {
    "firm_name": "미래에셋증권",
-   "source_event_id": "202609014",
-   "event_name": "،¸إُہعاد´آ ؟¬±ف،¹2026³â IRP ہش±ف ہج؛¥ئ®",
+   "source_event_id": "202612004",
+   "event_name": "연금투자의 새로운 습관 연금계좌로 미국 대표지수 ETF 모으기",
    "detail_status": "ok",
    "hash": "cbe5cfdf7c2118a9",
    "text_sha": "e3b0c44298fc1c14",
@@ -14,30 +14,49 @@
    "n_imgs": 0,
    "imgs": [],
    "text": "",
-   "text_truncated": false,
-   "changed_from_prev": {
-    "text": {
-     "removed": [
-      "「투자하는 연금」2026년 IRP 입금 이벤트",
-      "IRP 알아보기"
-     ],
-     "added": [],
-     "len": [
-      34,
-      0
-     ]
-    },
-    "imgs": {
-     "removed": [
-      "https://securities.miraeasset.com/public/mw/event/202609014/1794819519155.jpg"
-     ],
-     "added": [],
-     "n": [
-      1,
-      0
-     ]
-    }
-   }
+   "text_truncated": false
+  },
+  {
+   "firm_name": "미래에셋증권",
+   "source_event_id": "202609012",
+   "event_name": "「투자하는 연금」 2026년 개인연금 입금 이벤트",
+   "detail_status": "ok",
+   "hash": "cbe5cfdf7c2118a9",
+   "text_sha": "e3b0c44298fc1c14",
+   "text_len": 0,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "미래에셋증권",
+   "source_event_id": "202609014",
+   "event_name": "「투자하는 연금」2026년 IRP 입금 이벤트",
+   "detail_status": "ok",
+   "hash": "cbe5cfdf7c2118a9",
+   "text_sha": "e3b0c44298fc1c14",
+   "text_len": 0,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "",
+   "text_truncated": false
+  },
+  {
+   "firm_name": "미래에셋증권",
+   "source_event_id": "202609013",
+   "event_name": "「투자하는 연금」2026년 퇴직연금 DC 이벤트",
+   "detail_status": "ok",
+   "hash": "cbe5cfdf7c2118a9",
+   "text_sha": "e3b0c44298fc1c14",
+   "text_len": 0,
+   "imgs_sha": "e3b0c44298fc1c14",
+   "n_imgs": 0,
+   "imgs": [],
+   "text": "",
+   "text_truncated": false
   },
   {
    "firm_name": "미래에셋증권",
@@ -51,31 +70,7 @@
    "n_imgs": 0,
    "imgs": [],
    "text": "",
-   "text_truncated": false,
-   "changed_from_prev": {
-    "text": {
-     "removed": [
-      "다이렉트 연금저축계좌 온라인 매매수수료 우대혜택 안내",
-      "2026.01.01 ~ 2026.12.31",
-      "연금저축계좌 개설하기"
-     ],
-     "added": [],
-     "len": [
-      65,
-      0
-     ]
-    },
-    "imgs": {
-     "removed": [
-      "https://securities.miraeasset.com/public/mw/event/202601004/1790751246284.jpg"
-     ],
-     "added": [],
-     "n": [
-      1,
-      0
-     ]
-    }
-   }
+   "text_truncated": false
   },
   {
    "firm_name": "한국투자증권",
